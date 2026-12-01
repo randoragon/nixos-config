@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<MIDISketch version="0.9.10.6" isTemplate="1">
+  <CustomNoteSettings>
+    <CNS nn="35" name="Bass Drum 2"/>
+    <CNS nn="36" name="Bass Drum 1"/>
+    <CNS nn="37" name="Side Stick/Rimshot"/>
+    <CNS nn="38" name="Snare Drum 1"/>
+    <CNS nn="39" name="Hand Clap"/>
+    <CNS nn="40" name="Snare Drum 2"/>
+    <CNS nn="41" name="Low Tom 2"/>
+    <CNS nn="42" name="Closed Hi-hat"/>
+    <CNS nn="43" name="Low Tom 1"/>
+    <CNS nn="44" name="Pedal Hi-hat"/>
+    <CNS nn="45" name="Mid Tom 2"/>
+    <CNS nn="46" name="Open Hi-hat"/>
+    <CNS nn="47" name="Mid Tom 1"/>
+    <CNS nn="48" name="High Tom 2"/>
+    <CNS nn="49" name="Crash Cymbal 1"/>
+    <CNS nn="50" name="High Tom 1"/>
+    <CNS nn="51" name="Ride Cymbal 1"/>
+    <CNS nn="52" name="Chinese Cymbal"/>
+    <CNS nn="53" name="Ride Bell"/>
+    <CNS nn="54" name="Tambourine"/>
+    <CNS nn="55" name="Splash Cymbal"/>
+    <CNS nn="56" name="Cowbell"/>
+    <CNS nn="57" name="Crash Cymbal 2"/>
+    <CNS nn="58" name="Vibra Slap"/>
+    <CNS nn="59" name="Ride Cymbal 2"/>
+    <CNS nn="60" name="High Bongo"/>
+    <CNS nn="61" name="Low Bongo"/>
+    <CNS nn="62" name="Mute High Conga"/>
+    <CNS nn="63" name="Open High Conga"/>
+    <CNS nn="64" name="Low Conga"/>
+    <CNS nn="65" name="High Timbale"/>
+    <CNS nn="66" name="Low Timbale"/>
+    <CNS nn="67" name="High Agog&#244;"/>
+    <CNS nn="68" name="Low Agog&#244;"/>
+    <CNS nn="69" name="Cabasa"/>
+    <CNS nn="70" name="Maracas"/>
+    <CNS nn="71" name="Short Whistle"/>
+    <CNS nn="72" name="Long Whistle"/>
+    <CNS nn="73" name="Short G&#252;iro"/>
+    <CNS nn="74" name="Long G&#252;iro"/>
+    <CNS nn="75" name="Claves"/>
+    <CNS nn="76" name="High Wood Block"/>
+    <CNS nn="77" name="Low Wood Block"/>
+    <CNS nn="78" name="Mute Cu&#237;ca"/>
+    <CNS nn="79" name="Open Cu&#237;ca"/>
+    <CNS nn="80" name="Mute Triangle"/>
+    <CNS nn="81" name="Open Triangle"/>
+  </CustomNoteSettings>
+</MIDISketch>

@@ -5,6 +5,7 @@
     ./carla
     ./dussek
     ./easyeffects
+    ./midisketch
     ./sox
     ./vitalium
     ./wine  # For yabridge

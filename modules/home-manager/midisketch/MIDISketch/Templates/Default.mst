@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<MIDISketch version="0.9.10.6" isTemplate="1">
+  <Theme skinIndex="6" customBg="-15657697" customHeader="-16777216" customAccent="-14498508"
+         customAccent2="-12877066" customNote="-12465064" customGrid="-10657431"
+         customPlayhead="-278748" customPlay="-12525804" customButton="0"
+         customNoteTop="-11670682" customNavBar="-16117992" customLaneBg="-15921130"
+         customRulerBg="0" customToolbarBg="-16381167" customTopBarBg="0"
+         customNoteGradient="1" customRollBottom="0" customRollSpan="0"/>
+</MIDISketch>
