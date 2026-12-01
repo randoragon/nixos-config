@@ -289,7 +289,10 @@ for_window [app_id="hydrogen" title="Mixer"] floating enable
 for_window [app_id="Olive"] floating enable
 for_window [app_id="Olive" title="^Olive [0-9\.]+-[0-9a-f]+ - .*$"] floating disable
 
-# XDG Open Files dialog
-for_window [app_id="xdg-desktop-portal-gtk" title="Open Files"] floating enable
+# XDG Desktop Portal dialogs
+for_window [app_id="xdg-desktop-portal-gtk"] floating enable
+
+# MIDISketch
+for_window [title=".* - MIDISketch"] floating enable
 
 include @sysconfdir@/sway/config.d/*
