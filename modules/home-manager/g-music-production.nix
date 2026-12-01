@@ -9,6 +9,7 @@
     ./sox
     ./vitalium
     ./wine  # For yabridge
+    ./tal-software
     ./tone3000
   ];
 

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<PROPERTIES>
+  <VALUE name="specialPresetsDirectory" val="enter presets directory path here (needs write permissions)!"/>
+  <VALUE name="BrowserScale" val="0.75"/>
+  <VALUE name="currentsamplespath" val="/home/pcache/Assets/audio/presets/TAL-Drum"/>
+  <VALUE name="currentkitspath" val="/home/pcache/Assets/audio/presets/TAL-Drum/kits"/>
+  <VALUE name="scale" val="1"/>
+  <VALUE name="previewvolumeproperty" val="0.75"/>
+  <VALUE name="auditionenabled" val="1"/>
+  <VALUE name="ColorTable_6" val="ffca6702"/>
+  <VALUE name="ColorTable_0" val="ffaa1219"/>
+  <VALUE name="copysamplestosubfolder" val="1"/>
+  <VALUE name="sampledirectory" val="/home/pcache/Assets/audio/presets/TAL-Drum"/>
+  <VALUE name="padcolourmode" val="0"/>
+  <VALUE name="showbrowser" val=""/>
+  <VALUE name="PreviousSampleSavePathKey" val="/home/pcache/Assets/audio/presets/TAL-Drum/my-presets"/>
+  <VALUE name="octave" val="4"/>
+</PROPERTIES>

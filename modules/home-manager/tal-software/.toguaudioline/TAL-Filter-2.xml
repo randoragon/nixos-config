@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<PROPERTIES>
+  <VALUE name="specialPresetsDirectory" val="enter presets directory path here (needs write permissions)!"/>
+  <VALUE name="BrowserScale" val="0.75"/>
+  <VALUE name="scale" val="1"/>
+</PROPERTIES>
