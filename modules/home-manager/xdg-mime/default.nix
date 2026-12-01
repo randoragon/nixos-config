@@ -55,10 +55,13 @@
       "video/matroska" = [ "mpv.desktop" ];
       "video/x-matroska" = [ "mpv.desktop" ];
 
+      # Binary
+      "application/octet-stream" = [ "binary.desktop" ];
+      "application/x-sharedlib" = [ "binary.desktop" ];
+
       # Misc
       "inode/directory" = [ "file.desktop" ];
       "inode/x-empty" = [ "text.desktop" ];
-      "application/octet-stream" = [ "binary.desktop" ];
       "application/vnd.openxmlformats-officedocument.wordprocessingml.document" = [ "libreoffice-writer.desktop" "writer.desktop" ];
       "application/zip" = [ "xarchiver.desktop" ];
       "application/xml" = [ "text.desktop" "firefox.desktop" ];
