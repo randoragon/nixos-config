@@ -22,7 +22,7 @@
   home.homeDirectory = "/home/${config.home.username}";
 
   home.packages = with pkgs; [
-    nvtopPackages.full
+    nvtop
     lxmake
   ];
 
