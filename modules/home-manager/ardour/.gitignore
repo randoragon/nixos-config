@@ -6,6 +6,7 @@
 !/config/plugin_metadata/plugin_statuses
 !/config/presets/
 !/config/route_templates/
+!/config/routestates/
 !/config/templates/
 !/config/ardour.keys
 !/config/config

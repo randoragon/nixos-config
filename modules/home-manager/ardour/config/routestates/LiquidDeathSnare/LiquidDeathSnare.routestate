@@ -1,0 +1,694 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RouteState uuid="48cf2e80-e2e2-42f3-8089-1e9c196c77ca">
+  <Routes>
+    <Route version="7004" id="75325" name="drm_LDS" default-type="midi" strict-io="1" active="1" denormal-protection="0" meter-point="MeterPostFader" disk-io-point="DiskIOPreFader" meter-type="MeterPeak" midi-playlist="75404" alignment-choice="Automatic" playback-channel-mode="AllChannels" capture-channel-mode="AllChannels" playback-channel-mask="0xffff" capture-channel-mask="0xffff" note-mode="Sustained" step-editing="0" input-active="1" restore-pgm="1" chase-notes="1">
+      <PresentationInfo order="21" flags="MidiTrack,OrderSet,TriggerTrack" color="1680498943"/>
+      <Controllable name="solo" id="75366" flags="Toggle,RealTime" value="0" self-solo="0" soloed-by-upstream="0" soloed-by-downstream="0"/>
+      <Controllable name="solo-iso" id="75372" flags="Toggle,RealTime" value="0" solo-isolated="0"/>
+      <Controllable name="solo-safe" id="75374" flags="Toggle" value="0" solo-safe="0"/>
+      <IO name="drm_LDS" id="75387" direction="Input" default-type="midi">
+        <Port name="drm_LDS/midi_in 1" type="midi" direction="Input">
+          <Connection other="x-virtual-keyboard"/>
+          <ExtConnection for="JACK"/>
+          <ExtConnection for="JACK" other="BLE MIDI 1:out"/>
+        </Port>
+      </IO>
+      <IO name="drm_LDS" id="75388" direction="Output" default-type="midi">
+        <Port name="drm_LDS/audio_out 1" type="audio" direction="Output"/>
+        <Port name="drm_LDS/audio_out 2" type="audio" direction="Output"/>
+        <Port name="drm_LDS/audio_out 3" type="audio" direction="Output">
+          <Connection other="DRM_LDS_TOP 1/audio_in 1"/>
+          <Connection other="DRM_LDS_TOP/audio_in 1"/>
+        </Port>
+        <Port name="drm_LDS/audio_out 4" type="audio" direction="Output">
+          <Connection other="DRM_LDS_TOP 1/audio_in 2"/>
+          <Connection other="DRM_LDS_TOP/audio_in 2"/>
+        </Port>
+        <Port name="drm_LDS/audio_out 5" type="audio" direction="Output">
+          <Connection other="DRM_LDS_BTM 1/audio_in 1"/>
+          <Connection other="DRM_LDS_BTM/audio_in 1"/>
+        </Port>
+        <Port name="drm_LDS/audio_out 6" type="audio" direction="Output">
+          <Connection other="DRM_LDS_BTM 1/audio_in 2"/>
+          <Connection other="DRM_LDS_BTM/audio_in 2"/>
+        </Port>
+        <Port name="drm_LDS/audio_out 7" type="audio" direction="Output">
+          <Connection other="DRM_LDS_SHELL 1/audio_in 1"/>
+          <Connection other="DRM_LDS_SHELL/audio_in 1"/>
+        </Port>
+        <Port name="drm_LDS/audio_out 8" type="audio" direction="Output">
+          <Connection other="DRM_LDS_SHELL 1/audio_in 2"/>
+          <Connection other="DRM_LDS_SHELL/audio_in 2"/>
+        </Port>
+        <Port name="drm_LDS/audio_out 9" type="audio" direction="Output">
+          <Connection other="DRM_LDS_U47 1/audio_in 1"/>
+          <Connection other="DRM_LDS_U47/audio_in 1"/>
+        </Port>
+        <Port name="drm_LDS/audio_out 10" type="audio" direction="Output">
+          <Connection other="DRM_LDS_U47 1/audio_in 2"/>
+          <Connection other="DRM_LDS_U47/audio_in 2"/>
+        </Port>
+        <Port name="drm_LDS/audio_out 11" type="audio" direction="Output">
+          <Connection other="DRM_LDS_OHS 2/audio_in 1"/>
+          <Connection other="DRM_LDS_OHS/audio_in 1"/>
+        </Port>
+        <Port name="drm_LDS/audio_out 12" type="audio" direction="Output">
+          <Connection other="DRM_LDS_OHS 2/audio_in 2"/>
+          <Connection other="DRM_LDS_OHS/audio_in 2"/>
+        </Port>
+        <Port name="drm_LDS/audio_out 13" type="audio" direction="Output">
+          <Connection other="DRM_LDS_CLOSE/audio_in 1"/>
+          <Connection other="DRM_LDS_OHS 1 1/audio_in 1"/>
+        </Port>
+        <Port name="drm_LDS/audio_out 14" type="audio" direction="Output">
+          <Connection other="DRM_LDS_CLOSE/audio_in 2"/>
+          <Connection other="DRM_LDS_OHS 1 1/audio_in 2"/>
+        </Port>
+        <Port name="drm_LDS/audio_out 15" type="audio" direction="Output">
+          <Connection other="DRM_LDS_FAR 1/audio_in 1"/>
+          <Connection other="DRM_LDS_FAR/audio_in 1"/>
+        </Port>
+        <Port name="drm_LDS/audio_out 16" type="audio" direction="Output">
+          <Connection other="DRM_LDS_FAR 1/audio_in 2"/>
+          <Connection other="DRM_LDS_FAR/audio_in 2"/>
+        </Port>
+        <Port name="drm_LDS/midi_out 1" type="midi" direction="Output"/>
+      </IO>
+      <MuteMaster mute-point="PostFader,Listen,Main,SurroundSend" muted="0"/>
+      <Controllable name="mute" id="75368" flags="Toggle,RealTime" value="0"/>
+      <Controllable name="phase" id="75370" flags="Toggle" value="0" phase-invert=""/>
+      <Automation>
+        <AutomationList automation-id="solo" id="75367" interpolation-style="Discrete" time-domain="BeatTime" state="Off"/>
+        <AutomationList automation-id="solo-iso" id="75373" interpolation-style="Discrete" time-domain="BeatTime" state="Off"/>
+        <AutomationList automation-id="solo-safe" id="75375" interpolation-style="Discrete" time-domain="BeatTime" state="Off"/>
+        <AutomationList automation-id="mute" id="75369" interpolation-style="Discrete" time-domain="BeatTime" state="Off"/>
+        <AutomationList automation-id="rec-enable" id="75399" interpolation-style="Discrete" time-domain="BeatTime" state="Off"/>
+        <AutomationList automation-id="rec-safe" id="75401" interpolation-style="Discrete" time-domain="BeatTime" state="Off"/>
+        <AutomationList automation-id="phase" id="75371" interpolation-style="Discrete" time-domain="BeatTime" state="Off"/>
+        <AutomationList automation-id="monitor" id="75403" interpolation-style="Discrete" time-domain="BeatTime" state="Off"/>
+        <AutomationList automation-id="midi-velocity" id="75409" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+      </Automation>
+      <Pannable>
+        <Controllable name="pan-azimuth" id="75377" flags="" value="0.5"/>
+        <Controllable name="pan-width" id="75381" flags="" value="1"/>
+        <Controllable name="pan-elevation" id="75379" flags="" value="0"/>
+        <Controllable name="pan-frontback" id="75383" flags="" value="0"/>
+        <Controllable name="pan-lfe" id="75385" flags="" value="0"/>
+        <Automation>
+          <AutomationList automation-id="pan-azimuth" id="75378" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-elevation" id="75380" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-width" id="75382" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-frontback" id="75384" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-lfe" id="75386" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+        </Automation>
+      </Pannable>
+      <Processor id="75397" name="recorder:drm_LDS" active="1" user-latency="0" use-user-latency="0" type="diskwriter" record-safe="0"/>
+      <Processor id="75396" name="player:drm_LDS" active="1" user-latency="0" use-user-latency="0" type="diskreader"/>
+      <Processor id="75329" name="TriggerBox" active="1" user-latency="0" use-user-latency="0" type="triggerbox" data-type="midi" order="10">
+        <Triggers>
+          <Trigger name="" gain="1" color="3200171775" follow-count="1" use-follow-length="0" follow-length="1|0|0" capture-duration="1|0|0" legato="0" velocity-effect="0" follow-action-probability="0" quantization="1|0|0" launch-style="OneShot" follow-action-0="Again:0" follow-action-1="Stop:0" stretchable="1" cue_isolated="0" allow_patch_changes="1" stretch_mode="Crisp" index="0" segment-tempo="0" start="b0" used-channels="0" channel-map="-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1"/>
+          <Trigger name="" gain="1" color="3200171775" follow-count="1" use-follow-length="0" follow-length="1|0|0" capture-duration="1|0|0" legato="0" velocity-effect="0" follow-action-probability="0" quantization="1|0|0" launch-style="OneShot" follow-action-0="Again:0" follow-action-1="Stop:0" stretchable="1" cue_isolated="0" allow_patch_changes="1" stretch_mode="Crisp" index="1" segment-tempo="0" start="b0" used-channels="0" channel-map="-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1"/>
+          <Trigger name="" gain="1" color="3200171775" follow-count="1" use-follow-length="0" follow-length="1|0|0" capture-duration="1|0|0" legato="0" velocity-effect="0" follow-action-probability="0" quantization="1|0|0" launch-style="OneShot" follow-action-0="Again:0" follow-action-1="Stop:0" stretchable="1" cue_isolated="0" allow_patch_changes="1" stretch_mode="Crisp" index="2" segment-tempo="0" start="b0" used-channels="0" channel-map="-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1"/>
+          <Trigger name="" gain="1" color="3200171775" follow-count="1" use-follow-length="0" follow-length="1|0|0" capture-duration="1|0|0" legato="0" velocity-effect="0" follow-action-probability="0" quantization="1|0|0" launch-style="OneShot" follow-action-0="Again:0" follow-action-1="Stop:0" stretchable="1" cue_isolated="0" allow_patch_changes="1" stretch_mode="Crisp" index="3" segment-tempo="0" start="b0" used-channels="0" channel-map="-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1"/>
+          <Trigger name="" gain="1" color="3200171775" follow-count="1" use-follow-length="0" follow-length="1|0|0" capture-duration="1|0|0" legato="0" velocity-effect="0" follow-action-probability="0" quantization="1|0|0" launch-style="OneShot" follow-action-0="Again:0" follow-action-1="Stop:0" stretchable="1" cue_isolated="0" allow_patch_changes="1" stretch_mode="Crisp" index="4" segment-tempo="0" start="b0" used-channels="0" channel-map="-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1"/>
+          <Trigger name="" gain="1" color="3200171775" follow-count="1" use-follow-length="0" follow-length="1|0|0" capture-duration="1|0|0" legato="0" velocity-effect="0" follow-action-probability="0" quantization="1|0|0" launch-style="OneShot" follow-action-0="Again:0" follow-action-1="Stop:0" stretchable="1" cue_isolated="0" allow_patch_changes="1" stretch_mode="Crisp" index="5" segment-tempo="0" start="b0" used-channels="0" channel-map="-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1"/>
+          <Trigger name="" gain="1" color="3200171775" follow-count="1" use-follow-length="0" follow-length="1|0|0" capture-duration="1|0|0" legato="0" velocity-effect="0" follow-action-probability="0" quantization="1|0|0" launch-style="OneShot" follow-action-0="Again:0" follow-action-1="Stop:0" stretchable="1" cue_isolated="0" allow_patch_changes="1" stretch_mode="Crisp" index="6" segment-tempo="0" start="b0" used-channels="0" channel-map="-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1"/>
+          <Trigger name="" gain="1" color="3200171775" follow-count="1" use-follow-length="0" follow-length="1|0|0" capture-duration="1|0|0" legato="0" velocity-effect="0" follow-action-probability="0" quantization="1|0|0" launch-style="OneShot" follow-action-0="Again:0" follow-action-1="Stop:0" stretchable="1" cue_isolated="0" allow_patch_changes="1" stretch_mode="Crisp" index="7" segment-tempo="0" start="b0" used-channels="0" channel-map="-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1"/>
+          <Trigger name="" gain="1" color="3200171775" follow-count="1" use-follow-length="0" follow-length="1|0|0" capture-duration="1|0|0" legato="0" velocity-effect="0" follow-action-probability="0" quantization="1|0|0" launch-style="OneShot" follow-action-0="Again:0" follow-action-1="Stop:0" stretchable="1" cue_isolated="0" allow_patch_changes="1" stretch_mode="Crisp" index="8" segment-tempo="0" start="b0" used-channels="0" channel-map="-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1"/>
+          <Trigger name="" gain="1" color="3200171775" follow-count="1" use-follow-length="0" follow-length="1|0|0" capture-duration="1|0|0" legato="0" velocity-effect="0" follow-action-probability="0" quantization="1|0|0" launch-style="OneShot" follow-action-0="Again:0" follow-action-1="Stop:0" stretchable="1" cue_isolated="0" allow_patch_changes="1" stretch_mode="Crisp" index="9" segment-tempo="0" start="b0" used-channels="0" channel-map="-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1"/>
+          <Trigger name="" gain="1" color="3200171775" follow-count="1" use-follow-length="0" follow-length="1|0|0" capture-duration="1|0|0" legato="0" velocity-effect="0" follow-action-probability="0" quantization="1|0|0" launch-style="OneShot" follow-action-0="Again:0" follow-action-1="Stop:0" stretchable="1" cue_isolated="0" allow_patch_changes="1" stretch_mode="Crisp" index="10" segment-tempo="0" start="b0" used-channels="0" channel-map="-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1"/>
+          <Trigger name="" gain="1" color="3200171775" follow-count="1" use-follow-length="0" follow-length="1|0|0" capture-duration="1|0|0" legato="0" velocity-effect="0" follow-action-probability="0" quantization="1|0|0" launch-style="OneShot" follow-action-0="Again:0" follow-action-1="Stop:0" stretchable="1" cue_isolated="0" allow_patch_changes="1" stretch_mode="Crisp" index="11" segment-tempo="0" start="b0" used-channels="0" channel-map="-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1"/>
+          <Trigger name="" gain="1" color="3200171775" follow-count="1" use-follow-length="0" follow-length="1|0|0" capture-duration="1|0|0" legato="0" velocity-effect="0" follow-action-probability="0" quantization="1|0|0" launch-style="OneShot" follow-action-0="Again:0" follow-action-1="Stop:0" stretchable="1" cue_isolated="0" allow_patch_changes="1" stretch_mode="Crisp" index="12" segment-tempo="0" start="b0" used-channels="0" channel-map="-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1"/>
+          <Trigger name="" gain="1" color="3200171775" follow-count="1" use-follow-length="0" follow-length="1|0|0" capture-duration="1|0|0" legato="0" velocity-effect="0" follow-action-probability="0" quantization="1|0|0" launch-style="OneShot" follow-action-0="Again:0" follow-action-1="Stop:0" stretchable="1" cue_isolated="0" allow_patch_changes="1" stretch_mode="Crisp" index="13" segment-tempo="0" start="b0" used-channels="0" channel-map="-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1"/>
+          <Trigger name="" gain="1" color="3200171775" follow-count="1" use-follow-length="0" follow-length="1|0|0" capture-duration="1|0|0" legato="0" velocity-effect="0" follow-action-probability="0" quantization="1|0|0" launch-style="OneShot" follow-action-0="Again:0" follow-action-1="Stop:0" stretchable="1" cue_isolated="0" allow_patch_changes="1" stretch_mode="Crisp" index="14" segment-tempo="0" start="b0" used-channels="0" channel-map="-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1"/>
+          <Trigger name="" gain="1" color="3200171775" follow-count="1" use-follow-length="0" follow-length="1|0|0" capture-duration="1|0|0" legato="0" velocity-effect="0" follow-action-probability="0" quantization="1|0|0" launch-style="OneShot" follow-action-0="Again:0" follow-action-1="Stop:0" stretchable="1" cue_isolated="0" allow_patch_changes="1" stretch_mode="Crisp" index="15" segment-tempo="0" start="b0" used-channels="0" channel-map="-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1"/>
+        </Triggers>
+      </Processor>
+      <Processor id="75390" name="Polarity" active="1" user-latency="0" use-user-latency="0" type="polarity"/>
+      <Processor id="75622" name="Liquid Death Snare" active="1" user-latency="0" use-user-latency="0" type="vst3" unique-id="56535450756C646C6971756964206465" count="1" custom="0">
+        <Automation>
+          <AutomationList automation-id="parameter-0" id="75623" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="parameter-1" id="75625" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="parameter-2" id="75627" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="parameter-3" id="75629" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="parameter-4" id="75631" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="parameter-5" id="75633" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="parameter-6" id="75635" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="parameter-7" id="75637" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="parameter-8" id="75639" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="parameter-9" id="75641" interpolation-style="Discrete" time-domain="BeatTime" state="Off"/>
+        </Automation>
+        <ConfiguredInput>
+          <Channels type="midi" count="1"/>
+        </ConfiguredInput>
+        <CustomSinks>
+          <Channels type="midi" count="1"/>
+        </CustomSinks>
+        <ConfiguredOutput>
+          <Channels type="audio" count="16"/>
+          <Channels type="midi" count="1"/>
+        </ConfiguredOutput>
+        <PresetOutput>
+          <Channels type="audio" count="16"/>
+        </PresetOutput>
+        <InputMap-0>
+          <Channelmap type="midi" from="0" to="0"/>
+        </InputMap-0>
+        <OutputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+          <Channelmap type="audio" from="2" to="2"/>
+          <Channelmap type="audio" from="3" to="3"/>
+          <Channelmap type="audio" from="4" to="4"/>
+          <Channelmap type="audio" from="5" to="5"/>
+          <Channelmap type="audio" from="6" to="6"/>
+          <Channelmap type="audio" from="7" to="7"/>
+          <Channelmap type="audio" from="8" to="8"/>
+          <Channelmap type="audio" from="9" to="9"/>
+          <Channelmap type="audio" from="10" to="10"/>
+          <Channelmap type="audio" from="11" to="11"/>
+          <Channelmap type="audio" from="12" to="12"/>
+          <Channelmap type="audio" from="13" to="13"/>
+          <Channelmap type="audio" from="14" to="14"/>
+          <Channelmap type="audio" from="15" to="15"/>
+        </OutputMap-0>
+        <ThruMap/>
+        <vst3 last-preset-uri="" last-preset-label="" parameter-changed-since-last-preset="1">
+          <Port id="1098888145" value="0.79166668653488159"/>
+          <Port id="398300985" value="0.66562551259994507"/>
+          <Port id="745458731" value="0.66562551259994507"/>
+          <Port id="1398396749" value="0.66562551259994507"/>
+          <Port id="601531054" value="0.66562551259994507"/>
+          <Port id="1734694127" value="0.66562551259994507"/>
+          <Port id="1818927679" value="0.66562551259994507"/>
+          <Port id="1013904118" value="0.65782177448272705"/>
+          <Port id="1257123940" value="0.5"/>
+          <Port id="1652125811" value="0"/>
+          <chunk>VlNUMwEAAAA1NjUzNTQ1MDc1NkM2NDZDNjk3MTc1Njk2NDIwNjQ2NYESAAAAAAAAVnN0VwAAAAgAAAABAAAAAENjbksAABI5RkJDaAAAAAJQdWxkAAEABQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEaFDb250cm9sRGF0YQABBU1pZGlDaGFubmVsRmlsdGVyRGF0YQABBQEBAAAAUHJvZ3JhbQABBQEAAAAASG9zdFRlbXBvAAEJBAAAAAAAAPC/VXNlclByZXNldAABcgVDOlx1c2Vyc1xwY2FjaGVcRmF2b3JpdGVzXFB1cmFmaWVkIEF1ZGlvXExpcXVpZCBEZWF0aCBTbmFyZVxVc2VyIFByZXNldHNcRmFjdG9yeVxNdWx0aSBPdXRwdXQgLSBQcm8gVG9vbHMucHJlc2V0AFZlcnNpb24AAQcFMS4wLjUAAQNNaWRpQXV0b21hdGlvbgAAAEludGVyZmFjZURhdGEAAAEBQ29udGVudAABAVByb2Nlc3NvcgABEwVTY3JpcHQgUHJvY2Vzc29yMQABP0NvbnRyb2wAAQN0eXBlAAEOBVNjcmlwdFNsaWRlcgBpZAABCQVaRU5FUlZVAHZhbHVlAAEJBAAAAAAAAFnAAENvbnRyb2wAAQN0eXBlAAEOBVNjcmlwdFNsaWRlcgBpZAABDQVUdW5pbmdfc2xkcgB2YWx1ZQABCQQAAAAAAAAzQABDb250cm9sAAEDdHlwZQABDgVTY3JpcHRTbGlkZXIAaWQAAQcFVE9QVlUAdmFsdWUAAQkEAAAAAAAAWcAAQ29udHJvbAABA3R5cGUAAQ4FU2NyaXB0U2xpZGVyAGlkAAEHBUJUTVZVAHZhbHVlAAEJBAAAAAAAAFnAAENvbnRyb2wAAQN0eXBlAAEOBVNjcmlwdFNsaWRlcgBpZAABBwVMX0NWVQB2YWx1ZQABCQQAAAAAAABZwABDb250cm9sAAEDdHlwZQABDgVTY3JpcHRTbGlkZXIAaWQAAQcFUl9DVlUAdmFsdWUAAQkEAAAAAAAAWcAAQ29udHJvbAABA3R5cGUAAQ4FU2NyaXB0U2xpZGVyAGlkAAEFBU9ITAB2YWx1ZQABCQQAAAAAAABZwABDb250cm9sAAEDdHlwZQABDgVTY3JpcHRTbGlkZXIAaWQAAQUFT0hSAHZhbHVlAAEJBAAAAAAAAFnAAENvbnRyb2wAAQN0eXBlAAEOBVNjcmlwdFNsaWRlcgBpZAABBwVGQVJfTAB2YWx1ZQABCQQAAAAAAABZwABDb250cm9sAAEDdHlwZQABDgVTY3JpcHRTbGlkZXIAaWQAAQcFRkFSX1IAdmFsdWUAAQkEAAAAAAAAWcAAQ29udHJvbAABA3R5cGUAAQ4FU2NyaXB0U2xpZGVyAGlkAAEIBVU0N2xlZAB2YWx1ZQABCQQAAAAAAABZwABDb250cm9sAAEDdHlwZQABDgVTY3JpcHRTbGlkZXIAaWQAAQcFS1NMRUQAdmFsdWUAAQkEAAAAAAAAWcAAQ29udHJvbAABA3R5cGUAAQ4FU2NyaXB0U2xpZGVyAGlkAAEPBVNOVE9QX1ZMTXNsZHIAdmFsdWUAAQkEAAAAAAAAJsAAQ29udHJvbAABA3R5cGUAAQ4FU2NyaXB0U2xpZGVyAGlkAAEKBUJUTV9zbGRyAHZhbHVlAAEJBAAAAAAAACbAAENvbnRyb2wAAQN0eXBlAAEOBVNjcmlwdFNsaWRlcgBpZAABCQVPSF9zbGRyAHZhbHVlAAEJBAAAAAAAACbAAENvbnRyb2wAAQN0eXBlAAEOBVNjcmlwdFNsaWRlcgBpZAABDAVDTE9TRV9zbGRyAHZhbHVlAAEJBAAAAAAAACbAAENvbnRyb2wAAQN0eXBlAAEOBVNjcmlwdFNsaWRlcgBpZAABCgVGQVJfc2xkcgB2YWx1ZQABCQQAAAAAAAAmwABDb250cm9sAAEDdHlwZQABDgVTY3JpcHRTbGlkZXIAaWQAAQkFVTQ3c2xkcgB2YWx1ZQABCQQAAAAAAAAmwABDb250cm9sAAEDdHlwZQABDgVTY3JpcHRTbGlkZXIAaWQAAQoFS1NfU0xEUlQAdmFsdWUAAQkEAAAAAJmZJsAAQ29udHJvbAABA3R5cGUAAQ4FU2NyaXB0U2xpZGVyAGlkAAEMBVJpbVRyaWdnZXIAdmFsdWUAAQkEAAAAAAAAQ0AAQ29udHJvbAABA3R5cGUAAQ4FU2NyaXB0U2xpZGVyAGlkAAENBUZsYW1UcmlnZ2VyAHZhbHVlAAEJBAAAAAAAAERAAENvbnRyb2wAAQN0eXBlAAEOBVNjcmlwdFNsaWRlcgBpZAABDgVNdWx0aVRyaWdnZXIAdmFsdWUAAQkEAAAAAACAREAAQ29udHJvbAABA3R5cGUAAQ4FU2NyaXB0QnV0dG9uAGlkAAEKBWJ0bk11dGUwAHZhbHVlAAEJBAAAAAAAAAAAAENvbnRyb2wAAQN0eXBlAAEOBVNjcmlwdEJ1dHRvbgBpZAABCgVidG5NdXRlMQB2YWx1ZQABCQQAAAAAAAAAAABDb250cm9sAAEDdHlwZQABDgVTY3JpcHRCdXR0b24AaWQAAQoFYnRuTXV0ZTIAdmFsdWUAAQkEAAAAAAAAAAAAQ29udHJvbAABA3R5cGUAAQ4FU2NyaXB0QnV0dG9uAGlkAAEKBWJ0bk11dGUzAHZhbHVlAAEJBAAAAAAAAAAAAENvbnRyb2wAAQN0eXBlAAEOBVNjcmlwdEJ1dHRvbgBpZAABCgVidG5NdXRlNAB2YWx1ZQABCQQAAAAAAAAAAABDb250cm9sAAEDdHlwZQABDgVTY3JpcHRCdXR0b24AaWQAAQoFYnRuTXV0ZTUAdmFsdWUAAQkEAAAAAAAAAAAAQ29udHJvbAABA3R5cGUAAQ4FU2NyaXB0QnV0dG9uAGlkAAEKBWJ0bk11dGU2AHZhbHVlAAEJBAAAAAAAAAAAAENvbnRyb2wAAQN0eXBlAAEOBVNjcmlwdEJ1dHRvbgBpZAABCgVidG5Tb2xvMAB2YWx1ZQABCQQAAAAAAAAAAABDb250cm9sAAEDdHlwZQABDgVTY3JpcHRCdXR0b24AaWQAAQoFYnRuU29sbzEAdmFsdWUAAQkEAAAAAAAAAAAAQ29udHJvbAABA3R5cGUAAQ4FU2NyaXB0QnV0dG9uAGlkAAEKBWJ0blNvbG8yAHZhbHVlAAEJBAAAAAAAAAAAAENvbnRyb2wAAQN0eXBlAAEOBVNjcmlwdEJ1dHRvbgBpZAABCgVidG5Tb2xvMwB2YWx1ZQABCQQAAAAAAAAAAABDb250cm9sAAEDdHlwZQABDgVTY3JpcHRCdXR0b24AaWQAAQoFYnRuU29sbzQAdmFsdWUAAQkEAAAAAAAAAAAAQ29udHJvbAABA3R5cGUAAQ4FU2NyaXB0QnV0dG9uAGlkAAEKBWJ0blNvbG81AHZhbHVlAAEJBAAAAAAAAAAAAENvbnRyb2wAAQN0eXBlAAEOBVNjcmlwdEJ1dHRvbgBpZAABCgVidG5Tb2xvNgB2YWx1ZQABCQQAAAAAAAAAAABDb250cm9sAAEDdHlwZQABEAVTY3JpcHRDb21ib0JveABpZAABDwVTTkFSRVRPUE9VUFVUAHZhbHVlAAEJBAAAAAAAAABAAENvbnRyb2wAAQN0eXBlAAEQBVNjcmlwdENvbWJvQm94AGlkAAEPBVNOQVJFQlRNT1VQVVQAdmFsdWUAAQkEAAAAAAAACEAAQ29udHJvbAABA3R5cGUAARAFU2NyaXB0Q29tYm9Cb3gAaWQAAQgFVTQ3T3V0AHZhbHVlAAEJBAAAAAAAABRAAENvbnRyb2wAAQN0eXBlAAEQBVNjcmlwdENvbWJvQm94AGlkAAEIBU9IU091dAB2YWx1ZQABCQQAAAAAAAAYQABDb250cm9sAAEDdHlwZQABEAVTY3JpcHRDb21ib0JveABpZAABCwVDTE9TRV9vdXQAdmFsdWUAAQkEAAAAAAAAHEAAQ29udHJvbAABA3R5cGUAARAFU2NyaXB0Q29tYm9Cb3gAaWQAAQkFRmFyX291dAB2YWx1ZQABCQQAAAAAAAAgQABDb250cm9sAAEDdHlwZQABEAVTY3JpcHRDb21ib0JveABpZAABCwVTSEVMTF9PVVQAdmFsdWUAAQkEAAAAAAAAEEAAQ29udHJvbAABA3R5cGUAAQ4FU2NyaXB0U2xpZGVyAGlkAAENBU1BU1RFUl9zbGRyAHZhbHVlAAEJBAAAAAAAAPA/AENvbnRyb2wAAQN0eXBlAAEOBVNjcmlwdEJ1dHRvbgBpZAABDAVPTkVTSE9UQlROAHZhbHVlAAEJBAAAAAAAAAAAAENvbnRyb2wAAQN0eXBlAAEQBVNjcmlwdENvbWJvQm94AGlkAAEPBVJJTVNIT1RfY29tYm8AdmFsdWUAAQkEAAAAAACAQ0AAQ29udHJvbAABA3R5cGUAARAFU2NyaXB0Q29tYm9Cb3gAaWQAAQwFRkxBTV9jb21ibwB2YWx1ZQABCQQAAAAAAIBEQABDb250cm9sAAEDdHlwZQABEAVTY3JpcHRDb21ib0JveABpZAABDQVNdWx0aV9jb21ibwB2YWx1ZQABCQQAAAAAAABFQABDb250cm9sAAEDdHlwZQABDQVTY3JpcHRMYWJlbABpZAABBgVVSVMyAHZhbHVlAAEGBTEyNSUAAENvbnRyb2wAAQN0eXBlAAENBVNjcmlwdExhYmVsAGlkAAENBUxhYmVsUHJlc2V0AHZhbHVlAAEaBU11bHRpIE91dHB1dCAtIFBybyBUb29scwAAQ29udHJvbAABA3R5cGUAAQ4FU2NyaXB0QnV0dG9uAGlkAAEPBVNjcmlwdEJ1dHRvbjEAdmFsdWUAAQkGAAAAAAAAAAAAQ29udHJvbAABA3R5cGUAAQ4FU2NyaXB0QnV0dG9uAGlkAAEPBVNjcmlwdEJ1dHRvbjIAdmFsdWUAAQkGAAAAAAAAAAAAQ29udHJvbAABA3R5cGUAAQ4FU2NyaXB0QnV0dG9uAGlkAAEPBVNhdmVhc2RlZmF1bHQAdmFsdWUAAQkEAAAAAAAAAAAAQ29udHJvbAABA3R5cGUAAQ4FU2NyaXB0QnV0dG9uAGlkAAEMBWxvYWRkZWFmdWwAdmFsdWUAAQkEAAAAAAAAAAAAQ29udHJvbAABA3R5cGUAAQ4FU2NyaXB0QnV0dG9uAGlkAAEPBUF1dGhvcGx1Z19idG4AdmFsdWUAAQkEAAAAAAAAAAAAQ29udHJvbAABA3R5cGUAAQ4FU2NyaXB0QnV0dG9uAGlkAAEPBVBvbGFyaXR5RmlscDEAdmFsdWUAAQkEAAAAAAAAAAAAQ29udHJvbAABA3R5cGUAAQ4FU2NyaXB0QnV0dG9uAGlkAAEPBVBvbGFyaXR5RmlscDIAdmFsdWUAAQkEAAAAAAAAAAAAQ29udHJvbAABA3R5cGUAAQ4FU2NyaXB0QnV0dG9uAGlkAAEPBVBvbGFyaXR5RmlscDMAdmFsdWUAAQkEAAAAAAAAAAAAQ29udHJvbAABA3R5cGUAAQ4FU2NyaXB0QnV0dG9uAGlkAAEPBVBvbGFyaXR5RmlscDQAdmFsdWUAAQkEAAAAAAAA8D8AQ29udHJvbAABA3R5cGUAAQ4FU2NyaXB0QnV0dG9uAGlkAAEPBVBvbGFyaXR5RmlscDUAdmFsdWUAAQkEAAAAAAAA8D8AQ29udHJvbAABA3R5cGUAAQ4FU2NyaXB0QnV0dG9uAGlkAAEPBVBvbGFyaXR5RmlscDYAdmFsdWUAAQkEAAAAAAAA8D8AQ29udHJvbAABA3R5cGUAAQ4FU2NyaXB0QnV0dG9uAGlkAAEPBVBvbGFyaXR5RmlscDcAdmFsdWUAAQkEAAAAAAAA8D8AQ29udHJvbAABA3R5cGUAAQ4FU2NyaXB0QnV0dG9uAGlkAAEOBUdMT0JBTFBPUkxBUgB2YWx1ZQABCQQAAAAAAAAAAABNUEVEYXRhAAEBRW5hYmxlZAABAQMAAAAAAAAAAABKVUNFUHJpdmF0ZURhdGEAAQFCeXBhc3MAAQEDAB0AAAAAAAAASlVDRVByaXZhdGVEYXRhTGlzdAEAAABDb21wMAAAAAAAAABREgAAAAAAAA==</chunk>
+        </vst3>
+        <Controllable name="SNARE TUNING" id="75624" flags="" value="0.75" parameter="0"/>
+        <Controllable name="Snare Top" id="75626" flags="" value="0.66562551259994507" parameter="1"/>
+        <Controllable name="Snare Bottom" id="75628" flags="" value="0.66562551259994507" parameter="2"/>
+        <Controllable name="OHS" id="75630" flags="" value="0.66562551259994507" parameter="3"/>
+        <Controllable name="Close Rooms" id="75632" flags="" value="0" parameter="4"/>
+        <Controllable name="Far Rooms" id="75634" flags="" value="0.66562551259994507" parameter="5"/>
+        <Controllable name="U47" id="75636" flags="" value="0.66562551259994507" parameter="6"/>
+        <Controllable name="Shells" id="75638" flags="" value="0.66562551259994507" parameter="7"/>
+        <Controllable name="Master Volume" id="75640" flags="" value="0.51499998569488525" parameter="8"/>
+        <Controllable name="Bypass" id="75642" flags="Toggle" value="0" parameter="9"/>
+      </Processor>
+      <Processor id="75389" name="Amp" active="1" user-latency="0" use-user-latency="0" type="amp">
+        <Automation>
+          <AutomationList automation-id="gain" id="75363" interpolation-style="Exponential" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="gaincontrol" id="75362" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="75393" name="meter-Liquid Death Snare" active="1" user-latency="0" use-user-latency="0" type="meter"/>
+      <Processor id="75394" name="drm_LDS" active="1" user-latency="0" use-user-latency="0" own-input="1" own-output="0" output="drm_LDS" type="main-outs" role="Main">
+        <PannerShell bypassed="1" user-panner="" linked-to-route="1"/>
+      </Processor>
+      <Slavable/>
+      <ScaleProvider key-enforcement=""/>
+      <Controllable name="monitor" id="75402" flags="RealTime" value="0" monitoring=""/>
+      <Controllable name="rec-safe" id="75400" flags="Toggle,RealTime" value="0"/>
+      <Controllable name="rec-enable" id="75398" flags="Toggle,RealTime" value="0"/>
+    </Route>
+    <Route version="7004" id="76265" name="DRM_LDS_TOP" default-type="audio" strict-io="1" active="1" denormal-protection="0" meter-point="MeterPostFader" disk-io-point="DiskIOPreFader" meter-type="MeterPeak">
+      <PresentationInfo order="22" flags="AudioBus,OrderSet" color="4278190335"/>
+      <Controllable name="solo" id="76273" flags="Toggle,RealTime" value="0" self-solo="0" soloed-by-upstream="0" soloed-by-downstream="0"/>
+      <Controllable name="solo-iso" id="76279" flags="Toggle,RealTime" value="0" solo-isolated="0"/>
+      <Controllable name="solo-safe" id="76281" flags="Toggle" value="0" solo-safe="0"/>
+      <IO name="DRM_LDS_TOP" id="76294" direction="Input" default-type="audio">
+        <Port name="DRM_LDS_TOP/audio_in 1" type="audio" direction="Input">
+          <Connection other="drm_LDS 1/audio_out 3"/>
+          <Connection other="drm_LDS/audio_out 3"/>
+        </Port>
+        <Port name="DRM_LDS_TOP/audio_in 2" type="audio" direction="Input">
+          <Connection other="drm_LDS 1/audio_out 4"/>
+          <Connection other="drm_LDS/audio_out 4"/>
+        </Port>
+      </IO>
+      <IO name="DRM_LDS_TOP" id="76295" direction="Output" default-type="audio">
+        <Port name="DRM_LDS_TOP/audio_out 1" type="audio" direction="Output">
+          <Connection other="DRUMS/audio_in 1"/>
+        </Port>
+        <Port name="DRM_LDS_TOP/audio_out 2" type="audio" direction="Output">
+          <Connection other="DRUMS/audio_in 2"/>
+        </Port>
+      </IO>
+      <MuteMaster mute-point="PostFader,Listen,Main,SurroundSend" muted="0"/>
+      <Controllable name="mute" id="76275" flags="Toggle,RealTime" value="0"/>
+      <Controllable name="phase" id="76277" flags="Toggle" value="0" phase-invert="00"/>
+      <Automation>
+        <AutomationList automation-id="solo" id="76274" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="solo-iso" id="76280" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="solo-safe" id="76282" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="mute" id="76276" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="phase" id="76278" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+      </Automation>
+      <Pannable>
+        <Controllable name="pan-azimuth" id="76284" flags="" value="0.5"/>
+        <Controllable name="pan-width" id="76288" flags="" value="0"/>
+        <Controllable name="pan-elevation" id="76286" flags="" value="0"/>
+        <Controllable name="pan-frontback" id="76290" flags="" value="0"/>
+        <Controllable name="pan-lfe" id="76292" flags="" value="0"/>
+        <Automation>
+          <AutomationList automation-id="pan-azimuth" id="76285" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-elevation" id="76287" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-width" id="76289" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-frontback" id="76291" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-lfe" id="76293" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+        </Automation>
+      </Pannable>
+      <Processor id="76304" name="Return" active="1" user-latency="0" use-user-latency="0" type="intreturn"/>
+      <Processor id="76297" name="Polarity" active="1" user-latency="0" use-user-latency="0" type="polarity"/>
+      <Processor id="76299" name="Amp" active="1" user-latency="0" use-user-latency="0" type="trim">
+        <Automation>
+          <AutomationList automation-id="trim" id="76272" interpolation-style="Logarithmic" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="trimcontrol" id="76271" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="76296" name="Amp" active="1" user-latency="0" use-user-latency="0" type="amp">
+        <Automation>
+          <AutomationList automation-id="gain" id="76270" interpolation-style="Exponential" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="gaincontrol" id="76269" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="76300" name="meter-DRM_LDS 1" active="1" user-latency="0" use-user-latency="0" type="meter"/>
+      <Processor id="76301" name="DRM_LDS_TOP" active="1" user-latency="0" use-user-latency="0" own-input="1" own-output="0" output="DRM_LDS_TOP" type="main-outs" role="Main">
+        <PannerShell bypassed="0" user-panner="" linked-to-route="1"/>
+      </Processor>
+      <Slavable/>
+      <ScaleProvider key-enforcement=""/>
+    </Route>
+    <Route version="7004" id="76305" name="DRM_LDS_BTM" default-type="audio" strict-io="1" active="1" denormal-protection="0" meter-point="MeterPostFader" disk-io-point="DiskIOPreFader" meter-type="MeterPeak">
+      <PresentationInfo order="23" flags="AudioBus,OrderSet" color="4278190335"/>
+      <Controllable name="solo" id="76313" flags="Toggle,RealTime" value="0" self-solo="0" soloed-by-upstream="0" soloed-by-downstream="0"/>
+      <Controllable name="solo-iso" id="76319" flags="Toggle,RealTime" value="0" solo-isolated="0"/>
+      <Controllable name="solo-safe" id="76321" flags="Toggle" value="0" solo-safe="0"/>
+      <IO name="DRM_LDS_BTM" id="76334" direction="Input" default-type="audio">
+        <Port name="DRM_LDS_BTM/audio_in 1" type="audio" direction="Input">
+          <Connection other="drm_LDS 1/audio_out 5"/>
+          <Connection other="drm_LDS/audio_out 5"/>
+        </Port>
+        <Port name="DRM_LDS_BTM/audio_in 2" type="audio" direction="Input">
+          <Connection other="drm_LDS 1/audio_out 6"/>
+          <Connection other="drm_LDS/audio_out 6"/>
+        </Port>
+      </IO>
+      <IO name="DRM_LDS_BTM" id="76335" direction="Output" default-type="audio">
+        <Port name="DRM_LDS_BTM/audio_out 1" type="audio" direction="Output">
+          <Connection other="DRUMS/audio_in 1"/>
+        </Port>
+        <Port name="DRM_LDS_BTM/audio_out 2" type="audio" direction="Output">
+          <Connection other="DRUMS/audio_in 2"/>
+        </Port>
+      </IO>
+      <MuteMaster mute-point="PostFader,Listen,Main,SurroundSend" muted="0"/>
+      <Controllable name="mute" id="76315" flags="Toggle,RealTime" value="0"/>
+      <Controllable name="phase" id="76317" flags="Toggle" value="0" phase-invert="00"/>
+      <Automation>
+        <AutomationList automation-id="solo" id="76314" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="solo-iso" id="76320" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="solo-safe" id="76322" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="mute" id="76316" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="phase" id="76318" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+      </Automation>
+      <Pannable>
+        <Controllable name="pan-azimuth" id="76324" flags="" value="0.5"/>
+        <Controllable name="pan-width" id="76328" flags="" value="0"/>
+        <Controllable name="pan-elevation" id="76326" flags="" value="0"/>
+        <Controllable name="pan-frontback" id="76330" flags="" value="0"/>
+        <Controllable name="pan-lfe" id="76332" flags="" value="0"/>
+        <Automation>
+          <AutomationList automation-id="pan-azimuth" id="76325" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-elevation" id="76327" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-width" id="76329" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-frontback" id="76331" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-lfe" id="76333" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+        </Automation>
+      </Pannable>
+      <Processor id="76344" name="Return" active="1" user-latency="0" use-user-latency="0" type="intreturn"/>
+      <Processor id="76337" name="Polarity" active="1" user-latency="0" use-user-latency="0" type="polarity"/>
+      <Processor id="76339" name="Amp" active="1" user-latency="0" use-user-latency="0" type="trim">
+        <Automation>
+          <AutomationList automation-id="trim" id="76312" interpolation-style="Logarithmic" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="trimcontrol" id="76311" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="76336" name="Amp" active="1" user-latency="0" use-user-latency="0" type="amp">
+        <Automation>
+          <AutomationList automation-id="gain" id="76310" interpolation-style="Exponential" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="gaincontrol" id="76309" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="76340" name="meter-DRM_LDS 2" active="1" user-latency="0" use-user-latency="0" type="meter"/>
+      <Processor id="76341" name="DRM_LDS_BTM" active="1" user-latency="0" use-user-latency="0" own-input="1" own-output="0" output="DRM_LDS_BTM" type="main-outs" role="Main">
+        <PannerShell bypassed="0" user-panner="" linked-to-route="1"/>
+      </Processor>
+      <Slavable/>
+      <ScaleProvider key-enforcement=""/>
+    </Route>
+    <Route version="7004" id="76345" name="DRM_LDS_SHELL" default-type="audio" strict-io="1" active="1" denormal-protection="0" meter-point="MeterPostFader" disk-io-point="DiskIOPreFader" meter-type="MeterPeak">
+      <PresentationInfo order="24" flags="AudioBus,OrderSet" color="4278190335"/>
+      <Controllable name="solo" id="76353" flags="Toggle,RealTime" value="0" self-solo="0" soloed-by-upstream="0" soloed-by-downstream="0"/>
+      <Controllable name="solo-iso" id="76359" flags="Toggle,RealTime" value="0" solo-isolated="0"/>
+      <Controllable name="solo-safe" id="76361" flags="Toggle" value="0" solo-safe="0"/>
+      <IO name="DRM_LDS_SHELL" id="76374" direction="Input" default-type="audio">
+        <Port name="DRM_LDS_SHELL/audio_in 1" type="audio" direction="Input">
+          <Connection other="drm_LDS 1/audio_out 7"/>
+          <Connection other="drm_LDS/audio_out 7"/>
+        </Port>
+        <Port name="DRM_LDS_SHELL/audio_in 2" type="audio" direction="Input">
+          <Connection other="drm_LDS 1/audio_out 8"/>
+          <Connection other="drm_LDS/audio_out 8"/>
+        </Port>
+      </IO>
+      <IO name="DRM_LDS_SHELL" id="76375" direction="Output" default-type="audio">
+        <Port name="DRM_LDS_SHELL/audio_out 1" type="audio" direction="Output">
+          <Connection other="DRUMS/audio_in 1"/>
+        </Port>
+        <Port name="DRM_LDS_SHELL/audio_out 2" type="audio" direction="Output">
+          <Connection other="DRUMS/audio_in 2"/>
+        </Port>
+      </IO>
+      <MuteMaster mute-point="PostFader,Listen,Main,SurroundSend" muted="0"/>
+      <Controllable name="mute" id="76355" flags="Toggle,RealTime" value="0"/>
+      <Controllable name="phase" id="76357" flags="Toggle" value="0" phase-invert="00"/>
+      <Automation>
+        <AutomationList automation-id="solo" id="76354" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="solo-iso" id="76360" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="solo-safe" id="76362" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="mute" id="76356" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="phase" id="76358" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+      </Automation>
+      <Pannable>
+        <Controllable name="pan-azimuth" id="76364" flags="" value="0.5"/>
+        <Controllable name="pan-width" id="76368" flags="" value="0"/>
+        <Controllable name="pan-elevation" id="76366" flags="" value="0"/>
+        <Controllable name="pan-frontback" id="76370" flags="" value="0"/>
+        <Controllable name="pan-lfe" id="76372" flags="" value="0"/>
+        <Automation>
+          <AutomationList automation-id="pan-azimuth" id="76365" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-elevation" id="76367" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-width" id="76369" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-frontback" id="76371" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-lfe" id="76373" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+        </Automation>
+      </Pannable>
+      <Processor id="76384" name="Return" active="1" user-latency="0" use-user-latency="0" type="intreturn"/>
+      <Processor id="76377" name="Polarity" active="1" user-latency="0" use-user-latency="0" type="polarity"/>
+      <Processor id="76379" name="Amp" active="1" user-latency="0" use-user-latency="0" type="trim">
+        <Automation>
+          <AutomationList automation-id="trim" id="76352" interpolation-style="Logarithmic" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="trimcontrol" id="76351" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="76376" name="Amp" active="1" user-latency="0" use-user-latency="0" type="amp">
+        <Automation>
+          <AutomationList automation-id="gain" id="76350" interpolation-style="Exponential" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="gaincontrol" id="76349" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="76380" name="meter-DRM_LDS 3" active="1" user-latency="0" use-user-latency="0" type="meter"/>
+      <Processor id="76381" name="DRM_LDS_SHELL" active="1" user-latency="0" use-user-latency="0" own-input="1" own-output="0" output="DRM_LDS_SHELL" type="main-outs" role="Main">
+        <PannerShell bypassed="0" user-panner="" linked-to-route="1"/>
+      </Processor>
+      <Slavable/>
+      <ScaleProvider key-enforcement=""/>
+    </Route>
+    <Route version="7004" id="76385" name="DRM_LDS_U47" default-type="audio" strict-io="1" active="1" denormal-protection="0" meter-point="MeterPostFader" disk-io-point="DiskIOPreFader" meter-type="MeterPeak">
+      <PresentationInfo order="25" flags="AudioBus,OrderSet" color="4278190335"/>
+      <Controllable name="solo" id="76393" flags="Toggle,RealTime" value="0" self-solo="0" soloed-by-upstream="0" soloed-by-downstream="0"/>
+      <Controllable name="solo-iso" id="76399" flags="Toggle,RealTime" value="0" solo-isolated="0"/>
+      <Controllable name="solo-safe" id="76401" flags="Toggle" value="0" solo-safe="0"/>
+      <IO name="DRM_LDS_U47" id="76414" direction="Input" default-type="audio">
+        <Port name="DRM_LDS_U47/audio_in 1" type="audio" direction="Input">
+          <Connection other="drm_LDS 1/audio_out 9"/>
+          <Connection other="drm_LDS/audio_out 9"/>
+        </Port>
+        <Port name="DRM_LDS_U47/audio_in 2" type="audio" direction="Input">
+          <Connection other="drm_LDS 1/audio_out 10"/>
+          <Connection other="drm_LDS/audio_out 10"/>
+        </Port>
+      </IO>
+      <IO name="DRM_LDS_U47" id="76415" direction="Output" default-type="audio">
+        <Port name="DRM_LDS_U47/audio_out 1" type="audio" direction="Output">
+          <Connection other="DRUMS/audio_in 1"/>
+        </Port>
+        <Port name="DRM_LDS_U47/audio_out 2" type="audio" direction="Output">
+          <Connection other="DRUMS/audio_in 2"/>
+        </Port>
+      </IO>
+      <MuteMaster mute-point="PostFader,Listen,Main,SurroundSend" muted="0"/>
+      <Controllable name="mute" id="76395" flags="Toggle,RealTime" value="0"/>
+      <Controllable name="phase" id="76397" flags="Toggle" value="0" phase-invert="00"/>
+      <Automation>
+        <AutomationList automation-id="solo" id="76394" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="solo-iso" id="76400" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="solo-safe" id="76402" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="mute" id="76396" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="phase" id="76398" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+      </Automation>
+      <Pannable>
+        <Controllable name="pan-azimuth" id="76404" flags="" value="0.5"/>
+        <Controllable name="pan-width" id="76408" flags="" value="0"/>
+        <Controllable name="pan-elevation" id="76406" flags="" value="0"/>
+        <Controllable name="pan-frontback" id="76410" flags="" value="0"/>
+        <Controllable name="pan-lfe" id="76412" flags="" value="0"/>
+        <Automation>
+          <AutomationList automation-id="pan-azimuth" id="76405" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-elevation" id="76407" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-width" id="76409" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-frontback" id="76411" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-lfe" id="76413" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+        </Automation>
+      </Pannable>
+      <Processor id="76424" name="Return" active="1" user-latency="0" use-user-latency="0" type="intreturn"/>
+      <Processor id="76417" name="Polarity" active="1" user-latency="0" use-user-latency="0" type="polarity"/>
+      <Processor id="76419" name="Amp" active="1" user-latency="0" use-user-latency="0" type="trim">
+        <Automation>
+          <AutomationList automation-id="trim" id="76392" interpolation-style="Logarithmic" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="trimcontrol" id="76391" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="76416" name="Amp" active="1" user-latency="0" use-user-latency="0" type="amp">
+        <Automation>
+          <AutomationList automation-id="gain" id="76390" interpolation-style="Exponential" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="gaincontrol" id="76389" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="76420" name="meter-DRM_LDS 4" active="1" user-latency="0" use-user-latency="0" type="meter"/>
+      <Processor id="76421" name="DRM_LDS_U47" active="1" user-latency="0" use-user-latency="0" own-input="1" own-output="0" output="DRM_LDS_U47" type="main-outs" role="Main">
+        <PannerShell bypassed="0" user-panner="" linked-to-route="1"/>
+      </Processor>
+      <Slavable/>
+      <ScaleProvider key-enforcement=""/>
+    </Route>
+    <Route version="7004" id="76425" name="DRM_LDS_OHS" default-type="audio" strict-io="1" active="1" denormal-protection="0" meter-point="MeterPostFader" disk-io-point="DiskIOPreFader" meter-type="MeterPeak">
+      <PresentationInfo order="26" flags="AudioBus,OrderSet" color="4278190335"/>
+      <Controllable name="solo" id="76433" flags="Toggle,RealTime" value="0" self-solo="0" soloed-by-upstream="0" soloed-by-downstream="0"/>
+      <Controllable name="solo-iso" id="76439" flags="Toggle,RealTime" value="0" solo-isolated="0"/>
+      <Controllable name="solo-safe" id="76441" flags="Toggle" value="0" solo-safe="0"/>
+      <IO name="DRM_LDS_OHS" id="76454" direction="Input" default-type="audio">
+        <Port name="DRM_LDS_OHS/audio_in 1" type="audio" direction="Input">
+          <Connection other="drm_LDS 1/audio_out 11"/>
+          <Connection other="drm_LDS/audio_out 11"/>
+        </Port>
+        <Port name="DRM_LDS_OHS/audio_in 2" type="audio" direction="Input">
+          <Connection other="drm_LDS 1/audio_out 12"/>
+          <Connection other="drm_LDS/audio_out 12"/>
+        </Port>
+      </IO>
+      <IO name="DRM_LDS_OHS" id="76455" direction="Output" default-type="audio">
+        <Port name="DRM_LDS_OHS/audio_out 1" type="audio" direction="Output">
+          <Connection other="DRUMS/audio_in 1"/>
+        </Port>
+        <Port name="DRM_LDS_OHS/audio_out 2" type="audio" direction="Output">
+          <Connection other="DRUMS/audio_in 2"/>
+        </Port>
+      </IO>
+      <MuteMaster mute-point="PostFader,Listen,Main,SurroundSend" muted="0"/>
+      <Controllable name="mute" id="76435" flags="Toggle,RealTime" value="0"/>
+      <Controllable name="phase" id="76437" flags="Toggle" value="0" phase-invert="00"/>
+      <Automation>
+        <AutomationList automation-id="solo" id="76434" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="solo-iso" id="76440" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="solo-safe" id="76442" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="mute" id="76436" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="phase" id="76438" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+      </Automation>
+      <Pannable>
+        <Controllable name="pan-azimuth" id="76444" flags="" value="0.5"/>
+        <Controllable name="pan-width" id="76448" flags="" value="0"/>
+        <Controllable name="pan-elevation" id="76446" flags="" value="0"/>
+        <Controllable name="pan-frontback" id="76450" flags="" value="0"/>
+        <Controllable name="pan-lfe" id="76452" flags="" value="0"/>
+        <Automation>
+          <AutomationList automation-id="pan-azimuth" id="76445" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-elevation" id="76447" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-width" id="76449" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-frontback" id="76451" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-lfe" id="76453" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+        </Automation>
+      </Pannable>
+      <Processor id="76464" name="Return" active="1" user-latency="0" use-user-latency="0" type="intreturn"/>
+      <Processor id="76457" name="Polarity" active="1" user-latency="0" use-user-latency="0" type="polarity"/>
+      <Processor id="76459" name="Amp" active="1" user-latency="0" use-user-latency="0" type="trim">
+        <Automation>
+          <AutomationList automation-id="trim" id="76432" interpolation-style="Logarithmic" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="trimcontrol" id="76431" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="76456" name="Amp" active="1" user-latency="0" use-user-latency="0" type="amp">
+        <Automation>
+          <AutomationList automation-id="gain" id="76430" interpolation-style="Exponential" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="gaincontrol" id="76429" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="76460" name="meter-DRM_LDS 5" active="1" user-latency="0" use-user-latency="0" type="meter"/>
+      <Processor id="76461" name="DRM_LDS_OHS" active="1" user-latency="0" use-user-latency="0" own-input="1" own-output="0" output="DRM_LDS_OHS" type="main-outs" role="Main">
+        <PannerShell bypassed="0" user-panner="" linked-to-route="1"/>
+      </Processor>
+      <Slavable/>
+      <ScaleProvider key-enforcement=""/>
+    </Route>
+    <Route version="7004" id="76465" name="DRM_LDS_CLOSE" default-type="audio" strict-io="1" active="1" denormal-protection="0" meter-point="MeterPostFader" disk-io-point="DiskIOPreFader" meter-type="MeterPeak">
+      <PresentationInfo order="27" flags="AudioBus,OrderSet" color="4278190335"/>
+      <Controllable name="solo" id="76473" flags="Toggle,RealTime" value="0" self-solo="0" soloed-by-upstream="0" soloed-by-downstream="0"/>
+      <Controllable name="solo-iso" id="76479" flags="Toggle,RealTime" value="0" solo-isolated="0"/>
+      <Controllable name="solo-safe" id="76481" flags="Toggle" value="0" solo-safe="0"/>
+      <IO name="DRM_LDS_CLOSE" id="76494" direction="Input" default-type="audio">
+        <Port name="DRM_LDS_CLOSE/audio_in 1" type="audio" direction="Input">
+          <Connection other="drm_LDS 1/audio_out 13"/>
+          <Connection other="drm_LDS/audio_out 13"/>
+        </Port>
+        <Port name="DRM_LDS_CLOSE/audio_in 2" type="audio" direction="Input">
+          <Connection other="drm_LDS 1/audio_out 14"/>
+          <Connection other="drm_LDS/audio_out 14"/>
+        </Port>
+      </IO>
+      <IO name="DRM_LDS_CLOSE" id="76495" direction="Output" default-type="audio">
+        <Port name="DRM_LDS_CLOSE/audio_out 1" type="audio" direction="Output">
+          <Connection other="DRUMS/audio_in 1"/>
+        </Port>
+        <Port name="DRM_LDS_CLOSE/audio_out 2" type="audio" direction="Output">
+          <Connection other="DRUMS/audio_in 2"/>
+        </Port>
+      </IO>
+      <MuteMaster mute-point="PostFader,Listen,Main,SurroundSend" muted="0"/>
+      <Controllable name="mute" id="76475" flags="Toggle,RealTime" value="0"/>
+      <Controllable name="phase" id="76477" flags="Toggle" value="0" phase-invert="00"/>
+      <Automation>
+        <AutomationList automation-id="solo" id="76474" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="solo-iso" id="76480" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="solo-safe" id="76482" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="mute" id="76476" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="phase" id="76478" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+      </Automation>
+      <Pannable>
+        <Controllable name="pan-azimuth" id="76484" flags="" value="0.5"/>
+        <Controllable name="pan-width" id="76488" flags="" value="0"/>
+        <Controllable name="pan-elevation" id="76486" flags="" value="0"/>
+        <Controllable name="pan-frontback" id="76490" flags="" value="0"/>
+        <Controllable name="pan-lfe" id="76492" flags="" value="0"/>
+        <Automation>
+          <AutomationList automation-id="pan-azimuth" id="76485" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-elevation" id="76487" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-width" id="76489" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-frontback" id="76491" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-lfe" id="76493" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+        </Automation>
+      </Pannable>
+      <Processor id="76504" name="Return" active="1" user-latency="0" use-user-latency="0" type="intreturn"/>
+      <Processor id="76497" name="Polarity" active="1" user-latency="0" use-user-latency="0" type="polarity"/>
+      <Processor id="76499" name="Amp" active="1" user-latency="0" use-user-latency="0" type="trim">
+        <Automation>
+          <AutomationList automation-id="trim" id="76472" interpolation-style="Logarithmic" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="trimcontrol" id="76471" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="76496" name="Amp" active="1" user-latency="0" use-user-latency="0" type="amp">
+        <Automation>
+          <AutomationList automation-id="gain" id="76470" interpolation-style="Exponential" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="gaincontrol" id="76469" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="76500" name="meter-DRM_LDS 6" active="1" user-latency="0" use-user-latency="0" type="meter"/>
+      <Processor id="76501" name="DRM_LDS_CLOSE" active="1" user-latency="0" use-user-latency="0" own-input="1" own-output="0" output="DRM_LDS_CLOSE" type="main-outs" role="Main">
+        <PannerShell bypassed="0" user-panner="" linked-to-route="1"/>
+      </Processor>
+      <Slavable/>
+      <ScaleProvider key-enforcement=""/>
+    </Route>
+    <Route version="7004" id="76505" name="DRM_LDS_FAR" default-type="audio" strict-io="1" active="1" denormal-protection="0" meter-point="MeterPostFader" disk-io-point="DiskIOPreFader" meter-type="MeterPeak">
+      <PresentationInfo order="28" flags="AudioBus,OrderSet" color="4278190335"/>
+      <Controllable name="solo" id="76513" flags="Toggle,RealTime" value="0" self-solo="0" soloed-by-upstream="0" soloed-by-downstream="0"/>
+      <Controllable name="solo-iso" id="76519" flags="Toggle,RealTime" value="0" solo-isolated="0"/>
+      <Controllable name="solo-safe" id="76521" flags="Toggle" value="0" solo-safe="0"/>
+      <IO name="DRM_LDS_FAR" id="76534" direction="Input" default-type="audio">
+        <Port name="DRM_LDS_FAR/audio_in 1" type="audio" direction="Input">
+          <Connection other="drm_LDS 1/audio_out 15"/>
+          <Connection other="drm_LDS/audio_out 15"/>
+        </Port>
+        <Port name="DRM_LDS_FAR/audio_in 2" type="audio" direction="Input">
+          <Connection other="drm_LDS 1/audio_out 16"/>
+          <Connection other="drm_LDS/audio_out 16"/>
+        </Port>
+      </IO>
+      <IO name="DRM_LDS_FAR" id="76535" direction="Output" default-type="audio">
+        <Port name="DRM_LDS_FAR/audio_out 1" type="audio" direction="Output">
+          <Connection other="DRUMS/audio_in 1"/>
+        </Port>
+        <Port name="DRM_LDS_FAR/audio_out 2" type="audio" direction="Output">
+          <Connection other="DRUMS/audio_in 2"/>
+        </Port>
+      </IO>
+      <MuteMaster mute-point="PostFader,Listen,Main,SurroundSend" muted="0"/>
+      <Controllable name="mute" id="76515" flags="Toggle,RealTime" value="0"/>
+      <Controllable name="phase" id="76517" flags="Toggle" value="0" phase-invert="00"/>
+      <Automation>
+        <AutomationList automation-id="solo" id="76514" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="solo-iso" id="76520" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="solo-safe" id="76522" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="mute" id="76516" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="phase" id="76518" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+      </Automation>
+      <Pannable>
+        <Controllable name="pan-azimuth" id="76524" flags="" value="0.5"/>
+        <Controllable name="pan-width" id="76528" flags="" value="0"/>
+        <Controllable name="pan-elevation" id="76526" flags="" value="0"/>
+        <Controllable name="pan-frontback" id="76530" flags="" value="0"/>
+        <Controllable name="pan-lfe" id="76532" flags="" value="0"/>
+        <Automation>
+          <AutomationList automation-id="pan-azimuth" id="76525" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-elevation" id="76527" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-width" id="76529" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-frontback" id="76531" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-lfe" id="76533" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+        </Automation>
+      </Pannable>
+      <Processor id="76544" name="Return" active="1" user-latency="0" use-user-latency="0" type="intreturn"/>
+      <Processor id="76537" name="Polarity" active="1" user-latency="0" use-user-latency="0" type="polarity"/>
+      <Processor id="76539" name="Amp" active="1" user-latency="0" use-user-latency="0" type="trim">
+        <Automation>
+          <AutomationList automation-id="trim" id="76512" interpolation-style="Logarithmic" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="trimcontrol" id="76511" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="76536" name="Amp" active="1" user-latency="0" use-user-latency="0" type="amp">
+        <Automation>
+          <AutomationList automation-id="gain" id="76510" interpolation-style="Exponential" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="gaincontrol" id="76509" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="76540" name="meter-DRM_LDS 7" active="1" user-latency="0" use-user-latency="0" type="meter"/>
+      <Processor id="76541" name="DRM_LDS_FAR" active="1" user-latency="0" use-user-latency="0" own-input="1" own-output="0" output="DRM_LDS_FAR" type="main-outs" role="Main">
+        <PannerShell bypassed="0" user-panner="" linked-to-route="1"/>
+      </Processor>
+      <Slavable/>
+      <ScaleProvider key-enforcement=""/>
+    </Route>
+  </Routes>
+  <RouteGroups/>
+</RouteState>
