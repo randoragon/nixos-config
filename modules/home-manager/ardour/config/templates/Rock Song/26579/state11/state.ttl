@@ -6,7 +6,10 @@
 @prefix state: <http://lv2plug.in/ns/ext/state#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<state.ttl>
-	lv2:appliesTo <http://drumgizmo.org/lv2> ;
+<>
 	a pset:Preset ;
-	rdfs:seeAlso <state.ttl> .
+	lv2:appliesTo <http://sfztools.github.io/sfizz> ;
+	state:state [
+		<http://sfztools.github.io/sfizz:sfzfile> <DefaultInstrument.sfz> ;
+		<http://sfztools.github.io/sfizz:tuningfile> <DefaultScale.scl>
+	] .
