@@ -9,7 +9,30 @@
       type = "-";
       value = "unlimited";
     }
+    {
+      domain = "@audio";
+      item = "rtprio";
+      type = "-";
+      value = "99";
+    }
+    {
+      domain = "@audio";
+      item = "nofile";
+      type = "soft";
+      value = "524288";
+    }
+    {
+      domain = "@audio";
+      item = "nofile";
+      type = "hard";
+      value = "524288";
+    }
   ];
+
+  # Lower swappiness
+  boot.kernel.sysctl = {
+    "vm.swappiness" = 10;
+  };
 
   # Keep CPUs ready for work
   powerManagement.cpuFreqGovernor = "performance";
