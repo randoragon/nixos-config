@@ -10,6 +10,7 @@
     ./vitalium
     ./wine  # For yabridge
     ./tal-software
+    ./tug-automat
     ./tone3000
   ];
 
