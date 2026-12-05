@@ -7,7 +7,7 @@
     signing.signByDefault = true;
 
     settings = {
-      user.email = "randoragongamedev@gmail.com";
+      user.email = "randoragon@mailbox.org";
       user.name = "randoragon";
 
       alias = {

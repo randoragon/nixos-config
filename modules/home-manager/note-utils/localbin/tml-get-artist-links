@@ -13,7 +13,7 @@ if __name__ == "__main__":
         log("tml-get-artist-links: one argument expected (artist name)")
         exit(1)
 
-    mb.set_useragent("musicbrainz_get_artist_links", "0.1", "randoragongamedev@gmail.com")
+    mb.set_useragent("musicbrainz_get_artist_links", "0.1", "randoragon@mailbox.org")
 
     # Obtain the musicbrainz artist ID
     query = sys.argv[1]
