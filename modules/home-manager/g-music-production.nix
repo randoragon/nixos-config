@@ -21,17 +21,16 @@
     ]))
 
     audacity
-    x42-plugins       # eq
+    x42-plugins
     distrho-ports
     gxplugins-lv2
-    lsp-plugins       # compressors
+    lsp-plugins
     tap-plugins
-    zam-plugins       # spatial audio
     calf qdelay       # delay plugin
-    openav-artyfx     # reverb
     dragonfly-reverb  # reverb
     airwindows-lv2    # Pressure4 colorful compressor
     chow-tape-model
+    zlcompressor zlequalizer zlsplitter zlspectrumequalizer
     helm
     geonkick drumgizmo
     vmpk
