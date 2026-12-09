@@ -1,5 +1,10 @@
 VST3 Favorite F2AEE70D00DE4F4E41414D6137325247
 VST3 Favorite E79A02246D7767B26A4FFB0690BFCFC8
+VST3 Favorite ABCDEF019182FAEB5A6C697553706C69
+VST3 Favorite ABCDEF019182FAEB5A6C697553657175
+VST3 Favorite ABCDEF019182FAEB5A6C697545717532
+VST3 Favorite ABCDEF019182FAEB5A6C6975436F6D70
+VST3 Favorite ABCDEF019182FAEB546872784D6C7464
 VST3 Favorite ABCDEF019182FAEB546872784C6F6674
 VST3 Favorite ABCDEF019182FAEB544F475544726D31
 VST3 Favorite ABCDEF019182FAEB5446544654334B30
@@ -12,10 +17,9 @@ VST3 Favorite 626C657066782E6372756E6368727200
 VST3 Favorite 56535450757866707572616669656420
 VST3 Favorite 565354507470727468652070616E6461
 VST3 Favorite 56535450737764646561746877657374
-VST3 Favorite 56535450617675767520636F6D707265
-VST3 Favorite 5653544E6345334E6563746172203320
 VST3 Favorite 5653543032356574616C2D66696C7465
 Lua Favorite 918f3b991b13912d151b8f9805d96c57a0212faa
+Lua Favorite 6c5c845948c08fe34be4bd205233a623b4ec7f15
 LV2 Favorite urn:zamaudio:ZamHeadX2
 LV2 Favorite urn:zamaudio:ZamDelay
 LV2 Favorite urn:dragonfly:room
@@ -40,13 +44,11 @@ LV2 Favorite https://code.google.com/p/lkjb-plugins/luftikus
 LV2 Favorite https://ccoors.de/plugins/weidinger
 LV2 Favorite https://ccoors.de/plugins/dussek
 LV2 Favorite https://13x.audio/plugins/colony
-LV2 Favorite https://13x.audio/plugins/aurora
 LV2 Favorite http://www.openavproductions.com/artyfx#roomy
 LV2 Favorite http://tytel.org/helm
 LV2 Favorite http://sfztools.github.io/sfizz
 LV2 Favorite http://lsp-plug.in/plugins/lv2/sc_mb_compressor_stereo
 LV2 Favorite http://lsp-plug.in/plugins/lv2/mixer_x8_stereo
-LV2 Favorite http://lsp-plug.in/plugins/lv2/limiter_stereo
 LV2 Favorite http://lsp-plug.in/plugins/lv2/flanger_stereo
 LV2 Favorite http://lsp-plug.in/plugins/lv2/compressor_stereo
 LV2 Favorite http://lsp-plug.in/plugins/lv2/compressor_mono
@@ -55,7 +57,6 @@ LV2 Favorite http://kxstudio.sf.net/carla/plugins/audiogain
 LV2 Favorite http://guitarix.sourceforge.net/plugins/gx_blueamp_#_blueamp_
 LV2 Favorite http://guitarix.sourceforge.net/plugins/gx_amp#GUITARIX
 LV2 Favorite http://geonkick.org/geonkick
-LV2 Favorite http://gareus.org/oss/lv2/spectra#Mono
 LV2 Favorite http://gareus.org/oss/lv2/phaserotate#stereo
 LV2 Favorite http://gareus.org/oss/lv2/meters#stereoscope
 LV2 Favorite http://gareus.org/oss/lv2/meters#phasewheel
