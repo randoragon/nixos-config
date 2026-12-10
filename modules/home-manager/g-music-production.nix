@@ -28,7 +28,7 @@
     tap-plugins
     calf qdelay       # delay plugin
     dragonfly-reverb  # reverb
-    airwindows-lv2    # Pressure4 colorful compressor
+    airwindows        # Pressure4 colorful compressor
     chow-tape-model
     zlcompressor zlequalizer zlsplitter zlspectrumequalizer
     helm
