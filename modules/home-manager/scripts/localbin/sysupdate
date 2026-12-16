@@ -73,6 +73,7 @@ section PUSHING 'binaries to Cachix'
         -e '-obs-studio-' \
         -e '-ncmpcpp-' \
         -e '-airwindows-' \
+        -e '-distrho-ports-' \
     | xargs nix-store -qR | cachix push pcache
 }
 sectionend
