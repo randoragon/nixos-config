@@ -1,6 +1,4 @@
 { config, lib, pkgs, ... }: {
-  home.packages = with pkgs; [ distrho-ports ];
-
   # Set up Vitalium wavetable folders and author.
   # Additionally, create a link from ~/.local/share/Vitalium/User to ~/Assets.
   # Use activation, because we want the config file to be writeable.
