@@ -22,7 +22,18 @@
 
     audacity
     x42-plugins
-    distrho-ports
+    (distrho-ports.override {
+      plugins = [
+        "vitalium"
+        "swankyamp"
+        "dexed"
+        "luftikus"
+        "temper"
+        "refine"
+        "stereosourceseparation"
+        "LUFSMeter" "LUFSMeter-Multi"
+      ];
+    })
     gxplugins-lv2
     lsp-plugins
     tap-plugins
