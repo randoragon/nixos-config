@@ -1,0 +1,2242 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RouteState uuid="f5395c2e-8381-4e99-87c0-01995783c4ce">
+  <Routes>
+    <Route version="7004" id="174058" name="drm_geonkick" default-type="midi" strict-io="1" active="1" denormal-protection="0" meter-point="MeterPostFader" disk-io-point="DiskIOPreFader" meter-type="MeterPeak" midi-playlist="173975" alignment-choice="Automatic" playback-channel-mode="AllChannels" capture-channel-mode="AllChannels" playback-channel-mask="0xffff" capture-channel-mask="0xffff" note-mode="Sustained" step-editing="0" input-active="0" restore-pgm="1" chase-notes="1">
+      <PresentationInfo order="1" flags="MidiTrack,OrderSet" color="1680498943"/>
+      <Controllable name="solo" id="174018" flags="Toggle,RealTime" value="0" self-solo="0" soloed-by-upstream="0" soloed-by-downstream="0"/>
+      <Controllable name="solo-iso" id="174134" flags="Toggle,RealTime" value="0" solo-isolated="0"/>
+      <Controllable name="solo-safe" id="174135" flags="Toggle" value="0" solo-safe="0"/>
+      <IO name="drm_geonkick" id="174059" direction="Input" default-type="midi">
+        <Port name="drm_geonkick/midi_in 1" type="midi" direction="Input">
+          <ExtConnection for="JACK"/>
+        </Port>
+      </IO>
+      <IO name="drm_geonkick" id="174060" direction="Output" default-type="midi">
+        <Port name="drm_geonkick/audio_out 1" type="audio" direction="Output">
+          <Connection other="DRM_01_KICK/audio_in 1"/>
+        </Port>
+        <Port name="drm_geonkick/audio_out 2" type="audio" direction="Output">
+          <Connection other="DRM_01_KICK/audio_in 2"/>
+        </Port>
+        <Port name="drm_geonkick/audio_out 3" type="audio" direction="Output">
+          <Connection other="DRM_02_RIM/audio_in 1"/>
+        </Port>
+        <Port name="drm_geonkick/audio_out 4" type="audio" direction="Output">
+          <Connection other="DRM_02_RIM/audio_in 2"/>
+        </Port>
+        <Port name="drm_geonkick/audio_out 5" type="audio" direction="Output">
+          <Connection other="DRM_03_SNARE/audio_in 1"/>
+        </Port>
+        <Port name="drm_geonkick/audio_out 6" type="audio" direction="Output">
+          <Connection other="DRM_03_SNARE/audio_in 2"/>
+        </Port>
+        <Port name="drm_geonkick/audio_out 7" type="audio" direction="Output">
+          <Connection other="DRM_04_CLAP/audio_in 1"/>
+        </Port>
+        <Port name="drm_geonkick/audio_out 8" type="audio" direction="Output">
+          <Connection other="DRM_04_CLAP/audio_in 2"/>
+        </Port>
+        <Port name="drm_geonkick/audio_out 9" type="audio" direction="Output">
+          <Connection other="DRM_05_SNARE2/audio_in 1"/>
+        </Port>
+        <Port name="drm_geonkick/audio_out 10" type="audio" direction="Output">
+          <Connection other="DRM_05_SNARE2/audio_in 2"/>
+        </Port>
+        <Port name="drm_geonkick/audio_out 11" type="audio" direction="Output">
+          <Connection other="DRM_06_LTOM2/audio_in 1"/>
+        </Port>
+        <Port name="drm_geonkick/audio_out 12" type="audio" direction="Output">
+          <Connection other="DRM_06_LTOM2/audio_in 2"/>
+        </Port>
+        <Port name="drm_geonkick/audio_out 13" type="audio" direction="Output">
+          <Connection other="DRM_07_HH_CLO/audio_in 1"/>
+        </Port>
+        <Port name="drm_geonkick/audio_out 14" type="audio" direction="Output">
+          <Connection other="DRM_07_HH_CLO/audio_in 2"/>
+        </Port>
+        <Port name="drm_geonkick/audio_out 15" type="audio" direction="Output">
+          <Connection other="DRM_08_LTOM1/audio_in 1"/>
+        </Port>
+        <Port name="drm_geonkick/audio_out 16" type="audio" direction="Output">
+          <Connection other="DRM_08_LTOM1/audio_in 2"/>
+        </Port>
+        <Port name="drm_geonkick/audio_out 17" type="audio" direction="Output">
+          <Connection other="DRM_09_HH_PED/audio_in 1"/>
+        </Port>
+        <Port name="drm_geonkick/audio_out 18" type="audio" direction="Output">
+          <Connection other="DRM_09_HH_PED/audio_in 2"/>
+        </Port>
+        <Port name="drm_geonkick/audio_out 19" type="audio" direction="Output">
+          <Connection other="DRM_10_MTOM2/audio_in 1"/>
+        </Port>
+        <Port name="drm_geonkick/audio_out 20" type="audio" direction="Output">
+          <Connection other="DRM_10_MTOM2/audio_in 2"/>
+        </Port>
+        <Port name="drm_geonkick/audio_out 21" type="audio" direction="Output">
+          <Connection other="DRM_11_HH_OPE/audio_in 1"/>
+        </Port>
+        <Port name="drm_geonkick/audio_out 22" type="audio" direction="Output">
+          <Connection other="DRM_11_HH_OPE/audio_in 2"/>
+        </Port>
+        <Port name="drm_geonkick/audio_out 23" type="audio" direction="Output">
+          <Connection other="DRM_12_MTOM1/audio_in 1"/>
+        </Port>
+        <Port name="drm_geonkick/audio_out 24" type="audio" direction="Output">
+          <Connection other="DRM_12_MTOM1/audio_in 2"/>
+        </Port>
+        <Port name="drm_geonkick/audio_out 25" type="audio" direction="Output">
+          <Connection other="DRM_13_HTOM2/audio_in 1"/>
+        </Port>
+        <Port name="drm_geonkick/audio_out 26" type="audio" direction="Output">
+          <Connection other="DRM_13_HTOM2/audio_in 2"/>
+        </Port>
+        <Port name="drm_geonkick/audio_out 27" type="audio" direction="Output">
+          <Connection other="DRM_14_CRASH1/audio_in 1"/>
+        </Port>
+        <Port name="drm_geonkick/audio_out 28" type="audio" direction="Output">
+          <Connection other="DRM_14_CRASH1/audio_in 2"/>
+        </Port>
+        <Port name="drm_geonkick/audio_out 29" type="audio" direction="Output">
+          <Connection other="DRM_15_HTOM1/audio_in 1"/>
+        </Port>
+        <Port name="drm_geonkick/audio_out 30" type="audio" direction="Output">
+          <Connection other="DRM_15_HTOM1/audio_in 2"/>
+        </Port>
+        <Port name="drm_geonkick/audio_out 31" type="audio" direction="Output">
+          <Connection other="DRM_16_RIDE1/audio_in 1"/>
+        </Port>
+        <Port name="drm_geonkick/audio_out 32" type="audio" direction="Output">
+          <Connection other="DRM_16_RIDE1/audio_in 2"/>
+        </Port>
+        <Port name="drm_geonkick/audio_out 33" type="audio" direction="Output"/>
+        <Port name="drm_geonkick/audio_out 34" type="audio" direction="Output"/>
+        <Port name="drm_geonkick/midi_out 1" type="midi" direction="Output"/>
+      </IO>
+      <MuteMaster mute-point="PostFader,Listen,Main,SurroundSend" muted="0"/>
+      <Controllable name="mute" id="174136" flags="Toggle,RealTime" value="0"/>
+      <Controllable name="phase" id="174137" flags="Toggle" value="0" phase-invert=""/>
+      <Automation>
+        <AutomationList automation-id="solo" id="174138" interpolation-style="Discrete" time-domain="BeatTime" state="Off"/>
+        <AutomationList automation-id="solo-iso" id="174139" interpolation-style="Discrete" time-domain="BeatTime" state="Off"/>
+        <AutomationList automation-id="solo-safe" id="174140" interpolation-style="Discrete" time-domain="BeatTime" state="Off"/>
+        <AutomationList automation-id="mute" id="174141" interpolation-style="Discrete" time-domain="BeatTime" state="Off"/>
+        <AutomationList automation-id="rec-enable" id="174142" interpolation-style="Discrete" time-domain="BeatTime" state="Off"/>
+        <AutomationList automation-id="rec-safe" id="174143" interpolation-style="Discrete" time-domain="BeatTime" state="Off"/>
+        <AutomationList automation-id="phase" id="174144" interpolation-style="Discrete" time-domain="BeatTime" state="Off"/>
+        <AutomationList automation-id="monitor" id="174145" interpolation-style="Discrete" time-domain="BeatTime" state="Off"/>
+        <AutomationList automation-id="midi-velocity" id="174146" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+      </Automation>
+      <Pannable>
+        <Controllable name="pan-azimuth" id="174061" flags="" value="0.5"/>
+        <Controllable name="pan-width" id="174062" flags="" value="1"/>
+        <Controllable name="pan-elevation" id="174063" flags="" value="0"/>
+        <Controllable name="pan-frontback" id="174064" flags="" value="0"/>
+        <Controllable name="pan-lfe" id="174065" flags="" value="0"/>
+        <Automation>
+          <AutomationList automation-id="pan-azimuth" id="174066" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-elevation" id="174067" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-width" id="174068" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-frontback" id="174069" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-lfe" id="174070" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+        </Automation>
+      </Pannable>
+      <Processor id="174071" name="recorder:drm_geonkick" active="1" user-latency="0" use-user-latency="0" type="diskwriter" record-safe="0"/>
+      <Processor id="174072" name="player:drm_geonkick" active="1" user-latency="0" use-user-latency="0" type="diskreader"/>
+      <Processor id="174073" name="TriggerBox" active="1" user-latency="0" use-user-latency="0" type="triggerbox" data-type="midi" order="0">
+        <Triggers>
+          <Trigger name="" gain="1" color="3200171775" follow-count="1" use-follow-length="0" follow-length="1|0|0" capture-duration="1|0|0" legato="0" velocity-effect="0" follow-action-probability="0" quantization="1|0|0" launch-style="OneShot" follow-action-0="Again:0" follow-action-1="Stop:0" stretchable="1" cue_isolated="0" allow_patch_changes="1" stretch_mode="Crisp" index="0" segment-tempo="0" start="b0" used-channels="0" channel-map="-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1"/>
+          <Trigger name="" gain="1" color="3200171775" follow-count="1" use-follow-length="0" follow-length="1|0|0" capture-duration="1|0|0" legato="0" velocity-effect="0" follow-action-probability="0" quantization="1|0|0" launch-style="OneShot" follow-action-0="Again:0" follow-action-1="Stop:0" stretchable="1" cue_isolated="0" allow_patch_changes="1" stretch_mode="Crisp" index="1" segment-tempo="0" start="b0" used-channels="0" channel-map="-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1"/>
+          <Trigger name="" gain="1" color="3200171775" follow-count="1" use-follow-length="0" follow-length="1|0|0" capture-duration="1|0|0" legato="0" velocity-effect="0" follow-action-probability="0" quantization="1|0|0" launch-style="OneShot" follow-action-0="Again:0" follow-action-1="Stop:0" stretchable="1" cue_isolated="0" allow_patch_changes="1" stretch_mode="Crisp" index="2" segment-tempo="0" start="b0" used-channels="0" channel-map="-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1"/>
+          <Trigger name="" gain="1" color="3200171775" follow-count="1" use-follow-length="0" follow-length="1|0|0" capture-duration="1|0|0" legato="0" velocity-effect="0" follow-action-probability="0" quantization="1|0|0" launch-style="OneShot" follow-action-0="Again:0" follow-action-1="Stop:0" stretchable="1" cue_isolated="0" allow_patch_changes="1" stretch_mode="Crisp" index="3" segment-tempo="0" start="b0" used-channels="0" channel-map="-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1"/>
+          <Trigger name="" gain="1" color="3200171775" follow-count="1" use-follow-length="0" follow-length="1|0|0" capture-duration="1|0|0" legato="0" velocity-effect="0" follow-action-probability="0" quantization="1|0|0" launch-style="OneShot" follow-action-0="Again:0" follow-action-1="Stop:0" stretchable="1" cue_isolated="0" allow_patch_changes="1" stretch_mode="Crisp" index="4" segment-tempo="0" start="b0" used-channels="0" channel-map="-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1"/>
+          <Trigger name="" gain="1" color="3200171775" follow-count="1" use-follow-length="0" follow-length="1|0|0" capture-duration="1|0|0" legato="0" velocity-effect="0" follow-action-probability="0" quantization="1|0|0" launch-style="OneShot" follow-action-0="Again:0" follow-action-1="Stop:0" stretchable="1" cue_isolated="0" allow_patch_changes="1" stretch_mode="Crisp" index="5" segment-tempo="0" start="b0" used-channels="0" channel-map="-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1"/>
+          <Trigger name="" gain="1" color="3200171775" follow-count="1" use-follow-length="0" follow-length="1|0|0" capture-duration="1|0|0" legato="0" velocity-effect="0" follow-action-probability="0" quantization="1|0|0" launch-style="OneShot" follow-action-0="Again:0" follow-action-1="Stop:0" stretchable="1" cue_isolated="0" allow_patch_changes="1" stretch_mode="Crisp" index="6" segment-tempo="0" start="b0" used-channels="0" channel-map="-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1"/>
+          <Trigger name="" gain="1" color="3200171775" follow-count="1" use-follow-length="0" follow-length="1|0|0" capture-duration="1|0|0" legato="0" velocity-effect="0" follow-action-probability="0" quantization="1|0|0" launch-style="OneShot" follow-action-0="Again:0" follow-action-1="Stop:0" stretchable="1" cue_isolated="0" allow_patch_changes="1" stretch_mode="Crisp" index="7" segment-tempo="0" start="b0" used-channels="0" channel-map="-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1"/>
+          <Trigger name="" gain="1" color="3200171775" follow-count="1" use-follow-length="0" follow-length="1|0|0" capture-duration="1|0|0" legato="0" velocity-effect="0" follow-action-probability="0" quantization="1|0|0" launch-style="OneShot" follow-action-0="Again:0" follow-action-1="Stop:0" stretchable="1" cue_isolated="0" allow_patch_changes="1" stretch_mode="Crisp" index="8" segment-tempo="0" start="b0" used-channels="0" channel-map="-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1"/>
+          <Trigger name="" gain="1" color="3200171775" follow-count="1" use-follow-length="0" follow-length="1|0|0" capture-duration="1|0|0" legato="0" velocity-effect="0" follow-action-probability="0" quantization="1|0|0" launch-style="OneShot" follow-action-0="Again:0" follow-action-1="Stop:0" stretchable="1" cue_isolated="0" allow_patch_changes="1" stretch_mode="Crisp" index="9" segment-tempo="0" start="b0" used-channels="0" channel-map="-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1"/>
+          <Trigger name="" gain="1" color="3200171775" follow-count="1" use-follow-length="0" follow-length="1|0|0" capture-duration="1|0|0" legato="0" velocity-effect="0" follow-action-probability="0" quantization="1|0|0" launch-style="OneShot" follow-action-0="Again:0" follow-action-1="Stop:0" stretchable="1" cue_isolated="0" allow_patch_changes="1" stretch_mode="Crisp" index="10" segment-tempo="0" start="b0" used-channels="0" channel-map="-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1"/>
+          <Trigger name="" gain="1" color="3200171775" follow-count="1" use-follow-length="0" follow-length="1|0|0" capture-duration="1|0|0" legato="0" velocity-effect="0" follow-action-probability="0" quantization="1|0|0" launch-style="OneShot" follow-action-0="Again:0" follow-action-1="Stop:0" stretchable="1" cue_isolated="0" allow_patch_changes="1" stretch_mode="Crisp" index="11" segment-tempo="0" start="b0" used-channels="0" channel-map="-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1"/>
+          <Trigger name="" gain="1" color="3200171775" follow-count="1" use-follow-length="0" follow-length="1|0|0" capture-duration="1|0|0" legato="0" velocity-effect="0" follow-action-probability="0" quantization="1|0|0" launch-style="OneShot" follow-action-0="Again:0" follow-action-1="Stop:0" stretchable="1" cue_isolated="0" allow_patch_changes="1" stretch_mode="Crisp" index="12" segment-tempo="0" start="b0" used-channels="0" channel-map="-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1"/>
+          <Trigger name="" gain="1" color="3200171775" follow-count="1" use-follow-length="0" follow-length="1|0|0" capture-duration="1|0|0" legato="0" velocity-effect="0" follow-action-probability="0" quantization="1|0|0" launch-style="OneShot" follow-action-0="Again:0" follow-action-1="Stop:0" stretchable="1" cue_isolated="0" allow_patch_changes="1" stretch_mode="Crisp" index="13" segment-tempo="0" start="b0" used-channels="0" channel-map="-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1"/>
+          <Trigger name="" gain="1" color="3200171775" follow-count="1" use-follow-length="0" follow-length="1|0|0" capture-duration="1|0|0" legato="0" velocity-effect="0" follow-action-probability="0" quantization="1|0|0" launch-style="OneShot" follow-action-0="Again:0" follow-action-1="Stop:0" stretchable="1" cue_isolated="0" allow_patch_changes="1" stretch_mode="Crisp" index="14" segment-tempo="0" start="b0" used-channels="0" channel-map="-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1"/>
+          <Trigger name="" gain="1" color="3200171775" follow-count="1" use-follow-length="0" follow-length="1|0|0" capture-duration="1|0|0" legato="0" velocity-effect="0" follow-action-probability="0" quantization="1|0|0" launch-style="OneShot" follow-action-0="Again:0" follow-action-1="Stop:0" stretchable="1" cue_isolated="0" allow_patch_changes="1" stretch_mode="Crisp" index="15" segment-tempo="0" start="b0" used-channels="0" channel-map="-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1"/>
+        </Triggers>
+      </Processor>
+      <Processor id="174122" name="Polarity" active="1" user-latency="0" use-user-latency="0" type="polarity"/>
+      <Processor id="174126" name="Geonkick" active="1" user-latency="0" use-user-latency="0" type="lv2" unique-id="http://geonkick.org/geonkick" count="1" custom="0">
+        <ConfiguredInput>
+          <Channels type="midi" count="1"/>
+        </ConfiguredInput>
+        <CustomSinks>
+          <Channels type="midi" count="1"/>
+        </CustomSinks>
+        <ConfiguredOutput>
+          <Channels type="audio" count="34"/>
+          <Channels type="midi" count="1"/>
+        </ConfiguredOutput>
+        <PresetOutput>
+          <Channels type="audio" count="34"/>
+        </PresetOutput>
+        <InputMap-0>
+          <Channelmap type="midi" from="0" to="0"/>
+        </InputMap-0>
+        <OutputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+          <Channelmap type="audio" from="2" to="2"/>
+          <Channelmap type="audio" from="3" to="3"/>
+          <Channelmap type="audio" from="4" to="4"/>
+          <Channelmap type="audio" from="5" to="5"/>
+          <Channelmap type="audio" from="6" to="6"/>
+          <Channelmap type="audio" from="7" to="7"/>
+          <Channelmap type="audio" from="8" to="8"/>
+          <Channelmap type="audio" from="9" to="9"/>
+          <Channelmap type="audio" from="10" to="10"/>
+          <Channelmap type="audio" from="11" to="11"/>
+          <Channelmap type="audio" from="12" to="12"/>
+          <Channelmap type="audio" from="13" to="13"/>
+          <Channelmap type="audio" from="14" to="14"/>
+          <Channelmap type="audio" from="15" to="15"/>
+          <Channelmap type="audio" from="16" to="16"/>
+          <Channelmap type="audio" from="17" to="17"/>
+          <Channelmap type="audio" from="18" to="18"/>
+          <Channelmap type="audio" from="19" to="19"/>
+          <Channelmap type="audio" from="20" to="20"/>
+          <Channelmap type="audio" from="21" to="21"/>
+          <Channelmap type="audio" from="22" to="22"/>
+          <Channelmap type="audio" from="23" to="23"/>
+          <Channelmap type="audio" from="24" to="24"/>
+          <Channelmap type="audio" from="25" to="25"/>
+          <Channelmap type="audio" from="26" to="26"/>
+          <Channelmap type="audio" from="27" to="27"/>
+          <Channelmap type="audio" from="28" to="28"/>
+          <Channelmap type="audio" from="29" to="29"/>
+          <Channelmap type="audio" from="30" to="30"/>
+          <Channelmap type="audio" from="31" to="31"/>
+          <Channelmap type="audio" from="32" to="32"/>
+          <Channelmap type="audio" from="33" to="33"/>
+        </OutputMap-0>
+        <ThruMap/>
+        <lv2 last-preset-uri="" last-preset-label="" parameter-changed-since-last-preset="0" template-dir="/home/pcache/.config/ardour9/routestates/Geonkick16Stereo Console8" state-dir="state3"/>
+      </Processor>
+      <Processor id="174127" name="Amp" active="1" user-latency="0" use-user-latency="0" type="amp">
+        <Automation>
+          <AutomationList automation-id="gain" id="174128" interpolation-style="Exponential" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="gaincontrol" id="174129" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="174130" name="meter-drm_geonkick" active="1" user-latency="0" use-user-latency="0" type="meter"/>
+      <Processor id="174131" name="drm_geonkick" active="1" user-latency="0" use-user-latency="0" own-input="1" own-output="0" output="drm_geonkick" type="main-outs" role="Main">
+        <PannerShell bypassed="1" user-panner="" linked-to-route="1"/>
+      </Processor>
+      <Slavable/>
+      <ScaleProvider key-enforcement=""/>
+      <Controllable name="monitor" id="174149" flags="RealTime" value="0" monitoring=""/>
+      <Controllable name="rec-safe" id="174150" flags="Toggle,RealTime" value="0"/>
+      <Controllable name="rec-enable" id="174151" flags="Toggle,RealTime" value="0"/>
+    </Route>
+    <Route version="7004" id="175624" name="DRM_GEONKICK" default-type="audio" strict-io="1" active="1" denormal-protection="0" meter-point="MeterPostFader" disk-io-point="DiskIOPreFader" meter-type="MeterPeak">
+      <PresentationInfo order="2" flags="AudioBus,OrderSet" color="4278190335"/>
+      <Controllable name="solo" id="175632" flags="Toggle,RealTime" value="0" self-solo="0" soloed-by-upstream="0" soloed-by-downstream="0"/>
+      <Controllable name="solo-iso" id="175638" flags="Toggle,RealTime" value="0" solo-isolated="0"/>
+      <Controllable name="solo-safe" id="175640" flags="Toggle" value="0" solo-safe="0"/>
+      <IO name="DRM_GEONKICK" id="175653" direction="Input" default-type="audio">
+        <Port name="DRM_GEONKICK/audio_in 1" type="audio" direction="Input">
+          <Connection other="DRM_01_KICK/audio_out 1"/>
+          <Connection other="DRM_02_RIM/audio_out 1"/>
+          <Connection other="DRM_03_SNARE/audio_out 1"/>
+          <Connection other="DRM_04_CLAP/audio_out 1"/>
+          <Connection other="DRM_05_SNARE2/audio_out 1"/>
+          <Connection other="DRM_06_LTOM2/audio_out 1"/>
+          <Connection other="DRM_07_HH_CLO/audio_out 1"/>
+          <Connection other="DRM_08_LTOM1/audio_out 1"/>
+          <Connection other="DRM_09_HH_PED/audio_out 1"/>
+          <Connection other="DRM_10_MTOM2/audio_out 1"/>
+          <Connection other="DRM_11_HH_OPE/audio_out 1"/>
+          <Connection other="DRM_12_MTOM1/audio_out 1"/>
+          <Connection other="DRM_13_HTOM2/audio_out 1"/>
+          <Connection other="DRM_14_CRASH1/audio_out 1"/>
+          <Connection other="DRM_15_HTOM1/audio_out 1"/>
+          <Connection other="DRM_16_RIDE1/audio_out 1"/>
+        </Port>
+        <Port name="DRM_GEONKICK/audio_in 2" type="audio" direction="Input">
+          <Connection other="DRM_01_KICK/audio_out 2"/>
+          <Connection other="DRM_02_RIM/audio_out 2"/>
+          <Connection other="DRM_03_SNARE/audio_out 2"/>
+          <Connection other="DRM_04_CLAP/audio_out 2"/>
+          <Connection other="DRM_05_SNARE2/audio_out 2"/>
+          <Connection other="DRM_06_LTOM2/audio_out 2"/>
+          <Connection other="DRM_07_HH_CLO/audio_out 2"/>
+          <Connection other="DRM_08_LTOM1/audio_out 2"/>
+          <Connection other="DRM_09_HH_PED/audio_out 2"/>
+          <Connection other="DRM_10_MTOM2/audio_out 2"/>
+          <Connection other="DRM_11_HH_OPE/audio_out 2"/>
+          <Connection other="DRM_12_MTOM1/audio_out 2"/>
+          <Connection other="DRM_13_HTOM2/audio_out 2"/>
+          <Connection other="DRM_14_CRASH1/audio_out 2"/>
+          <Connection other="DRM_15_HTOM1/audio_out 2"/>
+          <Connection other="DRM_16_RIDE1/audio_out 2"/>
+        </Port>
+      </IO>
+      <IO name="DRM_GEONKICK" id="175654" direction="Output" default-type="audio">
+        <Port name="DRM_GEONKICK/audio_out 1" type="audio" direction="Output">
+          <Connection other="Master/audio_in 1"/>
+        </Port>
+        <Port name="DRM_GEONKICK/audio_out 2" type="audio" direction="Output">
+          <Connection other="Master/audio_in 2"/>
+        </Port>
+      </IO>
+      <MuteMaster mute-point="PostFader,Listen,Main,SurroundSend" muted="0"/>
+      <Controllable name="mute" id="175634" flags="Toggle,RealTime" value="0"/>
+      <Controllable name="phase" id="175636" flags="Toggle" value="0" phase-invert="00"/>
+      <Automation>
+        <AutomationList automation-id="solo" id="175633" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="solo-iso" id="175639" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="solo-safe" id="175641" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="mute" id="175635" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="phase" id="175637" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+      </Automation>
+      <Pannable>
+        <Controllable name="pan-azimuth" id="175643" flags="" value="0.5"/>
+        <Controllable name="pan-width" id="175647" flags="" value="0"/>
+        <Controllable name="pan-elevation" id="175645" flags="" value="0"/>
+        <Controllable name="pan-frontback" id="175649" flags="" value="0"/>
+        <Controllable name="pan-lfe" id="175651" flags="" value="0"/>
+        <Automation>
+          <AutomationList automation-id="pan-azimuth" id="175644" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-elevation" id="175646" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-width" id="175648" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-frontback" id="175650" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-lfe" id="175652" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+        </Automation>
+      </Pannable>
+      <Processor id="175663" name="Return" active="1" user-latency="0" use-user-latency="0" type="intreturn"/>
+      <Processor id="175656" name="Polarity" active="1" user-latency="0" use-user-latency="0" type="polarity"/>
+      <Processor id="175658" name="Amp" active="1" user-latency="0" use-user-latency="0" type="trim">
+        <Automation>
+          <AutomationList automation-id="trim" id="175631" interpolation-style="Logarithmic" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="trimcontrol" id="175630" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="175672" name="Console8SubIn" active="1" user-latency="0" use-user-latency="0" type="lxvst" unique-id="1664643945" count="1" custom="0">
+        <ConfiguredInput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredInput>
+        <CustomSinks>
+          <Channels type="audio" count="2"/>
+        </CustomSinks>
+        <ConfiguredOutput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredOutput>
+        <PresetOutput/>
+        <InputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </InputMap-0>
+        <OutputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </OutputMap-0>
+        <ThruMap/>
+        <lxvst last-preset-uri="" last-preset-label="" parameter-changed-since-last-preset="0"/>
+      </Processor>
+      <Processor id="175655" name="Amp" active="1" user-latency="0" use-user-latency="0" type="amp">
+        <Automation>
+          <AutomationList automation-id="gain" id="175629" interpolation-style="Exponential" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="gaincontrol" id="175628" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="175676" name="Console8SubOut" active="1" user-latency="0" use-user-latency="0" type="lxvst" unique-id="1664643951" count="1" custom="0">
+        <Automation>
+          <AutomationList automation-id="parameter-0" id="175677" interpolation-style="Linear" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <ConfiguredInput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredInput>
+        <CustomSinks>
+          <Channels type="audio" count="2"/>
+        </CustomSinks>
+        <ConfiguredOutput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredOutput>
+        <PresetOutput/>
+        <InputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </InputMap-0>
+        <OutputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </OutputMap-0>
+        <ThruMap/>
+        <lxvst last-preset-uri="" last-preset-label="" parameter-changed-since-last-preset="0">
+          <chunk program="0">AAAAPw==</chunk>
+        </lxvst>
+        <Controllable name="Fader" id="175678" flags="" value="0.5" parameter="0"/>
+      </Processor>
+      <Processor id="175659" name="meter-DRM_GEONKICK" active="1" user-latency="0" use-user-latency="0" type="meter"/>
+      <Processor id="175660" name="DRM_GEONKICK" active="1" user-latency="0" use-user-latency="0" own-input="1" own-output="0" output="DRM_GEONKICK" type="main-outs" role="Main">
+        <PannerShell bypassed="0" user-panner="" linked-to-route="1"/>
+      </Processor>
+      <Slavable/>
+      <ScaleProvider key-enforcement=""/>
+    </Route>
+    <Route version="7004" id="174354" name="DRM_01_KICK" default-type="audio" strict-io="1" active="1" denormal-protection="0" meter-point="MeterPostFader" disk-io-point="DiskIOPreFader" meter-type="MeterPeak">
+      <PresentationInfo order="3" flags="AudioBus,OrderSet" color="4278190335"/>
+      <Controllable name="solo" id="174324" flags="Toggle,RealTime" value="0" self-solo="0" soloed-by-upstream="0" soloed-by-downstream="0"/>
+      <Controllable name="solo-iso" id="174380" flags="Toggle,RealTime" value="0" solo-isolated="0"/>
+      <Controllable name="solo-safe" id="174381" flags="Toggle" value="0" solo-safe="0"/>
+      <IO name="DRM_01_KICK" id="174355" direction="Input" default-type="audio">
+        <Port name="DRM_01_KICK/audio_in 1" type="audio" direction="Input">
+          <Connection other="drm_geonkick/audio_out 1"/>
+        </Port>
+        <Port name="DRM_01_KICK/audio_in 2" type="audio" direction="Input">
+          <Connection other="drm_geonkick/audio_out 2"/>
+        </Port>
+      </IO>
+      <IO name="DRM_01_KICK" id="174356" direction="Output" default-type="audio">
+        <Port name="DRM_01_KICK/audio_out 1" type="audio" direction="Output">
+          <Connection other="DRM_GEONKICK/audio_in 1"/>
+        </Port>
+        <Port name="DRM_01_KICK/audio_out 2" type="audio" direction="Output">
+          <Connection other="DRM_GEONKICK/audio_in 2"/>
+        </Port>
+      </IO>
+      <MuteMaster mute-point="PostFader,Listen,Main,SurroundSend" muted="0"/>
+      <Controllable name="mute" id="174382" flags="Toggle,RealTime" value="0"/>
+      <Controllable name="phase" id="174383" flags="Toggle" value="0" phase-invert="00"/>
+      <Automation>
+        <AutomationList automation-id="solo" id="174384" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="solo-iso" id="174385" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="solo-safe" id="174386" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="mute" id="174387" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="phase" id="174388" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+      </Automation>
+      <Pannable>
+        <Controllable name="pan-azimuth" id="174358" flags="" value="0.5"/>
+        <Controllable name="pan-width" id="174359" flags="" value="0"/>
+        <Controllable name="pan-elevation" id="174360" flags="" value="0"/>
+        <Controllable name="pan-frontback" id="174361" flags="" value="0"/>
+        <Controllable name="pan-lfe" id="174362" flags="" value="0"/>
+        <Automation>
+          <AutomationList automation-id="pan-azimuth" id="174363" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-elevation" id="174364" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-width" id="174365" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-frontback" id="174366" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-lfe" id="174367" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+        </Automation>
+      </Pannable>
+      <Processor id="174369" name="Return" active="1" user-latency="0" use-user-latency="0" type="intreturn"/>
+      <Processor id="174370" name="Polarity" active="1" user-latency="0" use-user-latency="0" type="polarity"/>
+      <Processor id="174371" name="Amp" active="1" user-latency="0" use-user-latency="0" type="trim">
+        <Automation>
+          <AutomationList automation-id="trim" id="174372" interpolation-style="Logarithmic" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="trimcontrol" id="174373" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="175682" name="Console8ChannelIn" active="1" user-latency="0" use-user-latency="0" type="lxvst" unique-id="1664639849" count="1" custom="0">
+        <ConfiguredInput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredInput>
+        <CustomSinks>
+          <Channels type="audio" count="2"/>
+        </CustomSinks>
+        <ConfiguredOutput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredOutput>
+        <PresetOutput/>
+        <InputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </InputMap-0>
+        <OutputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </OutputMap-0>
+        <ThruMap/>
+        <lxvst last-preset-uri="" last-preset-label="" parameter-changed-since-last-preset="0"/>
+      </Processor>
+      <Processor id="174374" name="Amp" active="1" user-latency="0" use-user-latency="0" type="amp">
+        <Automation>
+          <AutomationList automation-id="gain" id="174375" interpolation-style="Exponential" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="gaincontrol" id="174376" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="175686" name="Console8ChannelOut" active="1" user-latency="0" use-user-latency="0" type="lxvst" unique-id="1664639855" count="1" custom="0">
+        <Automation>
+          <AutomationList automation-id="parameter-0" id="175687" interpolation-style="Linear" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <ConfiguredInput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredInput>
+        <CustomSinks>
+          <Channels type="audio" count="2"/>
+        </CustomSinks>
+        <ConfiguredOutput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredOutput>
+        <PresetOutput/>
+        <InputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </InputMap-0>
+        <OutputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </OutputMap-0>
+        <ThruMap/>
+        <lxvst last-preset-uri="" last-preset-label="" parameter-changed-since-last-preset="0">
+          <chunk program="0">AAAAPw==</chunk>
+        </lxvst>
+        <Controllable name="Fader" id="175688" flags="" value="0.5" parameter="0"/>
+      </Processor>
+      <Processor id="174377" name="meter-DRM_ 1" active="1" user-latency="0" use-user-latency="0" type="meter"/>
+      <Processor id="174378" name="DRM_01_KICK" active="1" user-latency="0" use-user-latency="0" own-input="1" own-output="0" output="DRM_01_KICK" type="main-outs" role="Main">
+        <PannerShell bypassed="0" user-panner="" linked-to-route="1"/>
+      </Processor>
+      <Slavable/>
+      <ScaleProvider key-enforcement=""/>
+    </Route>
+    <Route version="7004" id="174436" name="DRM_02_RIM" default-type="audio" strict-io="1" active="1" denormal-protection="0" meter-point="MeterPostFader" disk-io-point="DiskIOPreFader" meter-type="MeterPeak">
+      <PresentationInfo order="4" flags="AudioBus,OrderSet" color="4278190335"/>
+      <Controllable name="solo" id="174406" flags="Toggle,RealTime" value="0" self-solo="0" soloed-by-upstream="0" soloed-by-downstream="0"/>
+      <Controllable name="solo-iso" id="174462" flags="Toggle,RealTime" value="0" solo-isolated="0"/>
+      <Controllable name="solo-safe" id="174463" flags="Toggle" value="0" solo-safe="0"/>
+      <IO name="DRM_02_RIM" id="174437" direction="Input" default-type="audio">
+        <Port name="DRM_02_RIM/audio_in 1" type="audio" direction="Input">
+          <Connection other="drm_geonkick/audio_out 3"/>
+        </Port>
+        <Port name="DRM_02_RIM/audio_in 2" type="audio" direction="Input">
+          <Connection other="drm_geonkick/audio_out 4"/>
+        </Port>
+      </IO>
+      <IO name="DRM_02_RIM" id="174438" direction="Output" default-type="audio">
+        <Port name="DRM_02_RIM/audio_out 1" type="audio" direction="Output">
+          <Connection other="DRM_GEONKICK/audio_in 1"/>
+        </Port>
+        <Port name="DRM_02_RIM/audio_out 2" type="audio" direction="Output">
+          <Connection other="DRM_GEONKICK/audio_in 2"/>
+        </Port>
+      </IO>
+      <MuteMaster mute-point="PostFader,Listen,Main,SurroundSend" muted="0"/>
+      <Controllable name="mute" id="174464" flags="Toggle,RealTime" value="0"/>
+      <Controllable name="phase" id="174465" flags="Toggle" value="0" phase-invert="00"/>
+      <Automation>
+        <AutomationList automation-id="solo" id="174466" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="solo-iso" id="174467" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="solo-safe" id="174468" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="mute" id="174469" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="phase" id="174470" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+      </Automation>
+      <Pannable>
+        <Controllable name="pan-azimuth" id="174440" flags="" value="0.5"/>
+        <Controllable name="pan-width" id="174441" flags="" value="0"/>
+        <Controllable name="pan-elevation" id="174442" flags="" value="0"/>
+        <Controllable name="pan-frontback" id="174443" flags="" value="0"/>
+        <Controllable name="pan-lfe" id="174444" flags="" value="0"/>
+        <Automation>
+          <AutomationList automation-id="pan-azimuth" id="174445" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-elevation" id="174446" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-width" id="174447" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-frontback" id="174448" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-lfe" id="174449" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+        </Automation>
+      </Pannable>
+      <Processor id="174451" name="Return" active="1" user-latency="0" use-user-latency="0" type="intreturn"/>
+      <Processor id="174452" name="Polarity" active="1" user-latency="0" use-user-latency="0" type="polarity"/>
+      <Processor id="174453" name="Amp" active="1" user-latency="0" use-user-latency="0" type="trim">
+        <Automation>
+          <AutomationList automation-id="trim" id="174454" interpolation-style="Logarithmic" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="trimcontrol" id="174455" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="175695" name="Console8ChannelIn" active="1" user-latency="0" use-user-latency="0" type="lxvst" unique-id="1664639849" count="1" custom="0">
+        <ConfiguredInput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredInput>
+        <CustomSinks>
+          <Channels type="audio" count="2"/>
+        </CustomSinks>
+        <ConfiguredOutput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredOutput>
+        <PresetOutput/>
+        <InputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </InputMap-0>
+        <OutputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </OutputMap-0>
+        <ThruMap/>
+        <lxvst last-preset-uri="" last-preset-label="" parameter-changed-since-last-preset="0"/>
+      </Processor>
+      <Processor id="174456" name="Amp" active="1" user-latency="0" use-user-latency="0" type="amp">
+        <Automation>
+          <AutomationList automation-id="gain" id="174457" interpolation-style="Exponential" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="gaincontrol" id="174458" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="175804" name="Console8ChannelOut" active="1" user-latency="0" use-user-latency="0" type="lxvst" unique-id="1664639855" count="1" custom="0">
+        <Automation>
+          <AutomationList automation-id="parameter-0" id="175803" interpolation-style="Linear" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <ConfiguredInput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredInput>
+        <CustomSinks>
+          <Channels type="audio" count="2"/>
+        </CustomSinks>
+        <ConfiguredOutput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredOutput>
+        <PresetOutput/>
+        <InputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </InputMap-0>
+        <OutputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </OutputMap-0>
+        <ThruMap/>
+        <lxvst last-preset-uri="" last-preset-label="" parameter-changed-since-last-preset="0">
+          <chunk program="0">AAAAPw==</chunk>
+        </lxvst>
+        <Controllable name="Fader" id="175801" flags="" value="0.5" parameter="0"/>
+      </Processor>
+      <Processor id="174459" name="meter-DRM_ 2" active="1" user-latency="0" use-user-latency="0" type="meter"/>
+      <Processor id="174460" name="DRM_02_RIM" active="1" user-latency="0" use-user-latency="0" own-input="1" own-output="0" output="DRM_02_RIM" type="main-outs" role="Main">
+        <PannerShell bypassed="0" user-panner="" linked-to-route="1"/>
+      </Processor>
+      <Slavable/>
+      <ScaleProvider key-enforcement=""/>
+    </Route>
+    <Route version="7004" id="174518" name="DRM_03_SNARE" default-type="audio" strict-io="1" active="1" denormal-protection="0" meter-point="MeterPostFader" disk-io-point="DiskIOPreFader" meter-type="MeterPeak">
+      <PresentationInfo order="5" flags="AudioBus,OrderSet" color="4278190335"/>
+      <Controllable name="solo" id="174488" flags="Toggle,RealTime" value="0" self-solo="0" soloed-by-upstream="0" soloed-by-downstream="0"/>
+      <Controllable name="solo-iso" id="174544" flags="Toggle,RealTime" value="0" solo-isolated="0"/>
+      <Controllable name="solo-safe" id="174545" flags="Toggle" value="0" solo-safe="0"/>
+      <IO name="DRM_03_SNARE" id="174519" direction="Input" default-type="audio">
+        <Port name="DRM_03_SNARE/audio_in 1" type="audio" direction="Input">
+          <Connection other="drm_geonkick/audio_out 5"/>
+        </Port>
+        <Port name="DRM_03_SNARE/audio_in 2" type="audio" direction="Input">
+          <Connection other="drm_geonkick/audio_out 6"/>
+        </Port>
+      </IO>
+      <IO name="DRM_03_SNARE" id="174520" direction="Output" default-type="audio">
+        <Port name="DRM_03_SNARE/audio_out 1" type="audio" direction="Output">
+          <Connection other="DRM_GEONKICK/audio_in 1"/>
+        </Port>
+        <Port name="DRM_03_SNARE/audio_out 2" type="audio" direction="Output">
+          <Connection other="DRM_GEONKICK/audio_in 2"/>
+        </Port>
+      </IO>
+      <MuteMaster mute-point="PostFader,Listen,Main,SurroundSend" muted="0"/>
+      <Controllable name="mute" id="174546" flags="Toggle,RealTime" value="0"/>
+      <Controllable name="phase" id="174547" flags="Toggle" value="0" phase-invert="00"/>
+      <Automation>
+        <AutomationList automation-id="solo" id="174548" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="solo-iso" id="174549" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="solo-safe" id="174550" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="mute" id="174551" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="phase" id="174552" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+      </Automation>
+      <Pannable>
+        <Controllable name="pan-azimuth" id="174522" flags="" value="0.5"/>
+        <Controllable name="pan-width" id="174523" flags="" value="0"/>
+        <Controllable name="pan-elevation" id="174524" flags="" value="0"/>
+        <Controllable name="pan-frontback" id="174525" flags="" value="0"/>
+        <Controllable name="pan-lfe" id="174526" flags="" value="0"/>
+        <Automation>
+          <AutomationList automation-id="pan-azimuth" id="174527" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-elevation" id="174528" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-width" id="174529" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-frontback" id="174530" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-lfe" id="174531" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+        </Automation>
+      </Pannable>
+      <Processor id="174533" name="Return" active="1" user-latency="0" use-user-latency="0" type="intreturn"/>
+      <Processor id="174534" name="Polarity" active="1" user-latency="0" use-user-latency="0" type="polarity"/>
+      <Processor id="174535" name="Amp" active="1" user-latency="0" use-user-latency="0" type="trim">
+        <Automation>
+          <AutomationList automation-id="trim" id="174536" interpolation-style="Logarithmic" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="trimcontrol" id="174537" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="175702" name="Console8ChannelIn" active="1" user-latency="0" use-user-latency="0" type="lxvst" unique-id="1664639849" count="1" custom="0">
+        <ConfiguredInput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredInput>
+        <CustomSinks>
+          <Channels type="audio" count="2"/>
+        </CustomSinks>
+        <ConfiguredOutput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredOutput>
+        <PresetOutput/>
+        <InputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </InputMap-0>
+        <OutputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </OutputMap-0>
+        <ThruMap/>
+        <lxvst last-preset-uri="" last-preset-label="" parameter-changed-since-last-preset="0"/>
+      </Processor>
+      <Processor id="174538" name="Amp" active="1" user-latency="0" use-user-latency="0" type="amp">
+        <Automation>
+          <AutomationList automation-id="gain" id="174539" interpolation-style="Exponential" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="gaincontrol" id="174540" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="175815" name="Console8ChannelOut" active="1" user-latency="0" use-user-latency="0" type="lxvst" unique-id="1664639855" count="1" custom="0">
+        <Automation>
+          <AutomationList automation-id="parameter-0" id="175814" interpolation-style="Linear" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <ConfiguredInput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredInput>
+        <CustomSinks>
+          <Channels type="audio" count="2"/>
+        </CustomSinks>
+        <ConfiguredOutput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredOutput>
+        <PresetOutput/>
+        <InputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </InputMap-0>
+        <OutputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </OutputMap-0>
+        <ThruMap/>
+        <lxvst last-preset-uri="" last-preset-label="" parameter-changed-since-last-preset="0">
+          <chunk program="0">AAAAPw==</chunk>
+        </lxvst>
+        <Controllable name="Fader" id="175812" flags="" value="0.5" parameter="0"/>
+      </Processor>
+      <Processor id="174541" name="meter-DRM_ 3" active="1" user-latency="0" use-user-latency="0" type="meter"/>
+      <Processor id="174542" name="DRM_03_SNARE" active="1" user-latency="0" use-user-latency="0" own-input="1" own-output="0" output="DRM_03_SNARE" type="main-outs" role="Main">
+        <PannerShell bypassed="0" user-panner="" linked-to-route="1"/>
+      </Processor>
+      <Slavable/>
+      <ScaleProvider key-enforcement=""/>
+    </Route>
+    <Route version="7004" id="174600" name="DRM_04_CLAP" default-type="audio" strict-io="1" active="1" denormal-protection="0" meter-point="MeterPostFader" disk-io-point="DiskIOPreFader" meter-type="MeterPeak">
+      <PresentationInfo order="6" flags="AudioBus,OrderSet" color="4278190335"/>
+      <Controllable name="solo" id="174570" flags="Toggle,RealTime" value="0" self-solo="0" soloed-by-upstream="0" soloed-by-downstream="0"/>
+      <Controllable name="solo-iso" id="174626" flags="Toggle,RealTime" value="0" solo-isolated="0"/>
+      <Controllable name="solo-safe" id="174627" flags="Toggle" value="0" solo-safe="0"/>
+      <IO name="DRM_04_CLAP" id="174601" direction="Input" default-type="audio">
+        <Port name="DRM_04_CLAP/audio_in 1" type="audio" direction="Input">
+          <Connection other="drm_geonkick/audio_out 7"/>
+        </Port>
+        <Port name="DRM_04_CLAP/audio_in 2" type="audio" direction="Input">
+          <Connection other="drm_geonkick/audio_out 8"/>
+        </Port>
+      </IO>
+      <IO name="DRM_04_CLAP" id="174602" direction="Output" default-type="audio">
+        <Port name="DRM_04_CLAP/audio_out 1" type="audio" direction="Output">
+          <Connection other="DRM_GEONKICK/audio_in 1"/>
+        </Port>
+        <Port name="DRM_04_CLAP/audio_out 2" type="audio" direction="Output">
+          <Connection other="DRM_GEONKICK/audio_in 2"/>
+        </Port>
+      </IO>
+      <MuteMaster mute-point="PostFader,Listen,Main,SurroundSend" muted="0"/>
+      <Controllable name="mute" id="174628" flags="Toggle,RealTime" value="0"/>
+      <Controllable name="phase" id="174629" flags="Toggle" value="0" phase-invert="00"/>
+      <Automation>
+        <AutomationList automation-id="solo" id="174630" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="solo-iso" id="174631" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="solo-safe" id="174632" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="mute" id="174633" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="phase" id="174634" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+      </Automation>
+      <Pannable>
+        <Controllable name="pan-azimuth" id="174604" flags="" value="0.5"/>
+        <Controllable name="pan-width" id="174605" flags="" value="0"/>
+        <Controllable name="pan-elevation" id="174606" flags="" value="0"/>
+        <Controllable name="pan-frontback" id="174607" flags="" value="0"/>
+        <Controllable name="pan-lfe" id="174608" flags="" value="0"/>
+        <Automation>
+          <AutomationList automation-id="pan-azimuth" id="174609" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-elevation" id="174610" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-width" id="174611" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-frontback" id="174612" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-lfe" id="174613" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+        </Automation>
+      </Pannable>
+      <Processor id="174615" name="Return" active="1" user-latency="0" use-user-latency="0" type="intreturn"/>
+      <Processor id="174616" name="Polarity" active="1" user-latency="0" use-user-latency="0" type="polarity"/>
+      <Processor id="174617" name="Amp" active="1" user-latency="0" use-user-latency="0" type="trim">
+        <Automation>
+          <AutomationList automation-id="trim" id="174618" interpolation-style="Logarithmic" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="trimcontrol" id="174619" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="175709" name="Console8ChannelIn" active="1" user-latency="0" use-user-latency="0" type="lxvst" unique-id="1664639849" count="1" custom="0">
+        <ConfiguredInput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredInput>
+        <CustomSinks>
+          <Channels type="audio" count="2"/>
+        </CustomSinks>
+        <ConfiguredOutput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredOutput>
+        <PresetOutput/>
+        <InputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </InputMap-0>
+        <OutputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </OutputMap-0>
+        <ThruMap/>
+        <lxvst last-preset-uri="" last-preset-label="" parameter-changed-since-last-preset="0"/>
+      </Processor>
+      <Processor id="174620" name="Amp" active="1" user-latency="0" use-user-latency="0" type="amp">
+        <Automation>
+          <AutomationList automation-id="gain" id="174621" interpolation-style="Exponential" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="gaincontrol" id="174622" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="175826" name="Console8ChannelOut" active="1" user-latency="0" use-user-latency="0" type="lxvst" unique-id="1664639855" count="1" custom="0">
+        <Automation>
+          <AutomationList automation-id="parameter-0" id="175825" interpolation-style="Linear" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <ConfiguredInput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredInput>
+        <CustomSinks>
+          <Channels type="audio" count="2"/>
+        </CustomSinks>
+        <ConfiguredOutput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredOutput>
+        <PresetOutput/>
+        <InputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </InputMap-0>
+        <OutputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </OutputMap-0>
+        <ThruMap/>
+        <lxvst last-preset-uri="" last-preset-label="" parameter-changed-since-last-preset="0">
+          <chunk program="0">AAAAPw==</chunk>
+        </lxvst>
+        <Controllable name="Fader" id="175823" flags="" value="0.5" parameter="0"/>
+      </Processor>
+      <Processor id="174623" name="meter-DRM_ 4" active="1" user-latency="0" use-user-latency="0" type="meter"/>
+      <Processor id="174624" name="DRM_04_CLAP" active="1" user-latency="0" use-user-latency="0" own-input="1" own-output="0" output="DRM_04_CLAP" type="main-outs" role="Main">
+        <PannerShell bypassed="0" user-panner="" linked-to-route="1"/>
+      </Processor>
+      <Slavable/>
+      <ScaleProvider key-enforcement=""/>
+    </Route>
+    <Route version="7004" id="174682" name="DRM_05_SNARE2" default-type="audio" strict-io="1" active="1" denormal-protection="0" meter-point="MeterPostFader" disk-io-point="DiskIOPreFader" meter-type="MeterPeak">
+      <PresentationInfo order="7" flags="AudioBus,OrderSet" color="4278190335"/>
+      <Controllable name="solo" id="174652" flags="Toggle,RealTime" value="0" self-solo="0" soloed-by-upstream="0" soloed-by-downstream="0"/>
+      <Controllable name="solo-iso" id="174708" flags="Toggle,RealTime" value="0" solo-isolated="0"/>
+      <Controllable name="solo-safe" id="174709" flags="Toggle" value="0" solo-safe="0"/>
+      <IO name="DRM_05_SNARE2" id="174683" direction="Input" default-type="audio">
+        <Port name="DRM_05_SNARE2/audio_in 1" type="audio" direction="Input">
+          <Connection other="drm_geonkick/audio_out 9"/>
+        </Port>
+        <Port name="DRM_05_SNARE2/audio_in 2" type="audio" direction="Input">
+          <Connection other="drm_geonkick/audio_out 10"/>
+        </Port>
+      </IO>
+      <IO name="DRM_05_SNARE2" id="174684" direction="Output" default-type="audio">
+        <Port name="DRM_05_SNARE2/audio_out 1" type="audio" direction="Output">
+          <Connection other="DRM_GEONKICK/audio_in 1"/>
+        </Port>
+        <Port name="DRM_05_SNARE2/audio_out 2" type="audio" direction="Output">
+          <Connection other="DRM_GEONKICK/audio_in 2"/>
+        </Port>
+      </IO>
+      <MuteMaster mute-point="PostFader,Listen,Main,SurroundSend" muted="0"/>
+      <Controllable name="mute" id="174710" flags="Toggle,RealTime" value="0"/>
+      <Controllable name="phase" id="174711" flags="Toggle" value="0" phase-invert="00"/>
+      <Automation>
+        <AutomationList automation-id="solo" id="174712" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="solo-iso" id="174713" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="solo-safe" id="174714" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="mute" id="174715" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="phase" id="174716" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+      </Automation>
+      <Pannable>
+        <Controllable name="pan-azimuth" id="174686" flags="" value="0.5"/>
+        <Controllable name="pan-width" id="174687" flags="" value="0"/>
+        <Controllable name="pan-elevation" id="174688" flags="" value="0"/>
+        <Controllable name="pan-frontback" id="174689" flags="" value="0"/>
+        <Controllable name="pan-lfe" id="174690" flags="" value="0"/>
+        <Automation>
+          <AutomationList automation-id="pan-azimuth" id="174691" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-elevation" id="174692" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-width" id="174693" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-frontback" id="174694" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-lfe" id="174695" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+        </Automation>
+      </Pannable>
+      <Processor id="174697" name="Return" active="1" user-latency="0" use-user-latency="0" type="intreturn"/>
+      <Processor id="174698" name="Polarity" active="1" user-latency="0" use-user-latency="0" type="polarity"/>
+      <Processor id="174699" name="Amp" active="1" user-latency="0" use-user-latency="0" type="trim">
+        <Automation>
+          <AutomationList automation-id="trim" id="174700" interpolation-style="Logarithmic" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="trimcontrol" id="174701" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="175716" name="Console8ChannelIn" active="1" user-latency="0" use-user-latency="0" type="lxvst" unique-id="1664639849" count="1" custom="0">
+        <ConfiguredInput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredInput>
+        <CustomSinks>
+          <Channels type="audio" count="2"/>
+        </CustomSinks>
+        <ConfiguredOutput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredOutput>
+        <PresetOutput/>
+        <InputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </InputMap-0>
+        <OutputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </OutputMap-0>
+        <ThruMap/>
+        <lxvst last-preset-uri="" last-preset-label="" parameter-changed-since-last-preset="0"/>
+      </Processor>
+      <Processor id="174702" name="Amp" active="1" user-latency="0" use-user-latency="0" type="amp">
+        <Automation>
+          <AutomationList automation-id="gain" id="174703" interpolation-style="Exponential" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="gaincontrol" id="174704" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="175837" name="Console8ChannelOut" active="1" user-latency="0" use-user-latency="0" type="lxvst" unique-id="1664639855" count="1" custom="0">
+        <Automation>
+          <AutomationList automation-id="parameter-0" id="175836" interpolation-style="Linear" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <ConfiguredInput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredInput>
+        <CustomSinks>
+          <Channels type="audio" count="2"/>
+        </CustomSinks>
+        <ConfiguredOutput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredOutput>
+        <PresetOutput/>
+        <InputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </InputMap-0>
+        <OutputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </OutputMap-0>
+        <ThruMap/>
+        <lxvst last-preset-uri="" last-preset-label="" parameter-changed-since-last-preset="0">
+          <chunk program="0">AAAAPw==</chunk>
+        </lxvst>
+        <Controllable name="Fader" id="175834" flags="" value="0.5" parameter="0"/>
+      </Processor>
+      <Processor id="174705" name="meter-DRM_ 5" active="1" user-latency="0" use-user-latency="0" type="meter"/>
+      <Processor id="174706" name="DRM_05_SNARE2" active="1" user-latency="0" use-user-latency="0" own-input="1" own-output="0" output="DRM_05_SNARE2" type="main-outs" role="Main">
+        <PannerShell bypassed="0" user-panner="" linked-to-route="1"/>
+      </Processor>
+      <Slavable/>
+      <ScaleProvider key-enforcement=""/>
+    </Route>
+    <Route version="7004" id="174764" name="DRM_06_LTOM2" default-type="audio" strict-io="1" active="1" denormal-protection="0" meter-point="MeterPostFader" disk-io-point="DiskIOPreFader" meter-type="MeterPeak">
+      <PresentationInfo order="8" flags="AudioBus,OrderSet" color="4278190335"/>
+      <Controllable name="solo" id="174734" flags="Toggle,RealTime" value="0" self-solo="0" soloed-by-upstream="0" soloed-by-downstream="0"/>
+      <Controllable name="solo-iso" id="174790" flags="Toggle,RealTime" value="0" solo-isolated="0"/>
+      <Controllable name="solo-safe" id="174791" flags="Toggle" value="0" solo-safe="0"/>
+      <IO name="DRM_06_LTOM2" id="174765" direction="Input" default-type="audio">
+        <Port name="DRM_06_LTOM2/audio_in 1" type="audio" direction="Input">
+          <Connection other="drm_geonkick/audio_out 11"/>
+        </Port>
+        <Port name="DRM_06_LTOM2/audio_in 2" type="audio" direction="Input">
+          <Connection other="drm_geonkick/audio_out 12"/>
+        </Port>
+      </IO>
+      <IO name="DRM_06_LTOM2" id="174766" direction="Output" default-type="audio">
+        <Port name="DRM_06_LTOM2/audio_out 1" type="audio" direction="Output">
+          <Connection other="DRM_GEONKICK/audio_in 1"/>
+        </Port>
+        <Port name="DRM_06_LTOM2/audio_out 2" type="audio" direction="Output">
+          <Connection other="DRM_GEONKICK/audio_in 2"/>
+        </Port>
+      </IO>
+      <MuteMaster mute-point="PostFader,Listen,Main,SurroundSend" muted="0"/>
+      <Controllable name="mute" id="174792" flags="Toggle,RealTime" value="0"/>
+      <Controllable name="phase" id="174793" flags="Toggle" value="0" phase-invert="00"/>
+      <Automation>
+        <AutomationList automation-id="solo" id="174794" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="solo-iso" id="174795" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="solo-safe" id="174796" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="mute" id="174797" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="phase" id="174798" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+      </Automation>
+      <Pannable>
+        <Controllable name="pan-azimuth" id="174768" flags="" value="0.5"/>
+        <Controllable name="pan-width" id="174769" flags="" value="0"/>
+        <Controllable name="pan-elevation" id="174770" flags="" value="0"/>
+        <Controllable name="pan-frontback" id="174771" flags="" value="0"/>
+        <Controllable name="pan-lfe" id="174772" flags="" value="0"/>
+        <Automation>
+          <AutomationList automation-id="pan-azimuth" id="174773" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-elevation" id="174774" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-width" id="174775" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-frontback" id="174776" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-lfe" id="174777" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+        </Automation>
+      </Pannable>
+      <Processor id="174779" name="Return" active="1" user-latency="0" use-user-latency="0" type="intreturn"/>
+      <Processor id="174780" name="Polarity" active="1" user-latency="0" use-user-latency="0" type="polarity"/>
+      <Processor id="174781" name="Amp" active="1" user-latency="0" use-user-latency="0" type="trim">
+        <Automation>
+          <AutomationList automation-id="trim" id="174782" interpolation-style="Logarithmic" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="trimcontrol" id="174783" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="175723" name="Console8ChannelIn" active="1" user-latency="0" use-user-latency="0" type="lxvst" unique-id="1664639849" count="1" custom="0">
+        <ConfiguredInput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredInput>
+        <CustomSinks>
+          <Channels type="audio" count="2"/>
+        </CustomSinks>
+        <ConfiguredOutput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredOutput>
+        <PresetOutput/>
+        <InputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </InputMap-0>
+        <OutputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </OutputMap-0>
+        <ThruMap/>
+        <lxvst last-preset-uri="" last-preset-label="" parameter-changed-since-last-preset="0"/>
+      </Processor>
+      <Processor id="174784" name="Amp" active="1" user-latency="0" use-user-latency="0" type="amp">
+        <Automation>
+          <AutomationList automation-id="gain" id="174785" interpolation-style="Exponential" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="gaincontrol" id="174786" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="175848" name="Console8ChannelOut" active="1" user-latency="0" use-user-latency="0" type="lxvst" unique-id="1664639855" count="1" custom="0">
+        <Automation>
+          <AutomationList automation-id="parameter-0" id="175847" interpolation-style="Linear" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <ConfiguredInput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredInput>
+        <CustomSinks>
+          <Channels type="audio" count="2"/>
+        </CustomSinks>
+        <ConfiguredOutput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredOutput>
+        <PresetOutput/>
+        <InputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </InputMap-0>
+        <OutputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </OutputMap-0>
+        <ThruMap/>
+        <lxvst last-preset-uri="" last-preset-label="" parameter-changed-since-last-preset="0">
+          <chunk program="0">AAAAPw==</chunk>
+        </lxvst>
+        <Controllable name="Fader" id="175845" flags="" value="0.5" parameter="0"/>
+      </Processor>
+      <Processor id="174787" name="meter-DRM_ 6" active="1" user-latency="0" use-user-latency="0" type="meter"/>
+      <Processor id="174788" name="DRM_06_LTOM2" active="1" user-latency="0" use-user-latency="0" own-input="1" own-output="0" output="DRM_06_LTOM2" type="main-outs" role="Main">
+        <PannerShell bypassed="0" user-panner="" linked-to-route="1"/>
+      </Processor>
+      <Slavable/>
+      <ScaleProvider key-enforcement=""/>
+    </Route>
+    <Route version="7004" id="174846" name="DRM_07_HH_CLO" default-type="audio" strict-io="1" active="1" denormal-protection="0" meter-point="MeterPostFader" disk-io-point="DiskIOPreFader" meter-type="MeterPeak">
+      <PresentationInfo order="9" flags="AudioBus,OrderSet" color="4278190335"/>
+      <Controllable name="solo" id="174816" flags="Toggle,RealTime" value="0" self-solo="0" soloed-by-upstream="0" soloed-by-downstream="0"/>
+      <Controllable name="solo-iso" id="174872" flags="Toggle,RealTime" value="0" solo-isolated="0"/>
+      <Controllable name="solo-safe" id="174873" flags="Toggle" value="0" solo-safe="0"/>
+      <IO name="DRM_07_HH_CLO" id="174847" direction="Input" default-type="audio">
+        <Port name="DRM_07_HH_CLO/audio_in 1" type="audio" direction="Input">
+          <Connection other="drm_geonkick/audio_out 13"/>
+        </Port>
+        <Port name="DRM_07_HH_CLO/audio_in 2" type="audio" direction="Input">
+          <Connection other="drm_geonkick/audio_out 14"/>
+        </Port>
+      </IO>
+      <IO name="DRM_07_HH_CLO" id="174848" direction="Output" default-type="audio">
+        <Port name="DRM_07_HH_CLO/audio_out 1" type="audio" direction="Output">
+          <Connection other="DRM_GEONKICK/audio_in 1"/>
+        </Port>
+        <Port name="DRM_07_HH_CLO/audio_out 2" type="audio" direction="Output">
+          <Connection other="DRM_GEONKICK/audio_in 2"/>
+        </Port>
+      </IO>
+      <MuteMaster mute-point="PostFader,Listen,Main,SurroundSend" muted="0"/>
+      <Controllable name="mute" id="174874" flags="Toggle,RealTime" value="0"/>
+      <Controllable name="phase" id="174875" flags="Toggle" value="0" phase-invert="00"/>
+      <Automation>
+        <AutomationList automation-id="solo" id="174876" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="solo-iso" id="174877" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="solo-safe" id="174878" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="mute" id="174879" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="phase" id="174880" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+      </Automation>
+      <Pannable>
+        <Controllable name="pan-azimuth" id="174850" flags="" value="0.5"/>
+        <Controllable name="pan-width" id="174851" flags="" value="0"/>
+        <Controllable name="pan-elevation" id="174852" flags="" value="0"/>
+        <Controllable name="pan-frontback" id="174853" flags="" value="0"/>
+        <Controllable name="pan-lfe" id="174854" flags="" value="0"/>
+        <Automation>
+          <AutomationList automation-id="pan-azimuth" id="174855" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-elevation" id="174856" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-width" id="174857" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-frontback" id="174858" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-lfe" id="174859" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+        </Automation>
+      </Pannable>
+      <Processor id="174861" name="Return" active="1" user-latency="0" use-user-latency="0" type="intreturn"/>
+      <Processor id="174862" name="Polarity" active="1" user-latency="0" use-user-latency="0" type="polarity"/>
+      <Processor id="174863" name="Amp" active="1" user-latency="0" use-user-latency="0" type="trim">
+        <Automation>
+          <AutomationList automation-id="trim" id="174864" interpolation-style="Logarithmic" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="trimcontrol" id="174865" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="175730" name="Console8ChannelIn" active="1" user-latency="0" use-user-latency="0" type="lxvst" unique-id="1664639849" count="1" custom="0">
+        <ConfiguredInput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredInput>
+        <CustomSinks>
+          <Channels type="audio" count="2"/>
+        </CustomSinks>
+        <ConfiguredOutput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredOutput>
+        <PresetOutput/>
+        <InputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </InputMap-0>
+        <OutputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </OutputMap-0>
+        <ThruMap/>
+        <lxvst last-preset-uri="" last-preset-label="" parameter-changed-since-last-preset="0"/>
+      </Processor>
+      <Processor id="174866" name="Amp" active="1" user-latency="0" use-user-latency="0" type="amp">
+        <Automation>
+          <AutomationList automation-id="gain" id="174867" interpolation-style="Exponential" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="gaincontrol" id="174868" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="175859" name="Console8ChannelOut" active="1" user-latency="0" use-user-latency="0" type="lxvst" unique-id="1664639855" count="1" custom="0">
+        <Automation>
+          <AutomationList automation-id="parameter-0" id="175858" interpolation-style="Linear" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <ConfiguredInput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredInput>
+        <CustomSinks>
+          <Channels type="audio" count="2"/>
+        </CustomSinks>
+        <ConfiguredOutput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredOutput>
+        <PresetOutput/>
+        <InputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </InputMap-0>
+        <OutputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </OutputMap-0>
+        <ThruMap/>
+        <lxvst last-preset-uri="" last-preset-label="" parameter-changed-since-last-preset="0">
+          <chunk program="0">AAAAPw==</chunk>
+        </lxvst>
+        <Controllable name="Fader" id="175856" flags="" value="0.5" parameter="0"/>
+      </Processor>
+      <Processor id="174869" name="meter-DRM_ 7" active="1" user-latency="0" use-user-latency="0" type="meter"/>
+      <Processor id="174870" name="DRM_07_HH_CLO" active="1" user-latency="0" use-user-latency="0" own-input="1" own-output="0" output="DRM_07_HH_CLO" type="main-outs" role="Main">
+        <PannerShell bypassed="0" user-panner="" linked-to-route="1"/>
+      </Processor>
+      <Slavable/>
+      <ScaleProvider key-enforcement=""/>
+    </Route>
+    <Route version="7004" id="174928" name="DRM_08_LTOM1" default-type="audio" strict-io="1" active="1" denormal-protection="0" meter-point="MeterPostFader" disk-io-point="DiskIOPreFader" meter-type="MeterPeak">
+      <PresentationInfo order="10" flags="AudioBus,OrderSet" color="4278190335"/>
+      <Controllable name="solo" id="174898" flags="Toggle,RealTime" value="0" self-solo="0" soloed-by-upstream="0" soloed-by-downstream="0"/>
+      <Controllable name="solo-iso" id="174954" flags="Toggle,RealTime" value="0" solo-isolated="0"/>
+      <Controllable name="solo-safe" id="174955" flags="Toggle" value="0" solo-safe="0"/>
+      <IO name="DRM_08_LTOM1" id="174929" direction="Input" default-type="audio">
+        <Port name="DRM_08_LTOM1/audio_in 1" type="audio" direction="Input">
+          <Connection other="drm_geonkick/audio_out 15"/>
+        </Port>
+        <Port name="DRM_08_LTOM1/audio_in 2" type="audio" direction="Input">
+          <Connection other="drm_geonkick/audio_out 16"/>
+        </Port>
+      </IO>
+      <IO name="DRM_08_LTOM1" id="174930" direction="Output" default-type="audio">
+        <Port name="DRM_08_LTOM1/audio_out 1" type="audio" direction="Output">
+          <Connection other="DRM_GEONKICK/audio_in 1"/>
+        </Port>
+        <Port name="DRM_08_LTOM1/audio_out 2" type="audio" direction="Output">
+          <Connection other="DRM_GEONKICK/audio_in 2"/>
+        </Port>
+      </IO>
+      <MuteMaster mute-point="PostFader,Listen,Main,SurroundSend" muted="0"/>
+      <Controllable name="mute" id="174956" flags="Toggle,RealTime" value="0"/>
+      <Controllable name="phase" id="174957" flags="Toggle" value="0" phase-invert="00"/>
+      <Automation>
+        <AutomationList automation-id="solo" id="174958" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="solo-iso" id="174959" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="solo-safe" id="174960" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="mute" id="174961" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="phase" id="174962" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+      </Automation>
+      <Pannable>
+        <Controllable name="pan-azimuth" id="174932" flags="" value="0.5"/>
+        <Controllable name="pan-width" id="174933" flags="" value="0"/>
+        <Controllable name="pan-elevation" id="174934" flags="" value="0"/>
+        <Controllable name="pan-frontback" id="174935" flags="" value="0"/>
+        <Controllable name="pan-lfe" id="174936" flags="" value="0"/>
+        <Automation>
+          <AutomationList automation-id="pan-azimuth" id="174937" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-elevation" id="174938" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-width" id="174939" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-frontback" id="174940" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-lfe" id="174941" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+        </Automation>
+      </Pannable>
+      <Processor id="174943" name="Return" active="1" user-latency="0" use-user-latency="0" type="intreturn"/>
+      <Processor id="174944" name="Polarity" active="1" user-latency="0" use-user-latency="0" type="polarity"/>
+      <Processor id="174945" name="Amp" active="1" user-latency="0" use-user-latency="0" type="trim">
+        <Automation>
+          <AutomationList automation-id="trim" id="174946" interpolation-style="Logarithmic" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="trimcontrol" id="174947" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="175737" name="Console8ChannelIn" active="1" user-latency="0" use-user-latency="0" type="lxvst" unique-id="1664639849" count="1" custom="0">
+        <ConfiguredInput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredInput>
+        <CustomSinks>
+          <Channels type="audio" count="2"/>
+        </CustomSinks>
+        <ConfiguredOutput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredOutput>
+        <PresetOutput/>
+        <InputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </InputMap-0>
+        <OutputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </OutputMap-0>
+        <ThruMap/>
+        <lxvst last-preset-uri="" last-preset-label="" parameter-changed-since-last-preset="0"/>
+      </Processor>
+      <Processor id="174948" name="Amp" active="1" user-latency="0" use-user-latency="0" type="amp">
+        <Automation>
+          <AutomationList automation-id="gain" id="174949" interpolation-style="Exponential" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="gaincontrol" id="174950" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="175870" name="Console8ChannelOut" active="1" user-latency="0" use-user-latency="0" type="lxvst" unique-id="1664639855" count="1" custom="0">
+        <Automation>
+          <AutomationList automation-id="parameter-0" id="175869" interpolation-style="Linear" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <ConfiguredInput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredInput>
+        <CustomSinks>
+          <Channels type="audio" count="2"/>
+        </CustomSinks>
+        <ConfiguredOutput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredOutput>
+        <PresetOutput/>
+        <InputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </InputMap-0>
+        <OutputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </OutputMap-0>
+        <ThruMap/>
+        <lxvst last-preset-uri="" last-preset-label="" parameter-changed-since-last-preset="0">
+          <chunk program="0">AAAAPw==</chunk>
+        </lxvst>
+        <Controllable name="Fader" id="175867" flags="" value="0.5" parameter="0"/>
+      </Processor>
+      <Processor id="174951" name="meter-DRM_ 8" active="1" user-latency="0" use-user-latency="0" type="meter"/>
+      <Processor id="174952" name="DRM_08_LTOM1" active="1" user-latency="0" use-user-latency="0" own-input="1" own-output="0" output="DRM_08_LTOM1" type="main-outs" role="Main">
+        <PannerShell bypassed="0" user-panner="" linked-to-route="1"/>
+      </Processor>
+      <Slavable/>
+      <ScaleProvider key-enforcement=""/>
+    </Route>
+    <Route version="7004" id="175010" name="DRM_09_HH_PED" default-type="audio" strict-io="1" active="1" denormal-protection="0" meter-point="MeterPostFader" disk-io-point="DiskIOPreFader" meter-type="MeterPeak">
+      <PresentationInfo order="11" flags="AudioBus,OrderSet" color="4278190335"/>
+      <Controllable name="solo" id="174980" flags="Toggle,RealTime" value="0" self-solo="0" soloed-by-upstream="0" soloed-by-downstream="0"/>
+      <Controllable name="solo-iso" id="175036" flags="Toggle,RealTime" value="0" solo-isolated="0"/>
+      <Controllable name="solo-safe" id="175037" flags="Toggle" value="0" solo-safe="0"/>
+      <IO name="DRM_09_HH_PED" id="175011" direction="Input" default-type="audio">
+        <Port name="DRM_09_HH_PED/audio_in 1" type="audio" direction="Input">
+          <Connection other="drm_geonkick/audio_out 17"/>
+        </Port>
+        <Port name="DRM_09_HH_PED/audio_in 2" type="audio" direction="Input">
+          <Connection other="drm_geonkick/audio_out 18"/>
+        </Port>
+      </IO>
+      <IO name="DRM_09_HH_PED" id="175012" direction="Output" default-type="audio">
+        <Port name="DRM_09_HH_PED/audio_out 1" type="audio" direction="Output">
+          <Connection other="DRM_GEONKICK/audio_in 1"/>
+        </Port>
+        <Port name="DRM_09_HH_PED/audio_out 2" type="audio" direction="Output">
+          <Connection other="DRM_GEONKICK/audio_in 2"/>
+        </Port>
+      </IO>
+      <MuteMaster mute-point="PostFader,Listen,Main,SurroundSend" muted="0"/>
+      <Controllable name="mute" id="175038" flags="Toggle,RealTime" value="0"/>
+      <Controllable name="phase" id="175039" flags="Toggle" value="0" phase-invert="00"/>
+      <Automation>
+        <AutomationList automation-id="solo" id="175040" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="solo-iso" id="175041" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="solo-safe" id="175042" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="mute" id="175043" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="phase" id="175044" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+      </Automation>
+      <Pannable>
+        <Controllable name="pan-azimuth" id="175014" flags="" value="0.5"/>
+        <Controllable name="pan-width" id="175015" flags="" value="0"/>
+        <Controllable name="pan-elevation" id="175016" flags="" value="0"/>
+        <Controllable name="pan-frontback" id="175017" flags="" value="0"/>
+        <Controllable name="pan-lfe" id="175018" flags="" value="0"/>
+        <Automation>
+          <AutomationList automation-id="pan-azimuth" id="175019" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-elevation" id="175020" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-width" id="175021" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-frontback" id="175022" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-lfe" id="175023" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+        </Automation>
+      </Pannable>
+      <Processor id="175025" name="Return" active="1" user-latency="0" use-user-latency="0" type="intreturn"/>
+      <Processor id="175026" name="Polarity" active="1" user-latency="0" use-user-latency="0" type="polarity"/>
+      <Processor id="175027" name="Amp" active="1" user-latency="0" use-user-latency="0" type="trim">
+        <Automation>
+          <AutomationList automation-id="trim" id="175028" interpolation-style="Logarithmic" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="trimcontrol" id="175029" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="175744" name="Console8ChannelIn" active="1" user-latency="0" use-user-latency="0" type="lxvst" unique-id="1664639849" count="1" custom="0">
+        <ConfiguredInput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredInput>
+        <CustomSinks>
+          <Channels type="audio" count="2"/>
+        </CustomSinks>
+        <ConfiguredOutput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredOutput>
+        <PresetOutput/>
+        <InputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </InputMap-0>
+        <OutputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </OutputMap-0>
+        <ThruMap/>
+        <lxvst last-preset-uri="" last-preset-label="" parameter-changed-since-last-preset="0"/>
+      </Processor>
+      <Processor id="175030" name="Amp" active="1" user-latency="0" use-user-latency="0" type="amp">
+        <Automation>
+          <AutomationList automation-id="gain" id="175031" interpolation-style="Exponential" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="gaincontrol" id="175032" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="175881" name="Console8ChannelOut" active="1" user-latency="0" use-user-latency="0" type="lxvst" unique-id="1664639855" count="1" custom="0">
+        <Automation>
+          <AutomationList automation-id="parameter-0" id="175880" interpolation-style="Linear" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <ConfiguredInput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredInput>
+        <CustomSinks>
+          <Channels type="audio" count="2"/>
+        </CustomSinks>
+        <ConfiguredOutput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredOutput>
+        <PresetOutput/>
+        <InputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </InputMap-0>
+        <OutputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </OutputMap-0>
+        <ThruMap/>
+        <lxvst last-preset-uri="" last-preset-label="" parameter-changed-since-last-preset="0">
+          <chunk program="0">AAAAPw==</chunk>
+        </lxvst>
+        <Controllable name="Fader" id="175878" flags="" value="0.5" parameter="0"/>
+      </Processor>
+      <Processor id="175033" name="meter-DRM_ 9" active="1" user-latency="0" use-user-latency="0" type="meter"/>
+      <Processor id="175034" name="DRM_09_HH_PED" active="1" user-latency="0" use-user-latency="0" own-input="1" own-output="0" output="DRM_09_HH_PED" type="main-outs" role="Main">
+        <PannerShell bypassed="0" user-panner="" linked-to-route="1"/>
+      </Processor>
+      <Slavable/>
+      <ScaleProvider key-enforcement=""/>
+    </Route>
+    <Route version="7004" id="175092" name="DRM_10_MTOM2" default-type="audio" strict-io="1" active="1" denormal-protection="0" meter-point="MeterPostFader" disk-io-point="DiskIOPreFader" meter-type="MeterPeak">
+      <PresentationInfo order="12" flags="AudioBus,OrderSet" color="4278190335"/>
+      <Controllable name="solo" id="175062" flags="Toggle,RealTime" value="0" self-solo="0" soloed-by-upstream="0" soloed-by-downstream="0"/>
+      <Controllable name="solo-iso" id="175118" flags="Toggle,RealTime" value="0" solo-isolated="0"/>
+      <Controllable name="solo-safe" id="175119" flags="Toggle" value="0" solo-safe="0"/>
+      <IO name="DRM_10_MTOM2" id="175093" direction="Input" default-type="audio">
+        <Port name="DRM_10_MTOM2/audio_in 1" type="audio" direction="Input">
+          <Connection other="drm_geonkick/audio_out 19"/>
+        </Port>
+        <Port name="DRM_10_MTOM2/audio_in 2" type="audio" direction="Input">
+          <Connection other="drm_geonkick/audio_out 20"/>
+        </Port>
+      </IO>
+      <IO name="DRM_10_MTOM2" id="175094" direction="Output" default-type="audio">
+        <Port name="DRM_10_MTOM2/audio_out 1" type="audio" direction="Output">
+          <Connection other="DRM_GEONKICK/audio_in 1"/>
+        </Port>
+        <Port name="DRM_10_MTOM2/audio_out 2" type="audio" direction="Output">
+          <Connection other="DRM_GEONKICK/audio_in 2"/>
+        </Port>
+      </IO>
+      <MuteMaster mute-point="PostFader,Listen,Main,SurroundSend" muted="0"/>
+      <Controllable name="mute" id="175120" flags="Toggle,RealTime" value="0"/>
+      <Controllable name="phase" id="175121" flags="Toggle" value="0" phase-invert="00"/>
+      <Automation>
+        <AutomationList automation-id="solo" id="175122" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="solo-iso" id="175123" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="solo-safe" id="175124" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="mute" id="175125" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="phase" id="175126" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+      </Automation>
+      <Pannable>
+        <Controllable name="pan-azimuth" id="175096" flags="" value="0.5"/>
+        <Controllable name="pan-width" id="175097" flags="" value="0"/>
+        <Controllable name="pan-elevation" id="175098" flags="" value="0"/>
+        <Controllable name="pan-frontback" id="175099" flags="" value="0"/>
+        <Controllable name="pan-lfe" id="175100" flags="" value="0"/>
+        <Automation>
+          <AutomationList automation-id="pan-azimuth" id="175101" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-elevation" id="175102" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-width" id="175103" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-frontback" id="175104" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-lfe" id="175105" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+        </Automation>
+      </Pannable>
+      <Processor id="175107" name="Return" active="1" user-latency="0" use-user-latency="0" type="intreturn"/>
+      <Processor id="175108" name="Polarity" active="1" user-latency="0" use-user-latency="0" type="polarity"/>
+      <Processor id="175109" name="Amp" active="1" user-latency="0" use-user-latency="0" type="trim">
+        <Automation>
+          <AutomationList automation-id="trim" id="175110" interpolation-style="Logarithmic" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="trimcontrol" id="175111" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="175751" name="Console8ChannelIn" active="1" user-latency="0" use-user-latency="0" type="lxvst" unique-id="1664639849" count="1" custom="0">
+        <ConfiguredInput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredInput>
+        <CustomSinks>
+          <Channels type="audio" count="2"/>
+        </CustomSinks>
+        <ConfiguredOutput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredOutput>
+        <PresetOutput/>
+        <InputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </InputMap-0>
+        <OutputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </OutputMap-0>
+        <ThruMap/>
+        <lxvst last-preset-uri="" last-preset-label="" parameter-changed-since-last-preset="0"/>
+      </Processor>
+      <Processor id="175112" name="Amp" active="1" user-latency="0" use-user-latency="0" type="amp">
+        <Automation>
+          <AutomationList automation-id="gain" id="175113" interpolation-style="Exponential" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="gaincontrol" id="175114" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="175892" name="Console8ChannelOut" active="1" user-latency="0" use-user-latency="0" type="lxvst" unique-id="1664639855" count="1" custom="0">
+        <Automation>
+          <AutomationList automation-id="parameter-0" id="175891" interpolation-style="Linear" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <ConfiguredInput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredInput>
+        <CustomSinks>
+          <Channels type="audio" count="2"/>
+        </CustomSinks>
+        <ConfiguredOutput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredOutput>
+        <PresetOutput/>
+        <InputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </InputMap-0>
+        <OutputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </OutputMap-0>
+        <ThruMap/>
+        <lxvst last-preset-uri="" last-preset-label="" parameter-changed-since-last-preset="0">
+          <chunk program="0">AAAAPw==</chunk>
+        </lxvst>
+        <Controllable name="Fader" id="175889" flags="" value="0.5" parameter="0"/>
+      </Processor>
+      <Processor id="175115" name="meter-DRM_ 10" active="1" user-latency="0" use-user-latency="0" type="meter"/>
+      <Processor id="175116" name="DRM_10_MTOM2" active="1" user-latency="0" use-user-latency="0" own-input="1" own-output="0" output="DRM_10_MTOM2" type="main-outs" role="Main">
+        <PannerShell bypassed="0" user-panner="" linked-to-route="1"/>
+      </Processor>
+      <Slavable/>
+      <ScaleProvider key-enforcement=""/>
+    </Route>
+    <Route version="7004" id="175174" name="DRM_11_HH_OPE" default-type="audio" strict-io="1" active="1" denormal-protection="0" meter-point="MeterPostFader" disk-io-point="DiskIOPreFader" meter-type="MeterPeak">
+      <PresentationInfo order="13" flags="AudioBus,OrderSet" color="4278190335"/>
+      <Controllable name="solo" id="175144" flags="Toggle,RealTime" value="0" self-solo="0" soloed-by-upstream="0" soloed-by-downstream="0"/>
+      <Controllable name="solo-iso" id="175200" flags="Toggle,RealTime" value="0" solo-isolated="0"/>
+      <Controllable name="solo-safe" id="175201" flags="Toggle" value="0" solo-safe="0"/>
+      <IO name="DRM_11_HH_OPE" id="175175" direction="Input" default-type="audio">
+        <Port name="DRM_11_HH_OPE/audio_in 1" type="audio" direction="Input">
+          <Connection other="drm_geonkick/audio_out 21"/>
+        </Port>
+        <Port name="DRM_11_HH_OPE/audio_in 2" type="audio" direction="Input">
+          <Connection other="drm_geonkick/audio_out 22"/>
+        </Port>
+      </IO>
+      <IO name="DRM_11_HH_OPE" id="175176" direction="Output" default-type="audio">
+        <Port name="DRM_11_HH_OPE/audio_out 1" type="audio" direction="Output">
+          <Connection other="DRM_GEONKICK/audio_in 1"/>
+        </Port>
+        <Port name="DRM_11_HH_OPE/audio_out 2" type="audio" direction="Output">
+          <Connection other="DRM_GEONKICK/audio_in 2"/>
+        </Port>
+      </IO>
+      <MuteMaster mute-point="PostFader,Listen,Main,SurroundSend" muted="0"/>
+      <Controllable name="mute" id="175202" flags="Toggle,RealTime" value="0"/>
+      <Controllable name="phase" id="175203" flags="Toggle" value="0" phase-invert="00"/>
+      <Automation>
+        <AutomationList automation-id="solo" id="175204" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="solo-iso" id="175205" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="solo-safe" id="175206" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="mute" id="175207" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="phase" id="175208" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+      </Automation>
+      <Pannable>
+        <Controllable name="pan-azimuth" id="175178" flags="" value="0.5"/>
+        <Controllable name="pan-width" id="175179" flags="" value="0"/>
+        <Controllable name="pan-elevation" id="175180" flags="" value="0"/>
+        <Controllable name="pan-frontback" id="175181" flags="" value="0"/>
+        <Controllable name="pan-lfe" id="175182" flags="" value="0"/>
+        <Automation>
+          <AutomationList automation-id="pan-azimuth" id="175183" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-elevation" id="175184" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-width" id="175185" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-frontback" id="175186" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-lfe" id="175187" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+        </Automation>
+      </Pannable>
+      <Processor id="175189" name="Return" active="1" user-latency="0" use-user-latency="0" type="intreturn"/>
+      <Processor id="175190" name="Polarity" active="1" user-latency="0" use-user-latency="0" type="polarity"/>
+      <Processor id="175191" name="Amp" active="1" user-latency="0" use-user-latency="0" type="trim">
+        <Automation>
+          <AutomationList automation-id="trim" id="175192" interpolation-style="Logarithmic" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="trimcontrol" id="175193" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="175758" name="Console8ChannelIn" active="1" user-latency="0" use-user-latency="0" type="lxvst" unique-id="1664639849" count="1" custom="0">
+        <ConfiguredInput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredInput>
+        <CustomSinks>
+          <Channels type="audio" count="2"/>
+        </CustomSinks>
+        <ConfiguredOutput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredOutput>
+        <PresetOutput/>
+        <InputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </InputMap-0>
+        <OutputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </OutputMap-0>
+        <ThruMap/>
+        <lxvst last-preset-uri="" last-preset-label="" parameter-changed-since-last-preset="0"/>
+      </Processor>
+      <Processor id="175194" name="Amp" active="1" user-latency="0" use-user-latency="0" type="amp">
+        <Automation>
+          <AutomationList automation-id="gain" id="175195" interpolation-style="Exponential" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="gaincontrol" id="175196" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="175903" name="Console8ChannelOut" active="1" user-latency="0" use-user-latency="0" type="lxvst" unique-id="1664639855" count="1" custom="0">
+        <Automation>
+          <AutomationList automation-id="parameter-0" id="175902" interpolation-style="Linear" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <ConfiguredInput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredInput>
+        <CustomSinks>
+          <Channels type="audio" count="2"/>
+        </CustomSinks>
+        <ConfiguredOutput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredOutput>
+        <PresetOutput/>
+        <InputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </InputMap-0>
+        <OutputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </OutputMap-0>
+        <ThruMap/>
+        <lxvst last-preset-uri="" last-preset-label="" parameter-changed-since-last-preset="0">
+          <chunk program="0">AAAAPw==</chunk>
+        </lxvst>
+        <Controllable name="Fader" id="175900" flags="" value="0.5" parameter="0"/>
+      </Processor>
+      <Processor id="175197" name="meter-DRM_ 11" active="1" user-latency="0" use-user-latency="0" type="meter"/>
+      <Processor id="175198" name="DRM_11_HH_OPE" active="1" user-latency="0" use-user-latency="0" own-input="1" own-output="0" output="DRM_11_HH_OPE" type="main-outs" role="Main">
+        <PannerShell bypassed="0" user-panner="" linked-to-route="1"/>
+      </Processor>
+      <Slavable/>
+      <ScaleProvider key-enforcement=""/>
+    </Route>
+    <Route version="7004" id="175256" name="DRM_12_MTOM1" default-type="audio" strict-io="1" active="1" denormal-protection="0" meter-point="MeterPostFader" disk-io-point="DiskIOPreFader" meter-type="MeterPeak">
+      <PresentationInfo order="14" flags="AudioBus,OrderSet" color="4278190335"/>
+      <Controllable name="solo" id="175226" flags="Toggle,RealTime" value="0" self-solo="0" soloed-by-upstream="0" soloed-by-downstream="0"/>
+      <Controllable name="solo-iso" id="175282" flags="Toggle,RealTime" value="0" solo-isolated="0"/>
+      <Controllable name="solo-safe" id="175283" flags="Toggle" value="0" solo-safe="0"/>
+      <IO name="DRM_12_MTOM1" id="175257" direction="Input" default-type="audio">
+        <Port name="DRM_12_MTOM1/audio_in 1" type="audio" direction="Input">
+          <Connection other="drm_geonkick/audio_out 23"/>
+        </Port>
+        <Port name="DRM_12_MTOM1/audio_in 2" type="audio" direction="Input">
+          <Connection other="drm_geonkick/audio_out 24"/>
+        </Port>
+      </IO>
+      <IO name="DRM_12_MTOM1" id="175258" direction="Output" default-type="audio">
+        <Port name="DRM_12_MTOM1/audio_out 1" type="audio" direction="Output">
+          <Connection other="DRM_GEONKICK/audio_in 1"/>
+        </Port>
+        <Port name="DRM_12_MTOM1/audio_out 2" type="audio" direction="Output">
+          <Connection other="DRM_GEONKICK/audio_in 2"/>
+        </Port>
+      </IO>
+      <MuteMaster mute-point="PostFader,Listen,Main,SurroundSend" muted="0"/>
+      <Controllable name="mute" id="175284" flags="Toggle,RealTime" value="0"/>
+      <Controllable name="phase" id="175285" flags="Toggle" value="0" phase-invert="00"/>
+      <Automation>
+        <AutomationList automation-id="solo" id="175286" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="solo-iso" id="175287" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="solo-safe" id="175288" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="mute" id="175289" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="phase" id="175290" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+      </Automation>
+      <Pannable>
+        <Controllable name="pan-azimuth" id="175260" flags="" value="0.5"/>
+        <Controllable name="pan-width" id="175261" flags="" value="0"/>
+        <Controllable name="pan-elevation" id="175262" flags="" value="0"/>
+        <Controllable name="pan-frontback" id="175263" flags="" value="0"/>
+        <Controllable name="pan-lfe" id="175264" flags="" value="0"/>
+        <Automation>
+          <AutomationList automation-id="pan-azimuth" id="175265" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-elevation" id="175266" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-width" id="175267" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-frontback" id="175268" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-lfe" id="175269" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+        </Automation>
+      </Pannable>
+      <Processor id="175271" name="Return" active="1" user-latency="0" use-user-latency="0" type="intreturn"/>
+      <Processor id="175272" name="Polarity" active="1" user-latency="0" use-user-latency="0" type="polarity"/>
+      <Processor id="175273" name="Amp" active="1" user-latency="0" use-user-latency="0" type="trim">
+        <Automation>
+          <AutomationList automation-id="trim" id="175274" interpolation-style="Logarithmic" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="trimcontrol" id="175275" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="175765" name="Console8ChannelIn" active="1" user-latency="0" use-user-latency="0" type="lxvst" unique-id="1664639849" count="1" custom="0">
+        <ConfiguredInput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredInput>
+        <CustomSinks>
+          <Channels type="audio" count="2"/>
+        </CustomSinks>
+        <ConfiguredOutput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredOutput>
+        <PresetOutput/>
+        <InputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </InputMap-0>
+        <OutputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </OutputMap-0>
+        <ThruMap/>
+        <lxvst last-preset-uri="" last-preset-label="" parameter-changed-since-last-preset="0"/>
+      </Processor>
+      <Processor id="175276" name="Amp" active="1" user-latency="0" use-user-latency="0" type="amp">
+        <Automation>
+          <AutomationList automation-id="gain" id="175277" interpolation-style="Exponential" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="gaincontrol" id="175278" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="175914" name="Console8ChannelOut" active="1" user-latency="0" use-user-latency="0" type="lxvst" unique-id="1664639855" count="1" custom="0">
+        <Automation>
+          <AutomationList automation-id="parameter-0" id="175913" interpolation-style="Linear" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <ConfiguredInput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredInput>
+        <CustomSinks>
+          <Channels type="audio" count="2"/>
+        </CustomSinks>
+        <ConfiguredOutput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredOutput>
+        <PresetOutput/>
+        <InputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </InputMap-0>
+        <OutputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </OutputMap-0>
+        <ThruMap/>
+        <lxvst last-preset-uri="" last-preset-label="" parameter-changed-since-last-preset="0">
+          <chunk program="0">AAAAPw==</chunk>
+        </lxvst>
+        <Controllable name="Fader" id="175911" flags="" value="0.5" parameter="0"/>
+      </Processor>
+      <Processor id="175279" name="meter-DRM_ 12" active="1" user-latency="0" use-user-latency="0" type="meter"/>
+      <Processor id="175280" name="DRM_12_MTOM1" active="1" user-latency="0" use-user-latency="0" own-input="1" own-output="0" output="DRM_12_MTOM1" type="main-outs" role="Main">
+        <PannerShell bypassed="0" user-panner="" linked-to-route="1"/>
+      </Processor>
+      <Slavable/>
+      <ScaleProvider key-enforcement=""/>
+    </Route>
+    <Route version="7004" id="175338" name="DRM_13_HTOM2" default-type="audio" strict-io="1" active="1" denormal-protection="0" meter-point="MeterPostFader" disk-io-point="DiskIOPreFader" meter-type="MeterPeak">
+      <PresentationInfo order="15" flags="AudioBus,OrderSet" color="4278190335"/>
+      <Controllable name="solo" id="175308" flags="Toggle,RealTime" value="0" self-solo="0" soloed-by-upstream="0" soloed-by-downstream="0"/>
+      <Controllable name="solo-iso" id="175364" flags="Toggle,RealTime" value="0" solo-isolated="0"/>
+      <Controllable name="solo-safe" id="175365" flags="Toggle" value="0" solo-safe="0"/>
+      <IO name="DRM_13_HTOM2" id="175339" direction="Input" default-type="audio">
+        <Port name="DRM_13_HTOM2/audio_in 1" type="audio" direction="Input">
+          <Connection other="drm_geonkick/audio_out 25"/>
+        </Port>
+        <Port name="DRM_13_HTOM2/audio_in 2" type="audio" direction="Input">
+          <Connection other="drm_geonkick/audio_out 26"/>
+        </Port>
+      </IO>
+      <IO name="DRM_13_HTOM2" id="175340" direction="Output" default-type="audio">
+        <Port name="DRM_13_HTOM2/audio_out 1" type="audio" direction="Output">
+          <Connection other="DRM_GEONKICK/audio_in 1"/>
+        </Port>
+        <Port name="DRM_13_HTOM2/audio_out 2" type="audio" direction="Output">
+          <Connection other="DRM_GEONKICK/audio_in 2"/>
+        </Port>
+      </IO>
+      <MuteMaster mute-point="PostFader,Listen,Main,SurroundSend" muted="0"/>
+      <Controllable name="mute" id="175366" flags="Toggle,RealTime" value="0"/>
+      <Controllable name="phase" id="175367" flags="Toggle" value="0" phase-invert="00"/>
+      <Automation>
+        <AutomationList automation-id="solo" id="175368" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="solo-iso" id="175369" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="solo-safe" id="175370" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="mute" id="175371" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="phase" id="175372" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+      </Automation>
+      <Pannable>
+        <Controllable name="pan-azimuth" id="175342" flags="" value="0.5"/>
+        <Controllable name="pan-width" id="175343" flags="" value="0"/>
+        <Controllable name="pan-elevation" id="175344" flags="" value="0"/>
+        <Controllable name="pan-frontback" id="175345" flags="" value="0"/>
+        <Controllable name="pan-lfe" id="175346" flags="" value="0"/>
+        <Automation>
+          <AutomationList automation-id="pan-azimuth" id="175347" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-elevation" id="175348" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-width" id="175349" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-frontback" id="175350" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-lfe" id="175351" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+        </Automation>
+      </Pannable>
+      <Processor id="175353" name="Return" active="1" user-latency="0" use-user-latency="0" type="intreturn"/>
+      <Processor id="175354" name="Polarity" active="1" user-latency="0" use-user-latency="0" type="polarity"/>
+      <Processor id="175355" name="Amp" active="1" user-latency="0" use-user-latency="0" type="trim">
+        <Automation>
+          <AutomationList automation-id="trim" id="175356" interpolation-style="Logarithmic" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="trimcontrol" id="175357" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="175772" name="Console8ChannelIn" active="1" user-latency="0" use-user-latency="0" type="lxvst" unique-id="1664639849" count="1" custom="0">
+        <ConfiguredInput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredInput>
+        <CustomSinks>
+          <Channels type="audio" count="2"/>
+        </CustomSinks>
+        <ConfiguredOutput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredOutput>
+        <PresetOutput/>
+        <InputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </InputMap-0>
+        <OutputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </OutputMap-0>
+        <ThruMap/>
+        <lxvst last-preset-uri="" last-preset-label="" parameter-changed-since-last-preset="0"/>
+      </Processor>
+      <Processor id="175358" name="Amp" active="1" user-latency="0" use-user-latency="0" type="amp">
+        <Automation>
+          <AutomationList automation-id="gain" id="175359" interpolation-style="Exponential" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="gaincontrol" id="175360" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="175925" name="Console8ChannelOut" active="1" user-latency="0" use-user-latency="0" type="lxvst" unique-id="1664639855" count="1" custom="0">
+        <Automation>
+          <AutomationList automation-id="parameter-0" id="175924" interpolation-style="Linear" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <ConfiguredInput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredInput>
+        <CustomSinks>
+          <Channels type="audio" count="2"/>
+        </CustomSinks>
+        <ConfiguredOutput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredOutput>
+        <PresetOutput/>
+        <InputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </InputMap-0>
+        <OutputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </OutputMap-0>
+        <ThruMap/>
+        <lxvst last-preset-uri="" last-preset-label="" parameter-changed-since-last-preset="0">
+          <chunk program="0">AAAAPw==</chunk>
+        </lxvst>
+        <Controllable name="Fader" id="175922" flags="" value="0.5" parameter="0"/>
+      </Processor>
+      <Processor id="175361" name="meter-DRM_ 13" active="1" user-latency="0" use-user-latency="0" type="meter"/>
+      <Processor id="175362" name="DRM_13_HTOM2" active="1" user-latency="0" use-user-latency="0" own-input="1" own-output="0" output="DRM_13_HTOM2" type="main-outs" role="Main">
+        <PannerShell bypassed="0" user-panner="" linked-to-route="1"/>
+      </Processor>
+      <Slavable/>
+      <ScaleProvider key-enforcement=""/>
+    </Route>
+    <Route version="7004" id="175420" name="DRM_14_CRASH1" default-type="audio" strict-io="1" active="1" denormal-protection="0" meter-point="MeterPostFader" disk-io-point="DiskIOPreFader" meter-type="MeterPeak">
+      <PresentationInfo order="16" flags="AudioBus,OrderSet" color="4278190335"/>
+      <Controllable name="solo" id="175390" flags="Toggle,RealTime" value="0" self-solo="0" soloed-by-upstream="0" soloed-by-downstream="0"/>
+      <Controllable name="solo-iso" id="175446" flags="Toggle,RealTime" value="0" solo-isolated="0"/>
+      <Controllable name="solo-safe" id="175447" flags="Toggle" value="0" solo-safe="0"/>
+      <IO name="DRM_14_CRASH1" id="175421" direction="Input" default-type="audio">
+        <Port name="DRM_14_CRASH1/audio_in 1" type="audio" direction="Input">
+          <Connection other="drm_geonkick/audio_out 27"/>
+        </Port>
+        <Port name="DRM_14_CRASH1/audio_in 2" type="audio" direction="Input">
+          <Connection other="drm_geonkick/audio_out 28"/>
+        </Port>
+      </IO>
+      <IO name="DRM_14_CRASH1" id="175422" direction="Output" default-type="audio">
+        <Port name="DRM_14_CRASH1/audio_out 1" type="audio" direction="Output">
+          <Connection other="DRM_GEONKICK/audio_in 1"/>
+        </Port>
+        <Port name="DRM_14_CRASH1/audio_out 2" type="audio" direction="Output">
+          <Connection other="DRM_GEONKICK/audio_in 2"/>
+        </Port>
+      </IO>
+      <MuteMaster mute-point="PostFader,Listen,Main,SurroundSend" muted="0"/>
+      <Controllable name="mute" id="175448" flags="Toggle,RealTime" value="0"/>
+      <Controllable name="phase" id="175449" flags="Toggle" value="0" phase-invert="00"/>
+      <Automation>
+        <AutomationList automation-id="solo" id="175450" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="solo-iso" id="175451" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="solo-safe" id="175452" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="mute" id="175453" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="phase" id="175454" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+      </Automation>
+      <Pannable>
+        <Controllable name="pan-azimuth" id="175424" flags="" value="0.5"/>
+        <Controllable name="pan-width" id="175425" flags="" value="0"/>
+        <Controllable name="pan-elevation" id="175426" flags="" value="0"/>
+        <Controllable name="pan-frontback" id="175427" flags="" value="0"/>
+        <Controllable name="pan-lfe" id="175428" flags="" value="0"/>
+        <Automation>
+          <AutomationList automation-id="pan-azimuth" id="175429" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-elevation" id="175430" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-width" id="175431" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-frontback" id="175432" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-lfe" id="175433" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+        </Automation>
+      </Pannable>
+      <Processor id="175435" name="Return" active="1" user-latency="0" use-user-latency="0" type="intreturn"/>
+      <Processor id="175436" name="Polarity" active="1" user-latency="0" use-user-latency="0" type="polarity"/>
+      <Processor id="175437" name="Amp" active="1" user-latency="0" use-user-latency="0" type="trim">
+        <Automation>
+          <AutomationList automation-id="trim" id="175438" interpolation-style="Logarithmic" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="trimcontrol" id="175439" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="175779" name="Console8ChannelIn" active="1" user-latency="0" use-user-latency="0" type="lxvst" unique-id="1664639849" count="1" custom="0">
+        <ConfiguredInput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredInput>
+        <CustomSinks>
+          <Channels type="audio" count="2"/>
+        </CustomSinks>
+        <ConfiguredOutput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredOutput>
+        <PresetOutput/>
+        <InputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </InputMap-0>
+        <OutputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </OutputMap-0>
+        <ThruMap/>
+        <lxvst last-preset-uri="" last-preset-label="" parameter-changed-since-last-preset="0"/>
+      </Processor>
+      <Processor id="175440" name="Amp" active="1" user-latency="0" use-user-latency="0" type="amp">
+        <Automation>
+          <AutomationList automation-id="gain" id="175441" interpolation-style="Exponential" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="gaincontrol" id="175442" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="175936" name="Console8ChannelOut" active="1" user-latency="0" use-user-latency="0" type="lxvst" unique-id="1664639855" count="1" custom="0">
+        <Automation>
+          <AutomationList automation-id="parameter-0" id="175935" interpolation-style="Linear" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <ConfiguredInput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredInput>
+        <CustomSinks>
+          <Channels type="audio" count="2"/>
+        </CustomSinks>
+        <ConfiguredOutput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredOutput>
+        <PresetOutput/>
+        <InputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </InputMap-0>
+        <OutputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </OutputMap-0>
+        <ThruMap/>
+        <lxvst last-preset-uri="" last-preset-label="" parameter-changed-since-last-preset="0">
+          <chunk program="0">AAAAPw==</chunk>
+        </lxvst>
+        <Controllable name="Fader" id="175933" flags="" value="0.5" parameter="0"/>
+      </Processor>
+      <Processor id="175443" name="meter-DRM_ 14" active="1" user-latency="0" use-user-latency="0" type="meter"/>
+      <Processor id="175444" name="DRM_14_CRASH1" active="1" user-latency="0" use-user-latency="0" own-input="1" own-output="0" output="DRM_14_CRASH1" type="main-outs" role="Main">
+        <PannerShell bypassed="0" user-panner="" linked-to-route="1"/>
+      </Processor>
+      <Slavable/>
+      <ScaleProvider key-enforcement=""/>
+    </Route>
+    <Route version="7004" id="175502" name="DRM_15_HTOM1" default-type="audio" strict-io="1" active="1" denormal-protection="0" meter-point="MeterPostFader" disk-io-point="DiskIOPreFader" meter-type="MeterPeak">
+      <PresentationInfo order="17" flags="AudioBus,OrderSet" color="4278190335"/>
+      <Controllable name="solo" id="175472" flags="Toggle,RealTime" value="0" self-solo="0" soloed-by-upstream="0" soloed-by-downstream="0"/>
+      <Controllable name="solo-iso" id="175528" flags="Toggle,RealTime" value="0" solo-isolated="0"/>
+      <Controllable name="solo-safe" id="175529" flags="Toggle" value="0" solo-safe="0"/>
+      <IO name="DRM_15_HTOM1" id="175503" direction="Input" default-type="audio">
+        <Port name="DRM_15_HTOM1/audio_in 1" type="audio" direction="Input">
+          <Connection other="drm_geonkick/audio_out 29"/>
+        </Port>
+        <Port name="DRM_15_HTOM1/audio_in 2" type="audio" direction="Input">
+          <Connection other="drm_geonkick/audio_out 30"/>
+        </Port>
+      </IO>
+      <IO name="DRM_15_HTOM1" id="175504" direction="Output" default-type="audio">
+        <Port name="DRM_15_HTOM1/audio_out 1" type="audio" direction="Output">
+          <Connection other="DRM_GEONKICK/audio_in 1"/>
+        </Port>
+        <Port name="DRM_15_HTOM1/audio_out 2" type="audio" direction="Output">
+          <Connection other="DRM_GEONKICK/audio_in 2"/>
+        </Port>
+      </IO>
+      <MuteMaster mute-point="PostFader,Listen,Main,SurroundSend" muted="0"/>
+      <Controllable name="mute" id="175530" flags="Toggle,RealTime" value="0"/>
+      <Controllable name="phase" id="175531" flags="Toggle" value="0" phase-invert="00"/>
+      <Automation>
+        <AutomationList automation-id="solo" id="175532" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="solo-iso" id="175533" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="solo-safe" id="175534" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="mute" id="175535" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="phase" id="175536" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+      </Automation>
+      <Pannable>
+        <Controllable name="pan-azimuth" id="175506" flags="" value="0.5"/>
+        <Controllable name="pan-width" id="175507" flags="" value="0"/>
+        <Controllable name="pan-elevation" id="175508" flags="" value="0"/>
+        <Controllable name="pan-frontback" id="175509" flags="" value="0"/>
+        <Controllable name="pan-lfe" id="175510" flags="" value="0"/>
+        <Automation>
+          <AutomationList automation-id="pan-azimuth" id="175511" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-elevation" id="175512" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-width" id="175513" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-frontback" id="175514" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-lfe" id="175515" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+        </Automation>
+      </Pannable>
+      <Processor id="175517" name="Return" active="1" user-latency="0" use-user-latency="0" type="intreturn"/>
+      <Processor id="175518" name="Polarity" active="1" user-latency="0" use-user-latency="0" type="polarity"/>
+      <Processor id="175519" name="Amp" active="1" user-latency="0" use-user-latency="0" type="trim">
+        <Automation>
+          <AutomationList automation-id="trim" id="175520" interpolation-style="Logarithmic" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="trimcontrol" id="175521" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="175786" name="Console8ChannelIn" active="1" user-latency="0" use-user-latency="0" type="lxvst" unique-id="1664639849" count="1" custom="0">
+        <ConfiguredInput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredInput>
+        <CustomSinks>
+          <Channels type="audio" count="2"/>
+        </CustomSinks>
+        <ConfiguredOutput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredOutput>
+        <PresetOutput/>
+        <InputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </InputMap-0>
+        <OutputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </OutputMap-0>
+        <ThruMap/>
+        <lxvst last-preset-uri="" last-preset-label="" parameter-changed-since-last-preset="0"/>
+      </Processor>
+      <Processor id="175522" name="Amp" active="1" user-latency="0" use-user-latency="0" type="amp">
+        <Automation>
+          <AutomationList automation-id="gain" id="175523" interpolation-style="Exponential" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="gaincontrol" id="175524" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="175947" name="Console8ChannelOut" active="1" user-latency="0" use-user-latency="0" type="lxvst" unique-id="1664639855" count="1" custom="0">
+        <Automation>
+          <AutomationList automation-id="parameter-0" id="175946" interpolation-style="Linear" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <ConfiguredInput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredInput>
+        <CustomSinks>
+          <Channels type="audio" count="2"/>
+        </CustomSinks>
+        <ConfiguredOutput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredOutput>
+        <PresetOutput/>
+        <InputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </InputMap-0>
+        <OutputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </OutputMap-0>
+        <ThruMap/>
+        <lxvst last-preset-uri="" last-preset-label="" parameter-changed-since-last-preset="0">
+          <chunk program="0">AAAAPw==</chunk>
+        </lxvst>
+        <Controllable name="Fader" id="175944" flags="" value="0.5" parameter="0"/>
+      </Processor>
+      <Processor id="175525" name="meter-DRM_ 15" active="1" user-latency="0" use-user-latency="0" type="meter"/>
+      <Processor id="175526" name="DRM_15_HTOM1" active="1" user-latency="0" use-user-latency="0" own-input="1" own-output="0" output="DRM_15_HTOM1" type="main-outs" role="Main">
+        <PannerShell bypassed="0" user-panner="" linked-to-route="1"/>
+      </Processor>
+      <Slavable/>
+      <ScaleProvider key-enforcement=""/>
+    </Route>
+    <Route version="7004" id="175584" name="DRM_16_RIDE1" default-type="audio" strict-io="1" active="1" denormal-protection="0" meter-point="MeterPostFader" disk-io-point="DiskIOPreFader" meter-type="MeterPeak">
+      <PresentationInfo order="18" flags="AudioBus,OrderSet" color="4278190335"/>
+      <Controllable name="solo" id="175554" flags="Toggle,RealTime" value="0" self-solo="0" soloed-by-upstream="0" soloed-by-downstream="0"/>
+      <Controllable name="solo-iso" id="175610" flags="Toggle,RealTime" value="0" solo-isolated="0"/>
+      <Controllable name="solo-safe" id="175611" flags="Toggle" value="0" solo-safe="0"/>
+      <IO name="DRM_16_RIDE1" id="175585" direction="Input" default-type="audio">
+        <Port name="DRM_16_RIDE1/audio_in 1" type="audio" direction="Input">
+          <Connection other="drm_geonkick/audio_out 31"/>
+        </Port>
+        <Port name="DRM_16_RIDE1/audio_in 2" type="audio" direction="Input">
+          <Connection other="drm_geonkick/audio_out 32"/>
+        </Port>
+      </IO>
+      <IO name="DRM_16_RIDE1" id="175586" direction="Output" default-type="audio">
+        <Port name="DRM_16_RIDE1/audio_out 1" type="audio" direction="Output">
+          <Connection other="DRM_GEONKICK/audio_in 1"/>
+        </Port>
+        <Port name="DRM_16_RIDE1/audio_out 2" type="audio" direction="Output">
+          <Connection other="DRM_GEONKICK/audio_in 2"/>
+        </Port>
+      </IO>
+      <MuteMaster mute-point="PostFader,Listen,Main,SurroundSend" muted="0"/>
+      <Controllable name="mute" id="175612" flags="Toggle,RealTime" value="0"/>
+      <Controllable name="phase" id="175613" flags="Toggle" value="0" phase-invert="00"/>
+      <Automation>
+        <AutomationList automation-id="solo" id="175614" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="solo-iso" id="175615" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="solo-safe" id="175616" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="mute" id="175617" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+        <AutomationList automation-id="phase" id="175618" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
+      </Automation>
+      <Pannable>
+        <Controllable name="pan-azimuth" id="175588" flags="" value="0.5"/>
+        <Controllable name="pan-width" id="175589" flags="" value="0"/>
+        <Controllable name="pan-elevation" id="175590" flags="" value="0"/>
+        <Controllable name="pan-frontback" id="175591" flags="" value="0"/>
+        <Controllable name="pan-lfe" id="175592" flags="" value="0"/>
+        <Automation>
+          <AutomationList automation-id="pan-azimuth" id="175593" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-elevation" id="175594" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-width" id="175595" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-frontback" id="175596" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+          <AutomationList automation-id="pan-lfe" id="175597" interpolation-style="Linear" time-domain="BeatTime" state="Off"/>
+        </Automation>
+      </Pannable>
+      <Processor id="175599" name="Return" active="1" user-latency="0" use-user-latency="0" type="intreturn"/>
+      <Processor id="175600" name="Polarity" active="1" user-latency="0" use-user-latency="0" type="polarity"/>
+      <Processor id="175601" name="Amp" active="1" user-latency="0" use-user-latency="0" type="trim">
+        <Automation>
+          <AutomationList automation-id="trim" id="175602" interpolation-style="Logarithmic" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="trimcontrol" id="175603" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="175793" name="Console8ChannelIn" active="1" user-latency="0" use-user-latency="0" type="lxvst" unique-id="1664639849" count="1" custom="0">
+        <ConfiguredInput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredInput>
+        <CustomSinks>
+          <Channels type="audio" count="2"/>
+        </CustomSinks>
+        <ConfiguredOutput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredOutput>
+        <PresetOutput/>
+        <InputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </InputMap-0>
+        <OutputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </OutputMap-0>
+        <ThruMap/>
+        <lxvst last-preset-uri="" last-preset-label="" parameter-changed-since-last-preset="0"/>
+      </Processor>
+      <Processor id="175604" name="Amp" active="1" user-latency="0" use-user-latency="0" type="amp">
+        <Automation>
+          <AutomationList automation-id="gain" id="175605" interpolation-style="Exponential" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <Controllable name="gaincontrol" id="175606" flags="GainLike" value="1"/>
+      </Processor>
+      <Processor id="175958" name="Console8ChannelOut" active="1" user-latency="0" use-user-latency="0" type="lxvst" unique-id="1664639855" count="1" custom="0">
+        <Automation>
+          <AutomationList automation-id="parameter-0" id="175957" interpolation-style="Linear" time-domain="AudioTime" state="Off"/>
+        </Automation>
+        <ConfiguredInput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredInput>
+        <CustomSinks>
+          <Channels type="audio" count="2"/>
+        </CustomSinks>
+        <ConfiguredOutput>
+          <Channels type="audio" count="2"/>
+        </ConfiguredOutput>
+        <PresetOutput/>
+        <InputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </InputMap-0>
+        <OutputMap-0>
+          <Channelmap type="audio" from="0" to="0"/>
+          <Channelmap type="audio" from="1" to="1"/>
+        </OutputMap-0>
+        <ThruMap/>
+        <lxvst last-preset-uri="" last-preset-label="" parameter-changed-since-last-preset="0">
+          <chunk program="0">AAAAPw==</chunk>
+        </lxvst>
+        <Controllable name="Fader" id="175955" flags="" value="0.5" parameter="0"/>
+      </Processor>
+      <Processor id="175607" name="meter-DRM_ 16" active="1" user-latency="0" use-user-latency="0" type="meter"/>
+      <Processor id="175608" name="DRM_16_RIDE1" active="1" user-latency="0" use-user-latency="0" own-input="1" own-output="0" output="DRM_16_RIDE1" type="main-outs" role="Main">
+        <PannerShell bypassed="0" user-panner="" linked-to-route="1"/>
+      </Processor>
+      <Slavable/>
+      <ScaleProvider key-enforcement=""/>
+    </Route>
+  </Routes>
+  <RouteGroups/>
+</RouteState>
