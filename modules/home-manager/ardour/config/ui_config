@@ -7,14 +7,16 @@
     <Option name="color-regions-using-track-color" value="1"/>
     <Option name="use-route-color-widely" value="1"/>
     <Option name="new-automation-points-on-lane" value="1"/>
+    <Option name="autoplay-clips" value="0"/>
     <Option name="name-new-markers" value="1"/>
+    <Option name="show-plugin-scan-window" value="1"/>
     <Option name="use-mouse-position-as-zoom-focus-on-scroll" value="0"/>
     <Option name="super-rapid-clock-update" value="1"/>
     <Option name="show-editor-meter" value="1"/>
     <Option name="show-toolbar-selclock" value="1"/>
     <Option name="show-toolbar-cuectrl" value="1"/>
     <Option name="show-mini-timeline" value="1"/>
-    <Option name="recent-session-sort" value="1"/>
+    <Option name="recent-session-sort" value="-1"/>
     <Option name="plugin-gui-behavior" value="PluginGUIDestroyAny"/>
     <Option name="prefer-inline-over-gui" value="0"/>
     <Option name="action-table-columns" value="0"/>
