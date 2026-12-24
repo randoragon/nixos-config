@@ -15,6 +15,7 @@ VST3 Favorite ABCDEF019182FAEB447468724D657472
 VST3 Favorite 626C657066782E66696C747272000000
 VST3 Favorite 626C657066782E646573747275717400
 VST3 Favorite 626C657066782E6372756E6368727200
+VST3 Favorite 56535454685374746865737472697000
 VST3 Favorite 56535450757866707572616669656420
 VST3 Favorite 565354507470727468652070616E6461
 VST3 Favorite 5653545074706D7468652070616E6461
@@ -22,12 +23,13 @@ VST3 Favorite 56535450737764646561746877657374
 VST3 Favorite 56535444696D446572735F64696D6400
 VST3 Favorite 5653543032356574616C2D66696C7465
 Lua Favorite 918f3b991b13912d151b8f9805d96c57a0212faa
-Lua Favorite 6c5c845948c08fe34be4bd205233a623b4ec7f15
 LXVST Favorite 1953522797
 LXVST Favorite 1936549171
 LXVST Favorite 1886745191
+LXVST Favorite 1885630574
 LXVST Favorite 1836019307
 LXVST Favorite 1802661682
+LXVST Favorite 1668050810
 LXVST Favorite 1664643951
 LXVST Favorite 1664643945
 LXVST Favorite 1664639855
@@ -67,8 +69,6 @@ LV2 Favorite http://lsp-plug.in/plugins/lv2/mixer_x8_stereo
 LV2 Favorite http://lsp-plug.in/plugins/lv2/flanger_stereo
 LV2 Favorite http://lsp-plug.in/plugins/lv2/compressor_stereo
 LV2 Favorite http://lsp-plug.in/plugins/lv2/compressor_mono
-LV2 Favorite http://kxstudio.sf.net/carla/plugins/audiogain_s
-LV2 Favorite http://kxstudio.sf.net/carla/plugins/audiogain
 LV2 Favorite http://guitarix.sourceforge.net/plugins/gx_blueamp_#_blueamp_
 LV2 Favorite http://guitarix.sourceforge.net/plugins/gx_amp#GUITARIX
 LV2 Favorite http://geonkick.org/geonkick
@@ -76,8 +76,7 @@ LV2 Favorite http://gareus.org/oss/lv2/phaserotate#stereo
 LV2 Favorite http://gareus.org/oss/lv2/meters#stereoscope
 LV2 Favorite http://gareus.org/oss/lv2/meters#phasewheel
 LV2 Favorite http://gareus.org/oss/lv2/meters#VUstereo
-LV2 Favorite http://gareus.org/oss/lv2/fil4#stereo
-LV2 Favorite http://gareus.org/oss/lv2/fil4#mono
+LV2 Favorite http://gareus.org/oss/lv2/dpl#stereo
 LV2 Favorite http://gareus.org/oss/lv2/balance
 LV2 Favorite http://drumgizmo.org/lv2
 LV2 Favorite http://calf.sourceforge.net/plugins/Vinyl
