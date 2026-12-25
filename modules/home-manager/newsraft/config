@@ -31,8 +31,8 @@ bind e toggle-explore-mode
 
 # Custom keybinds
 bind E exec $EDITOR ~/.config/newsraft/feeds
-bind L exec setsid ~/.scripts/rss-stream-browser '%l' &
-bind m exec setsid ~/.scripts/rss-mpv-browser '%l' &
-bind w exec setsid ~/.scripts/rss-youtube-dl a '%l' &
-bind W exec setsid ~/.scripts/rss-youtube-dl v '%l' &
-bind p exec setsid ~/.scripts/rss-thumbnail '%l' &
+bind L exec setsid ~/.scripts/rss-stream-browser '%l' >/dev/null 2>&1 &
+bind m exec setsid ~/.scripts/rss-mpv-browser '%l' >/dev/null 2>&1 &
+bind w exec setsid ~/.scripts/rss-youtube-dl a '%l' >/dev/null 2>&1 &
+bind W exec setsid ~/.scripts/rss-youtube-dl v '%l' >/dev/null 2>&1 &
+bind p exec setsid ~/.scripts/rss-thumbnail '%l' >/dev/null 2>&1 &
