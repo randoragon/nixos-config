@@ -132,7 +132,7 @@
       type = "Application";
       name = "Hyx";
       genericName = "Binary File Editor";
-      exec = "${config.home.sessionVariables.TERMINAL} ${pkgs.hyx}/bin/hyx -- %f";
+      exec = "${pkgs.foot}/bin/foot -- ${pkgs.hyx}/bin/hyx -- %f";
       terminal = false;
       mimeType = [ "application/octet-stream" ];
     };
