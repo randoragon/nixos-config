@@ -1,9 +1,5 @@
 VST3 Favorite F2AEE70D00DE4F4E41414D6137325247
 VST3 Favorite E79A02246D7767B26A4FFB0690BFCFC8
-VST3 Favorite ABCDEF019182FAEB5A6C697553706C69
-VST3 Favorite ABCDEF019182FAEB5A6C697553657175
-VST3 Favorite ABCDEF019182FAEB5A6C697545717532
-VST3 Favorite ABCDEF019182FAEB5A6C6975436F6D70
 VST3 Favorite ABCDEF019182FAEB546872784D6C7464
 VST3 Favorite ABCDEF019182FAEB546872784C6F6674
 VST3 Favorite ABCDEF019182FAEB544F475544726D31
@@ -12,6 +8,8 @@ VST3 Favorite ABCDEF019182FAEB4D7363744D736B68
 VST3 Favorite ABCDEF019182FAEB4D7363744D736678
 VST3 Favorite ABCDEF019182FAEB4D616E7550616B78
 VST3 Favorite ABCDEF019182FAEB447468724D657472
+VST3 Favorite ABCDEF019182FAEB44444D464D707368
+VST3 Favorite ABCDEF019182FAEB44444D464563684F
 VST3 Favorite 626C657066782E66696C747272000000
 VST3 Favorite 626C657066782E646573747275717400
 VST3 Favorite 626C657066782E6372756E6368727200
@@ -20,12 +18,14 @@ VST3 Favorite 56535450757866707572616669656420
 VST3 Favorite 565354507470727468652070616E6461
 VST3 Favorite 5653545074706D7468652070616E6461
 VST3 Favorite 56535450737764646561746877657374
+VST3 Favorite 565354454D50546572735F3235300000
 VST3 Favorite 56535444696D446572735F64696D6400
 VST3 Favorite 5653543032356574616C2D66696C7465
 Lua Favorite 918f3b991b13912d151b8f9805d96c57a0212faa
 LXVST Favorite 1953522797
 LXVST Favorite 1936549171
 LXVST Favorite 1886745191
+LXVST Favorite 1885828210
 LXVST Favorite 1885630574
 LXVST Favorite 1836019307
 LXVST Favorite 1802661682
@@ -59,6 +59,10 @@ LV2 Favorite https://hannesbraun.net/ns/lv2/airwindows/bigamp
 LV2 Favorite https://github.com/tiagolr/qdelay
 LV2 Favorite https://github.com/michaelwillis/dragonfly-reverb
 LV2 Favorite https://github.com/jatinchowdhury18/AnalogTapeModel
+LV2 Favorite https://github.com/ZL-Audio/ZLSplitter
+LV2 Favorite https://github.com/ZL-Audio/ZLSpectrumEqualizer
+LV2 Favorite https://github.com/ZL-Audio/ZLEqualizer2
+LV2 Favorite https://github.com/ZL-Audio/ZLCompressor
 LV2 Favorite https://code.google.com/p/lkjb-plugins/luftikus
 LV2 Favorite https://ccoors.de/plugins/weidinger
 LV2 Favorite https://ccoors.de/plugins/dussek
@@ -66,6 +70,7 @@ LV2 Favorite http://www.openavproductions.com/artyfx#roomy
 LV2 Favorite http://sfztools.github.io/sfizz
 LV2 Favorite http://lsp-plug.in/plugins/lv2/sc_mb_compressor_stereo
 LV2 Favorite http://lsp-plug.in/plugins/lv2/mixer_x8_stereo
+LV2 Favorite http://lsp-plug.in/plugins/lv2/mixer_x4_stereo
 LV2 Favorite http://lsp-plug.in/plugins/lv2/flanger_stereo
 LV2 Favorite http://lsp-plug.in/plugins/lv2/compressor_stereo
 LV2 Favorite http://lsp-plug.in/plugins/lv2/compressor_mono
