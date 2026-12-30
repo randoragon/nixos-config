@@ -4,6 +4,10 @@
     <Option name="preferred_time_domain" value="BeatTime"/>
     <Option name="capture-buffer-seconds" value="10"/>
     <Option name="playback-buffer-seconds" value="10"/>
+    <Option name="pfl-position" value="PFLFromBeforeProcessors"/>
+    <Option name="afl-position" value="AFLFromBeforeProcessors"/>
+    <Option name="use-monitor-bus" value="1"/>
+    <Option name="solo-control-is-listen-control" value="1"/>
     <Option name="save-history-depth" value="100"/>
     <Option name="history-depth" value="0"/>
     <Option name="default-session-parent-dir" value="/home/pcache/Production"/>
